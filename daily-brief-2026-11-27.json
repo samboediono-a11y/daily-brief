@@ -6,42 +6,54 @@
       "headline": "SAP considers cutting ten thousand jobs to finance AI expansion",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRG9lSTVYbmlzVXAwc2ltVUtLUm5PM3dwYnA0OTJSUzRUQ0oxMEdxTmdYbm5jNm9BdmFKZmNUeXFIM0wtRW4wMTBlQnFFRmZiZ0IxVXhjc19TMFAtYkRVbTd6czhrcjlDcWo5TkVoZHoySTN1c1NkbGt0bGdjbDNVeA?oc=5",
       "prediction": "SAP will report an operating margin expansion of at least 150 basis points year-over-year in its Q3 2025 earnings release.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "While fresh headlines mention SAP considering additional job cuts, they contain no data on its Q3 2025 operating margin expansion."
     },
     {
       "section": "tech",
       "headline": "Tech insider warns major AI labs are abandoning safety guardrails",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlVHTXZiY2xqeHEwTFk1WU1QbFZHamVuZnFSUThEYk9qZmJiNWYybmd6YWs1WElmbWZFbTFkSVVvcl9QUHFrSW5oQ0hMc2ZJOTFieGx4RzdLdUlzM183US1GdnFxS3dCd3AxX1JocUFDM0tKSUZLZlQ3bElPTXFBS1dWTWlzLUc5d2czZER1ZE1mRzBaMVJ4WDRLbDRYY0ZtUzhzZkkzSk9KdnV1?oc=5",
       "prediction": "Expect at least one major Fortune 500 company to issue a public breach or operational disruption disclosure linked to an unaligned AI agent before Q3 2025.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No fresh headlines were found regarding a Fortune 500 public disclosure linked to an unaligned AI agent."
     },
     {
       "section": "tech",
       "headline": "OpenAI combines ChatGPT modes while imposing strict user usage caps",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUlhCUnhvQzQtR1Jrc0RQdGo2SlBfSC1xa0NaVGxZbkRJUEZ4Tm01OW1TUXFKVEx6QmtxbUlia2Y3dFlSaHU2N3J5cjNWc3EwNVZ6cklFNE5DNk5PYUgycmFsejRzUWJZU19aaW41bWduV05vOG9QWmd2TzZpRWtJa2NXcEVDNEtXYTJyOGxXbXN0aWhnNFhJLUduUmhQdlozeGhhQmxRWWpZNEpHTklJWlRkNmpnU3N5SkY0?oc=5",
       "prediction": "OpenAI will announce a new, higher-priced enterprise or power-user subscription tier ($50-$100/month) to monetize heavy compute users within six months.",
-      "grounded": false
+      "grounded": false,
+      "status": "held_up",
+      "note": "The headline reporting that OpenAI is targeting heavy users with premium ChatGPT Business seats confirms the launch of a targeted tier for heavy compute users."
     },
     {
       "section": "tech",
       "headline": "Europe launches initiative to build domestic quantum technology capacity",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRGRSOW5JdWhoUDA5TE5iX0lzQUdtaW9jcExpQW1LelFxeExHNW1Hc1AzN2dkQkQ4M1EyNE9VcDc1WnZnbnZNeUVxRHM1d09DdTVObkZwUzgtYklaZktqZmpRdEVHbU14akdVZWpIcTF6U0dKVGhqY2JvWkVwTnZIT0Jra1FsdnhtbHA1RWJTc195N25pNVRKc0pwbTJCM3ZST1RNRVNyTjhrR0tEVWQydUlUQV8tSkxpQno0X01CVXo1MVNLR2ljQ2c5aDdiS2ZHeDBGWi03VHh3UnFZZlZkRFZpcFFTYy13N0hR?oc=5",
       "prediction": "The European Union will formally allocate at least \u20ac2 billion in dedicated quantum hardware subsidies under the Chips Act framework within the next 12 months.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The available headline notes an EU quantum strategy but does not confirm a formal \u20ac2 billion funding allocation under the Chips Act."
     },
     {
       "section": "markets",
       "headline": "Dow surges six hundred points to wrap best week since twenty-twenty-two",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jcmRfRzk2ZGwtRmpwS3RZYlhaTHdzQUFsOUFMeWlmdUJoQjlSb2FDUFJyaWtFUGw3VmdQVVJRZTFzbHBybHV0T0xyQlFNUVB4SDlmbWk1V0pEQXcyVmwtenNJWE82dV9VUkVKVGJ3QVRCOXNpSEpr0gF8QVVfeXFMTjFBd1l1a2dUcEE1SjBNRGpXVkJBcVBLdjM3M04zVGJxUnNmVk1qejMxZm1WV0xYdi0tNW4tQ2xHSkpzNjhxZkZ0amRPeldHT2RRai11VlNxUXhWTHhQa3pianhxX0hoWnNMRzVKYXBrR2wwMW16UGc0dlpVbQ?oc=5",
       "prediction": "The Dow Jones Industrial Average will give back at least half of these gains within 15 trading days as full market volume returns.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Fresh headlines discuss broad market rallies but lack specific data to verify if the Dow gave back half its gains within 15 trading days."
     },
     {
       "section": "markets",
       "headline": "Beijing promises direct stock support in rare midday announcement",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQak5CQ2hzYk9WT0pEN2JpTjdqdU81V2pWSkxEVmdVcy11NDhqX0RfRngwU3ZXczl6dXFkZXg3aEpPakM2ZTY4QXNJVlpiVEJ2MUs0bUF0MzVJUXd3dWtvWFJna2U2aVhYbTNmM3o1UmZBaGxZRzVCS0JwS1FMYVlUSmltWE1GTkkwdmhxMG5xYi1sNDBDLURIVExoODFYVVhHZkdaa1VyUnFTLTNw?oc=5",
       "prediction": "The CSI 300 index will test its mid-day intervention price floor and break below it within 60 days unless backed by major fiscal stimulus.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No fresh headlines were found to evaluate the performance or intervention levels of the CSI 300 index."
     },
     {
       "section": "markets",
