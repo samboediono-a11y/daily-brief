@@ -8,7 +8,7 @@
       "prediction": "SAP will report an operating margin expansion of at least 150 basis points year-over-year in its Q3 2025 earnings release.",
       "grounded": false,
       "status": "too_early",
-      "note": "While fresh headlines mention SAP considering additional job cuts, they contain no data on its Q3 2025 operating margin expansion."
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Expect at least one major Fortune 500 company to issue a public breach or operational disruption disclosure linked to an unaligned AI agent before Q3 2025.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding a Fortune 500 public disclosure linked to an unaligned AI agent."
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
@@ -25,8 +25,8 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUlhCUnhvQzQtR1Jrc0RQdGo2SlBfSC1xa0NaVGxZbkRJUEZ4Tm01OW1TUXFKVEx6QmtxbUlia2Y3dFlSaHU2N3J5cjNWc3EwNVZ6cklFNE5DNk5PYUgycmFsejRzUWJZU19aaW41bWduV05vOG9QWmd2TzZpRWtJa2NXcEVDNEtXYTJyOGxXbXN0aWhnNFhJLUduUmhQdlozeGhhQmxRWWpZNEpHTklJWlRkNmpnU3N5SkY0?oc=5",
       "prediction": "OpenAI will announce a new, higher-priced enterprise or power-user subscription tier ($50-$100/month) to monetize heavy compute users within six months.",
       "grounded": false,
-      "status": "held_up",
-      "note": "The headline reporting that OpenAI is targeting heavy users with premium ChatGPT Business seats confirms the launch of a targeted tier for heavy compute users."
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "The European Union will formally allocate at least \u20ac2 billion in dedicated quantum hardware subsidies under the Chips Act framework within the next 12 months.",
       "grounded": true,
       "status": "too_early",
-      "note": "The available headline notes an EU quantum strategy but does not confirm a formal \u20ac2 billion funding allocation under the Chips Act."
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "The Dow Jones Industrial Average will give back at least half of these gains within 15 trading days as full market volume returns.",
       "grounded": false,
       "status": "too_early",
-      "note": "Fresh headlines discuss broad market rallies but lack specific data to verify if the Dow gave back half its gains within 15 trading days."
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "The CSI 300 index will test its mid-day intervention price floor and break below it within 60 days unless backed by major fiscal stimulus.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found to evaluate the performance or intervention levels of the CSI 300 index."
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
