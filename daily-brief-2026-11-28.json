@@ -8,7 +8,7 @@
       "prediction": "Expect congressional hearings within Q2 where Nvidia executives maintain current pricing structures, but commit to expanded domestic university research programs to defuse regulatory momentum.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding Nvidia congressional scrutiny or executive testimony."
+      "note": "No new headlines were found to evaluate Nvidia congressional scrutiny or pricing structures."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "SAP will report operating margin expansion of at least 150 basis points in its first full-year earnings report post-restructuring.",
       "grounded": true,
       "status": "too_early",
-      "note": "The fresh headlines discuss Cognizant earnings rather than SAP's post-restructuring operating margins."
+      "note": "The fresh headlines focus on Cognizant earnings rather than SAP's operating margin performance."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "EU sovereign funds will announce a joint mandate allocating at least \u20ac1 billion in direct procurement contracts to domestic quantum hardware startups within 12 months.",
       "grounded": true,
       "status": "too_early",
-      "note": "The fresh headline does not contain information regarding EU sovereign fund mandates or quantum hardware procurement."
+      "note": "The available headline does not provide information regarding EU sovereign fund procurement contracts for quantum hardware."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "At least one commercial AI laboratory executive will be called to testify before a Senate committee regarding frontier model safety protocols within the next six months.",
       "grounded": true,
       "status": "held_up",
-      "note": "Fresh headlines confirm a Senate hearing on 'Rogue AI: Securing the Homeland Against AI Agent Attacks', demonstrating Senate committee scrutiny over frontier AI safety."
+      "note": "Fresh headlines confirm a Senate hearing on 'Rogue AI: Securing the Homeland Against AI Agent Attacks' focusing on frontier AI safety risks."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "The Dow Jones Industrial Average will give back at least half of these weekly gains within the next five trading sessions as economic growth data re-anchors risk premiums.",
       "grounded": false,
       "status": "too_early",
-      "note": "The fresh headlines discuss general market highs and forecasts rather than the specific five-session daily movement of the Dow Jones."
+      "note": "The general market commentary headlines do not give specific performance data for the five trading sessions following the surge."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "A 5% pullback in the S&P 500 will drive a measurable drop in US retail spending metrics within 45 days.",
       "grounded": true,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding an S&P 500 pullback or its impact on US retail spending metrics."
+      "note": "No new headlines were found regarding S&P 500 movements or retail spending metrics."
     },
     {
       "section": "markets",

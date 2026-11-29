@@ -3,285 +3,285 @@
   "predictions": [
     {
       "section": "tech",
-      "headline": "Nvidia Executives Face Capitol Hill Scrutiny Over AI Dominance",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3ZkYXRPcVRZeUswdTZ6ZHhQNWptc3I5S3VIZm1qc0plRWlQcVNuYm03Nl9YbEpXZHBiczhZdkdhcTBEMG0zRnA3VmY3dEVwdzdHMU5WaGJseUwyYWxNUnJqUkVwejRZeEZaRFhLeTI5Y2dEZS1mVFllN3RKVzU3ZW1DSWFkOUVwQng3a2dHdS1faV9tazMwNHV2QmZaM2lIQU1rdUhYaS13MkhvcDR6Qi1PZTJydw?oc=5",
-      "prediction": "Nvidia will announce an expanded US-based supply chain partnership or compliance oversight board before its Q2 2026 earnings call to defuse political pressure.",
-      "grounded": false
-    },
-    {
-      "section": "tech",
-      "headline": "Enterprise Software Leader SAP Weighs 10,000 AI-Driven Layoffs",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRG9lSTVYbmlzVXAwc2ltVUtLUm5PM3dwYnA0OTJSUzRUQ0oxMEdxTmdYbm5jNm9BdmFKZmNUeXFIM0wtRW4wMTBlQnFFRmZiZ0IxVXhjc19TMFAtYkRVbTd6czhrcjlDcWo5TkVoZHoySTN1c1NkbGt0bGdjbDNVeA?oc=5",
-      "prediction": "SAP will formally finalize the restructuring program before its next quarterly earnings call, targeting at least \u20ac2 billion in annualized cost savings by late 2026.",
-      "grounded": false
-    },
-    {
-      "section": "tech",
-      "headline": "AI Startup Anthropic Launches IPO to Reignite Investor Appetite",
+      "headline": "Anthropic Prepares IPO as Wall Street Reevaluates the AI Boom",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOFFaaTFOMmRsSmNwRlBQZTNqWUJhZXlDbzRYQk5TRWpoLVQ5R0trbFZySzNhQU9pa1JZRXE5Q2VhVTNBUVhxOFB2b0JiUVNLZHpWQkxsYW5EeHY5YW9jU09hNzFhbnMxMnctaVFaUTdyYnhGS1g2Z2pNU0pWdmlYUUtuR0pWR2ZnMVhMWHhjd3VweXMyd0h2X2ZRc9IBoAFBVV95cUxObFlSaHJnalF6bnZ6eDUwbTlYZGlPNjlFN2xxZ3Q1blZNREx3YTlQaWx4NEtXeHlEbmZqc0doTExsM1RXSXMzM05TaVEzTjIxd1N6OGVWYkFhZUZLaXZKZWkyLW5EaW85eHQtMk5FMUcxMmVkNmJwSHZOWWZpVUZVd1FROVJKYjBlWUxERUpxZTNYdUZ0aldWX3RIa0ZrUXR3?oc=5",
-      "prediction": "Anthropic's S-1 filing will reveal gross margins under 40% due to soaring compute costs, leading to a down-round valuation at pricing within six months.",
+      "prediction": "Expect Anthropic to publicly file its S-1 before Q3 end, with a lower-than-targeted valuation range after institutional feedback pushes back on cash burn.",
       "grounded": false
     },
     {
       "section": "tech",
-      "headline": "Tech Whistleblower Warns AI Safety Standards Are Being Neglected",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlVHTXZiY2xqeHEwTFk1WU1QbFZHamVuZnFSUThEYk9qZmJiNWYybmd6YWs1WElmbWZFbTFkSVVvcl9QUHFrSW5oQ0hMc2ZJOTFieGx4RzdLdUlzM183US1GdnFxS3dCd3AxX1JocUFDM0tKSUZLZlQ3bElPTXFBS1dWTWlzLUc5d2czZER1ZE1mRzBaMVJ4WDRLbDRYY0ZtUzhzZkkzSk9KdnV1?oc=5",
-      "prediction": "The FTC or European Commission will open a formal investigation into frontier model safety testing protocols within 90 days of the disclosure.",
+      "headline": "SAP Considers Cutting 10,000 Jobs to Refocus on Artificial Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRG9lSTVYbmlzVXAwc2ltVUtLUm5PM3dwYnA0OTJSUzRUQ0oxMEdxTmdYbm5jNm9BdmFKZmNUeXFIM0wtRW4wMTBlQnFFRmZiZ0IxVXhjc19TMFAtYkRVbTd6czhrcjlDcWo5TkVoZHoySTN1c1NkbGt0bGdjbDNVeA?oc=5",
+      "prediction": "SAP will formalize the restructuring plan within 60 days, targeting at least 200 basis points of margin expansion in its next fiscal year guidance.",
+      "grounded": true
+    },
+    {
+      "section": "tech",
+      "headline": "Nvidia Prepares for Tough Congressional Hearings Over Chip Export Controls",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3ZkYXRPcVRZeUswdTZ6ZHhQNWptc3I5S3VIZm1qc0plRWlQcVNuYm03Nl9YbEpXZHBiczhZdkdhcTBEMG0zRnA3VmY3dEVwdzdHMU5WaGJseUwyYWxNUnJqUkVwejRZeEZaRFhLeTI5Y2dEZS1mVFllN3RKVzU3ZW1DSWFkOUVwQng3a2dHdS1faV9tazMwNHV2QmZaM2lIQU1rdUhYaS13MkhvcDR6Qi1PZTJydw?oc=5",
+      "prediction": "Look for the Commerce Department to issue updated BIS export restrictions targeting third-party cloud aggregators within 90 days following the hearings.",
+      "grounded": true
+    },
+    {
+      "section": "tech",
+      "headline": "Tech Groups Push EU to Abandon Proposed Regional Digital Taxes",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOEJtTTctendGS203SFNnaTg4NnE4UVVMWGxhUk5YaTY4V1RhVlRuWHFfSHhremlzZ1ZFSVlVaUFrUE03STdjV0NoRkhrNEYxZm44REcxUVJWaFcwN09uUDhoaXRZdFBKd19wd1hGT2FRTE9ZTTVYT3QxRjVuelJzYnIxMml3OGpPR0V1TVQzNElnVl9sZlJWMnp2ajNLdmt5Y01PWUhNNzVSeW56X0diWHJvRjdGeTM3?oc=5",
+      "prediction": "At least two major EU member states will enact unilateral digital service taxes before year-end despite industry pushback.",
       "grounded": false
     },
     {
       "section": "markets",
-      "headline": "Dow Caps Strongest Weekly Rally Since 2022 on Holiday Volume",
+      "headline": "Stocks Rally Sharply to Complete Best Trading Week in Years",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jcmRfRzk2ZGwtRmpwS3RZYlhaTHdzQUFsOUFMeWlmdUJoQjlSb2FDUFJyaWtFUGw3VmdQVVJRZTFzbHBybHV0T0xyQlFNUVB4SDlmbWk1V0pEQXcyVmwtenNJWE82dV9VUkVKVGJ3QVRCOXNpSEpr0gF8QVVfeXFMTjFBd1l1a2dUcEE1SjBNRGpXVkJBcVBLdjM3M04zVGJxUnNmVk1qejMxZm1WV0xYdi0tNW4tQ2xHSkpzNjhxZkZ0amRPeldHT2RRai11VlNxUXhWTHhQa3pianhxX0hoWnNMRzVKYXBrR2wwMW16UGc0dlpVbQ?oc=5",
-      "prediction": "The Dow will give back at least half of these holiday gains during the first full-volume trading week of the new month.",
-      "grounded": false
+      "prediction": "The S&P 500 will give back at least half of this week's gains within the next three weeks as Fed rate-cut expectations adjust downward.",
+      "grounded": true
     },
     {
       "section": "markets",
-      "headline": "American Household Assets Hit Record Exposure to Stock Market",
+      "headline": "American Households Hold Record Share of Wealth in Stock Market",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
-      "prediction": "A 10% market correction over the next two quarters will trigger a measurable, immediate deceleration in US personal consumption expenditure (PCE).",
+      "prediction": "Retail equity allocation will peak this quarter and decline by at least 3 percentage points over the next 12 months as money market yields draw yield-seeking capital away.",
       "grounded": true
     },
     {
       "section": "markets",
-      "headline": "South Korea\u2019s Stock Boom Collapses After Massive Retail-Driven Rally",
+      "headline": "South Korea Stock Market Collapses After Extraordinary Multi-Year Surge",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHZZYTVLR3B2WE1oVXJ5VXFDc1lPZzhvTzktOUpGa2ktTENxZVd2REU3ZGduUHJ5M2pmaGZQMzFOQUxYMV9iQ2tfT3g0aHlJQW1MS2Z2bEphQnhiTjlfNHVxWktZXzBiTWdMOTFIU0ZYMm82M21XU2tJU1dnR2NvcDJLU3luUGF6N19tYnRBSTFfRVdFQTVvdlJiWWFubzB4b184NDAxNENGM2FoMWozRg?oc=5",
-      "prediction": "KOSPI retail trading volumes will drop by more than 30% over the next two months as margin call liquidations conclude.",
+      "prediction": "The Kospi will test its 200-day moving average within 30 days as retail margin deleveraging runs its course.",
       "grounded": false
     },
     {
       "section": "markets",
-      "headline": "Nasdaq Prepares Extended Trading Hours to Attract Overseas Capital",
+      "headline": "Nasdaq Plans Expanded Trading Hours to Capture Global Overnight Volume",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkkta2tGQnpUVVYzR1VPMXgxRjRHXzdZLThiN0hDRTc0X0xxeFE2ZFJycGJDcWd5cWFkQmVMUF9qeENWVFBIMGFRSnhfWm0tZFdEMW5IN2V5aFlmOEozSFFhN2dOSGhpeDk0SXJEMTdwajY5LUgweEJYMTZzU2Z6d2piWGpWYzdSdlHSAY8BQVVfeXFMTWdRN29SelpSXzZlaHBsM0dtbkRVUE1LZE1oc0RGOG5mZWNLMlAzTl80NDBRR2tlU3FBZC1mWnp2VVR2MTJNY1I2VnVEOVVnSURMVG1OeHJrLUJnU2J4bTRYLXNvdzFBRXdNOEtmV2Y1bmFFTlZSamxrTnZ1b3h1aWs2Um04Q1g2MTNaVlc4MXc?oc=5",
-      "prediction": "Initial overnight trading volume will average under 3% of regular market hours volume during its first 90 days of operation after the December 2026 launch.",
-      "grounded": false
+      "prediction": "SEC approval will be granted within six months, with initial 23-hour volume concentrating almost entirely in top 10 mega-cap tech stocks.",
+      "grounded": true
     },
     {
       "section": "us_news",
-      "headline": "US Shoppers Spend Record $13.1 Billion Online for Black Friday",
+      "headline": "Online Shoppers Spend Record $13.1 Billion on Black Friday",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNem13d3dkRnItWDU0ZXhGb3ZNX1ozUUZkbXdHMWVBb2lhZHNWa2Q1WUlvcHVmNUpneURuRk9FUTVHT1VEZWZlRmhuTmpoalQ2anR5ZTVjVzlzX2V3OU1CX2d0V05NY1A3VGQtdmZnbEJpN2tPU1RqZ3pBMEtTMHVnT3I3RXc4Zkk0RmlvRUNXTENsYVBSaFBFRUVvVnNoUEllUjFfMnNlRktCdHUweXkw?oc=5",
-      "prediction": "Default rates on holiday-season BNPL loans will spike by at least 15% during Q1 post-holiday billing cycles.",
+      "prediction": "Post-holiday retail earnings calls in February will reveal lower holiday gross margins and a sharp spike in inventory markdowns across major department stores.",
       "grounded": true
     },
     {
       "section": "us_news",
-      "headline": "Republicans Debate Strategy Following Significant Midterm Election Losses",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkRyVV9rWENYU04wMWVsaWFKSFFGSU5ZUzZTOFFTSTdURDl4S0ZrYlkwYS04ZTdmQVI1QUpTWTBOQmVUSmc0QmFGQ29ibWtsblFnYkptODBwTnpNSU5jTjBMZDEtZ19yOEVOOHF0cU8wR3hLNC0yZVRnVnN6SEd1eXd0LTd1Z3BYd0hPVmhMOThkU19kODFfSzNnQm9Udw?oc=5",
-      "prediction": "House Republicans will fail to pass a unified budget framework before the next fiscal deadline, prompting a short-term government funding extension.",
-      "grounded": true
-    },
-    {
-      "section": "us_news",
-      "headline": "Post-Thanksgiving Travel Disrupted by Severe Weather Across US",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGtZRDdwMV8yUTlydk56QmU3cDYzcFZwSU1kV255S1JyR0g2bXdfT2FjNmRuai1odU1BLU4tMkcwRW9sbzRZZzNyV0hqREhMczVyMTdrajROM3BXOFFJMWpwR1hSMlpVREE2WGcwTGVacmc2V1VxUl9fcWRHbXFSSjBRNTMzZjMxR1RkbktqOGxoTGNPTWpSTjhfUVo1QQ?oc=5",
-      "prediction": "Affected major US airlines will report a 150 to 200 basis point hit to Q4 passenger operating margins in upcoming earnings calls.",
-      "grounded": false
-    },
-    {
-      "section": "us_news",
-      "headline": "Lawmakers Push Back Against Executive Branch Involvement in Corporate Boards",
+      "headline": "Lawmakers Criticize Executive Branch Intervention in Corporate Tech Scrutiny",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDItNkZxdFRZc3F6T284WldqMktadGJJcW12d0kwSEdRQU96Q2tZa3owTmF2LWdaem91ZW44Tkl6ZFA0UWZJZEs3a21mM2dfOS1JRTZnZGlXZmVYVi00MWxMb3pUT0twemljeEhtM3JnMTdreFpRSnBtdzQ3aWM5TGJtV3AybWx1RVByU0VJbHZkWDhlbXpTMlB0RjZnMnF0M05iZmRXdWRnN3ozUkI5WW9GeEtkME500gG-AUFVX3lxTFBlNnQ2clFHRkN5LWl5YjhsTXg4anFIaDEtQXJYQUNkVHF5MmwtYWdRek9qNFdja0JzWTRmVFNlRkdWRjhSdnVqblNBZGRHbWNTSi1YZkcweTNDZ3hXcDNYamFxTjdZbGVISFljM09Nc3BSckxCYWZXa3FPbTVPRV9GbDFoN3F4MExMZldsNG1ZejAzajAzQkZJMTFCbDduUVlIaXluc1loMXlrb1UzY19hOHZ3MnRtVDRxWWdtUEE?oc=5",
-      "prediction": "Congress will introduce bipartisan legislation prohibiting political appointments on corporate boards as a condition for receiving federal industrial subsidies within six months.",
+      "prediction": "A bipartisan congressional panel will introduce legislation within 90 days requiring formal public disclosures whenever executive staff communicate with independent regulatory agencies regarding active investigations.",
+      "grounded": false
+    },
+    {
+      "section": "us_news",
+      "headline": "Foiled Military Plot Highlights Ambitions to Target US Installations",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnJjZ2xsb0FmZGx2U1lCaUVBR012alJSdlJjVVdyaF8zbm9TRHh2TkdXSl9KTWNFa21LZy03TTFrdlRVbExYUHF4TUdDcGRMRTBMdVl1RGdzdFJoVG9BRGZFNVUwVHIzRjZ3a0VSQ3l1NkFnMzR5d3NGbnRwUk02ZkxacWZJTVZScnZQa3JiMnFDUWtSUGJ5SnJxWVRaanNBMFUxSFNTVFJhaFE3WHlnTXAxM3hIZXZm?oc=5",
+      "prediction": "Expect the Pentagon to request an emergency defense supplemental allocation of at least $2 billion for domestic installation protection within the next congressional budget cycle.",
+      "grounded": false
+    },
+    {
+      "section": "us_news",
+      "headline": "OPEC+ Stalls on Production Strategy as Member Rifts Widen",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+      "prediction": "OPEC+ will fail to implement formal quota increases at its next ministerial meeting, leading to informal overproduction that pushes Brent crude below $70 per barrel within 60 days.",
       "grounded": false
     },
     {
       "section": "indonesia",
-      "headline": "Indonesia Weighs Fuel Price Hike to Reduce Mounting Fiscal Deficit",
+      "headline": "Indonesia Considers Subsidized Fuel Price Increase to Ease Fiscal Deficit",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ3FHY0lKeGNiU2dYNEtfT1JlNFBqZDZVUFMwNHJ0WUI2MllTNF84dFprX1hYcG1oZThOeVoya0VXcnZWS2E0MnBXdUtqaXUzRGg2RGw2RHVmeG42VERkUkl5Y2dIRkF3VjUyeHI2XzlxclN1Nmc2ZjBEZUU5SFNId0FCVEdYVmxPWHBzNlVqeWZsQm9SRHE0eU5TSjNyMll1ZTJzSEp5NUtHMHhJWmg3N1pKTl9fdlBQcEtlRUYzcEpTUmZRbjRMSw?oc=5",
-      "prediction": "Bank Indonesia will keep policy rates on hold for at least two consecutive meetings following any fuel price hike to manage resulting second-round inflation.",
+      "prediction": "Bank Indonesia will pause rate cut plans for at least two quarters following the fuel price adjustment to anchor inflation expectations.",
+      "grounded": true
+    },
+    {
+      "section": "indonesia",
+      "headline": "Doubts Mount over New Capital as Key Agency Scraps Relocation",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc0Zka0pZQjUtZm9VVXpPYUxKVDlyVDhEdDRHZFV1bUJCb09wT281d2oxS3RzZWhta0J5TVNkNS1rNkpxZUNfa3pYcGZ2TFlaSEl3NjBIOVhqZFk2c0lRT3NDVVk0bE5ZX0g3cWJMb2RoaEFfNVYxT0NaTFZ6RTB1RmxHeXdmTUV0UkEwS2RtWXQ0cTI1NEJQSEl1akxxNHhFeUI0azdlZWd5OEZaaVVsMGJ6R09TMU5wSmU2Qy03a0k4MmFULVEwOHJFTzVQWlBOX1ZJ?oc=5",
+      "prediction": "The government will officially revise down its phase-one Nusantara infrastructure budget by at least 25% before the next fiscal budget release.",
       "grounded": false
     },
     {
       "section": "indonesia",
-      "headline": "Bank Indonesia Prioritizes Inflation Control and Currency Stability Through 2027",
+      "headline": "Authorities Arrest Three Individuals over Alleged Stock Price Manipulation",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkgxbUVVbGVSSWdqRUUzUW51T3hlRGlmMjhfcEVSVGJGbEp0aWFyc2RGci1OM1RlbG03eGdIZy03ajFVWUxNZUw5YXB1OWNjTFl6alBhb3VxMUdZV0w0YnZnTkpxWjNJUjB4T21oMlphemNiZEN2YmtXWW85N0RZM2c2S0k?oc=5",
+      "prediction": "The Financial Services Authority (OJK) will introduce stricter circuit-breaker mechanisms and free-float listing requirements for small-cap equities within 120 days.",
+      "grounded": false
+    },
+    {
+      "section": "indonesia",
+      "headline": "Bank Indonesia Prioritizes Currency Stability and Inflation Control for 2027",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb0RJRE1YanZVdmlEZlVQbzJXTnNneldUS3F0ZW1yOXN6eGQzNF9RcGxIdXVlaEZLbXpnaEdYdUtWZmpNaFY3UHRBNk5CeWtwUURkSmFCOUNNN1FFWXRyNUlOdURyVHlhOUNmU0tWRlBRVjFPQWhDT2xMQjBjTjhGTzlCeWE4MWoyRWhBSnJTdUplY00zR180c2pnOEE3cHVadUZ3bXNJUlN5YlNETXR2ekliaFY?oc=5",
-      "prediction": "Bank Indonesia will intervene heavily in foreign exchange markets and conduct SRBI auctions to hold the rupiah under Rp18,500/USD through Q2 2026.",
+      "prediction": "Bank Indonesia will keep its benchmark interest rate unchanged through the end of the next quarter despite slowing domestic GDP growth metrics.",
       "grounded": true
     },
     {
-      "section": "indonesia",
-      "headline": "New Capital City Relocation Faces Doubts as Jakarta Retains Priority",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDJpMkR1NWVfM3pzYXRZSWtWS0ZGY2dHVUt4LUVUSkp4ZHZtNUpKTmVhc1h1QXNSTVhNSWdsVTJjek1GOXJfQjNvSVZwZ1NCWVkzVVFwZ3BFbHBRcGxiNHJJT21hZXNwZ3ZlbjNhWXIzbVNMbE9pdkZoREk1d1ZNMnJTem1WUjJqX0hab3FnTjExUE5MUmk3dmkxTU1FTnNUVEtpcE9XczZLLVRQYUh1RXUxdnJ6ZEtKNHplWmpkTnRqQkJ6c2fSAcYBQVVfeXFMUGtyYkVQd1p4RmpKTFlBQXpHSHNyUndaY1ZtRHlhN0lLSmtMMkJBNDNQajQ4NFhNMXVnYnZoXzE4V3ZuLU1mdkN6MTdSSnltNG1DOUw2TkdrdXRKakFUXzVxTWl0NlpQS1p1TENUUnpyUlY1a2t5VTdYT2dRV1lXZ2FsUG5fNGw3SXJ0d3FqQ185MW9SVi1KYzVyQ3NDc1l3X01HYjhhVUdTWkdYcWRGYTVfVnhhdXhJb1BSSGJRdUxWbUw3eGd3?oc=5",
-      "prediction": "Total government capital expenditure allocations for Nusantara will be cut by over 30% in the upcoming budget revision.",
-      "grounded": false
-    },
-    {
-      "section": "indonesia",
-      "headline": "Indonesia Enacts Law Permitting Asset Seizures Without Criminal Convictions",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2NkNm1tRjQzOUpSdkktRFJLN1Vxd0hWajlOSkRPUjI5S3dUM0VuZlJEUTFpRkRHMEsyZHV5YnZBNVY4V193eW1BV0sweTBBWVBhVmhab1JtSzMwWmZZNmF5UzNpc252czhoTDJjT01jSHdfcXVjRjRmaGllcHdEUm9FZXBycTlrTTh2cTBDdnQxcms4Y0VxNGpWTGZkVFdHUThmWHdkRTZOMmNf?oc=5",
-      "prediction": "Foreign direct investment (FDI) inflows into domestic joint ventures will experience a temporary slowdown over the next two quarters as legal teams audit asset exposure.",
-      "grounded": false
-    },
-    {
       "section": "crypto_fx",
-      "headline": "Kraken Flash Crash Drops Bitcoin and XRP Prices by 70 Percent",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5",
-      "prediction": "Kraken will face formal regulatory inquiries from CFTC or SEC enforcement divisions regarding market order execution within 60 days.",
-      "grounded": false
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Surging US Dollar Triggers $1.6 Billion in Crypto Liquidations",
+      "headline": "Bitcoin Drops Below $70,000 Triggering Mass Derivatives Liquidations",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbmN2SHc5R3NaLW95Rkw4bzdvbzA5NldfS0ZDTFlES0hYZjAwVlBXS2t1bk5ocDJfZjlkS0NmTWFqUjdVWFVmYThReUxyWmFueEU5RXQ4NXZoRGxXS3N1UVc4enJueVdwdlZYc2xSQmtsVnNaZTJWWExFU0s5c1N1YjhJMkpIOGtxSmlQbEpveU44OWxSWUtJVC11R09KQlB4TktFd296RE5RODdicENOemhtZU5YLWxmdWhxc0RZZmt3Y24tN1ZES05vSFM5elVsVGYyNjRkUC00cTg?oc=5",
-      "prediction": "Bitcoin futures open interest on major exchanges will contract by at least 20% over the next two weeks as leverage resets.",
+      "prediction": "Bitcoin open interest on derivatives exchanges will contract by at least 20% over the next two weeks before spot prices stabilize.",
       "grounded": true
     },
     {
       "section": "crypto_fx",
-      "headline": "Bitcoin Moves in Unusually Tight Lockstep With Japanese Yen",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5",
-      "prediction": "Any Bank of Japan interest rate hike over the next quarter will trigger an immediate 5% to 10% drawdown in Bitcoin within 24 hours of the announcement.",
+      "headline": "Kraken Exchange Glitch Triggers Brief 70 Percent Flash Crash",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5",
+      "prediction": "The CFTC or state regulators will initiate a formal investigation into Kraken\u2019s execution policies and matching engine safeguards within 30 days.",
       "grounded": false
     },
     {
       "section": "crypto_fx",
-      "headline": "Bank Study Warns Dollar Stablecoins Threaten Emerging Market Currencies",
+      "headline": "Central Bank Study Warns Dollar Stablecoins Weaken Local Currencies",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVnBXTG1tNUpKWkRVaXhzNjR4QW9YcHZVeDdQckJwaUJaVVNnT0FiaU1tcmNjQjlRY3ZpYU1pcWdSZ0xsQ1E5cGliNGszbVhyWnpaaUpBclhIN3lISjRXczZFRkE4UmppS0xHVWkxWUljVTN1VEhLbWNfYmZKUmt0angzbGxPSHNRbk5ORDh2RHBwRHVLa0xHdG1pVzB0RHBNZ1NSOHNETU5GOFJSREdsaDVvanVKa2w1MW5ZTS15SU9LcE5nRkxF?oc=5",
-      "prediction": "At least two major emerging market central banks will impose strict regulatory bans or transaction limits on foreign dollar-backed stablecoins by year-end 2026.",
+      "prediction": "South Korea\u2019s financial regulators will propose strict domestic reserve backing and licensing requirements for all USD stablecoin issuers within six months.",
+      "grounded": false
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin Correlation with Japanese Yen Strengthens to Inverse High",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5",
+      "prediction": "Any surprise rate hike by the Bank of Japan will trigger an immediate 5-10% drawdown in Bitcoin spot prices within 24 hours of the announcement.",
       "grounded": true
     }
   ],
   "stories": [
     {
       "section": "tech",
-      "headline": "Nvidia Executives Face Capitol Hill Scrutiny Over AI Dominance",
-      "summary": "Chipmaker Nvidia is preparing for congressional hearings where US lawmakers plan to question executives regarding supply chain power, market concentration, and microchip sales to China.",
-      "view": "Congressional scrutiny on Nvidia will create short-term headline risk, but antitrust intervention will stall because the US government cannot afford to hobble its primary national champion in the AI arms race against China. Competitors like AMD and custom ASIC builders will gain slight sentiment momentum, but Nvidia's CUDA software moat ensures hardware buyers have nowhere else to turn for premier training clusters.",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3ZkYXRPcVRZeUswdTZ6ZHhQNWptc3I5S3VIZm1qc0plRWlQcVNuYm03Nl9YbEpXZHBiczhZdkdhcTBEMG0zRnA3VmY3dEVwdzdHMU5WaGJseUwyYWxNUnJqUkVwejRZeEZaRFhLeTI5Y2dEZS1mVFllN3RKVzU3ZW1DSWFkOUVwQng3a2dHdS1faV9tazMwNHV2QmZaM2lIQU1rdUhYaS13MkhvcDR6Qi1PZTJydw?oc=5"
-    },
-    {
-      "section": "tech",
-      "headline": "Enterprise Software Leader SAP Weighs 10,000 AI-Driven Layoffs",
-      "summary": "European software giant SAP is considering cutting up to 10,000 jobs as part of a major corporate restructuring to prioritize artificial intelligence products.",
-      "view": "SAP is taking a play from the Big Tech operational playbook, using AI restructuring as narrative cover to trim legacy headcount while protecting operating margins amid slowing enterprise software spending. Legacy implementation consultants lose out, while margin expansion will drive near-term outperformance for SAP stock against European software peers.",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRG9lSTVYbmlzVXAwc2ltVUtLUm5PM3dwYnA0OTJSUzRUQ0oxMEdxTmdYbm5jNm9BdmFKZmNUeXFIM0wtRW4wMTBlQnFFRmZiZ0IxVXhjc19TMFAtYkRVbTd6czhrcjlDcWo5TkVoZHoySTN1c1NkbGt0bGdjbDNVeA?oc=5"
-    },
-    {
-      "section": "tech",
-      "headline": "AI Startup Anthropic Launches IPO to Reignite Investor Appetite",
-      "summary": "Artificial intelligence startup Anthropic is pursuing a public stock listing during a volatile period for Silicon Valley tech valuations.",
-      "view": "Anthropic's public listing pursuit is a high-stakes gamble to secure institutional liquidity before its massive model training burn rate outpaces venture capital appetite. While early public investors get exposure to Claude's enterprise market share, the lack of near-term profitability will force a severe valuation haircut compared to its peak private funding rounds.",
+      "headline": "Anthropic Prepares IPO as Wall Street Reevaluates the AI Boom",
+      "summary": "AI start-up Anthropic is launching its public listing while investors grow increasingly cautious about the sector's profitability. The move offers a rare public valuation test for frontier AI companies.",
+      "view": "Anthropic launching an IPO amidst cooling AI sentiment is a defensive cash grab designed to lock in peak valuation before massive capital expenditure demands crush cash flows. Traditional software multiples are expanding while unprofitable AI wrapper models face margin compression, putting public retail investors at severe downside risk while early VCs secure liquidity.",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOFFaaTFOMmRsSmNwRlBQZTNqWUJhZXlDbzRYQk5TRWpoLVQ5R0trbFZySzNhQU9pa1JZRXE5Q2VhVTNBUVhxOFB2b0JiUVNLZHpWQkxsYW5EeHY5YW9jU09hNzFhbnMxMnctaVFaUTdyYnhGS1g2Z2pNU0pWdmlYUUtuR0pWR2ZnMVhMWHhjd3VweXMyd0h2X2ZRc9IBoAFBVV95cUxObFlSaHJnalF6bnZ6eDUwbTlYZGlPNjlFN2xxZ3Q1blZNREx3YTlQaWx4NEtXeHlEbmZqc0doTExsM1RXSXMzM05TaVEzTjIxd1N6OGVWYkFhZUZLaXZKZWkyLW5EaW85eHQtMk5FMUcxMmVkNmJwSHZOWWZpVUZVd1FROVJKYjBlWUxERUpxZTNYdUZ0aldWX3RIa0ZrUXR3?oc=5"
     },
     {
       "section": "tech",
-      "headline": "Tech Whistleblower Warns AI Safety Standards Are Being Neglected",
-      "summary": "A senior insider at a major tech company publicly warned that industry leaders are bypassing safety testing to launch products faster than competitors.",
-      "view": "Whistleblower revelations will accelerate regulatory momentum in Europe and the US, forcing tech majors to absorb higher compliance and auditing overhead. Frontier model developers lose speed-to-market advantage, while specialized third-party AI safety auditing firms win incoming enterprise compliance contracts.",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlVHTXZiY2xqeHEwTFk1WU1QbFZHamVuZnFSUThEYk9qZmJiNWYybmd6YWs1WElmbWZFbTFkSVVvcl9QUHFrSW5oQ0hMc2ZJOTFieGx4RzdLdUlzM183US1GdnFxS3dCd3AxX1JocUFDM0tKSUZLZlQ3bElPTXFBS1dWTWlzLUc5d2czZER1ZE1mRzBaMVJ4WDRLbDRYY0ZtUzhzZkkzSk9KdnV1?oc=5"
+      "headline": "SAP Considers Cutting 10,000 Jobs to Refocus on Artificial Intelligence",
+      "summary": "Enterprise software giant SAP is weighing up to 10,000 job cuts as it restructures around automated tools and AI services. The layoffs highlight how tech firms are reducing workforce expenses to fund heavy AI development.",
+      "view": "SAP\u2019s plan to axe up to 10,000 roles is a classic margin-preservation tactic masquerading as an AI transformation strategy. By cutting legacy enterprise support headcount to fund AI compute and specialized talent, SAP temporarily protects operating margins while shifting execution risk onto unproven automated enterprise workflows.",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRG9lSTVYbmlzVXAwc2ltVUtLUm5PM3dwYnA0OTJSUzRUQ0oxMEdxTmdYbm5jNm9BdmFKZmNUeXFIM0wtRW4wMTBlQnFFRmZiZ0IxVXhjc19TMFAtYkRVbTd6czhrcjlDcWo5TkVoZHoySTN1c1NkbGt0bGdjbDNVeA?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Nvidia Prepares for Tough Congressional Hearings Over Chip Export Controls",
+      "summary": "Nvidia executives are facing intense questioning from US lawmakers regarding hardware sales and overseas distribution channels. Lawmakers are investigating how restricted technology may have reached foreign markets despite embargoes.",
+      "view": "Congressional scrutiny over Nvidia\u2019s overseas distribution channels exposes systemic leakage in US chip export controls across Middle Eastern and Southeast Asian intermediaries. While Washington threatens tighter compliance mandates, Jensen Huang will argue that unilateral US restrictions simply cede foreign market share to Huawei without stopping illicit transshipments.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3ZkYXRPcVRZeUswdTZ6ZHhQNWptc3I5S3VIZm1qc0plRWlQcVNuYm03Nl9YbEpXZHBiczhZdkdhcTBEMG0zRnA3VmY3dEVwdzdHMU5WaGJseUwyYWxNUnJqUkVwejRZeEZaRFhLeTI5Y2dEZS1mVFllN3RKVzU3ZW1DSWFkOUVwQng3a2dHdS1faV9tazMwNHV2QmZaM2lIQU1rdUhYaS13MkhvcDR6Qi1PZTJydw?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Tech Groups Push EU to Abandon Proposed Regional Digital Taxes",
+      "summary": "Industry lobbying group ITI called on European Union officials to drop digital service tax proposals from their upcoming budget framework. Tech firms argue that regional levies create unfair double taxation and penalize global platforms.",
+      "view": "Big Tech\u2019s lobby against EU digital taxes is a desperate rearguard action against inevitable European fiscal nationalism. Regional levies hit high-margin advertising and cloud revenue directly at the gross level, threatening European earnings for US giants who can no longer funnel profits through low-tax jurisdictions like Ireland.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOEJtTTctendGS203SFNnaTg4NnE4UVVMWGxhUk5YaTY4V1RhVlRuWHFfSHhremlzZ1ZFSVlVaUFrUE03STdjV0NoRkhrNEYxZm44REcxUVJWaFcwN09uUDhoaXRZdFBKd19wd1hGT2FRTE9ZTTVYT3QxRjVuelJzYnIxMml3OGpPR0V1TVQzNElnVl9sZlJWMnp2ajNLdmt5Y01PWUhNNzVSeW56X0diWHJvRjdGeTM3?oc=5"
     },
     {
       "section": "markets",
-      "headline": "Dow Caps Strongest Weekly Rally Since 2022 on Holiday Volume",
-      "summary": "The Dow Jones Industrial Average gained nearly 600 points to finish its best trading week in two years as stock markets rebounded after Thanksgiving.",
-      "view": "Thin holiday liquidity amplified this 600-point rally, masking underlying structural weakness in cyclical industrial components. Institutional managers engaged in mechanical end-of-month window dressing, creating a tactical bear trap for retail investors chasing momentum into December.",
+      "headline": "Stocks Rally Sharply to Complete Best Trading Week in Years",
+      "summary": "The Dow Jones Industrial Average jumped nearly 600 points to finish a strong weekly rally across major US indexes. Strong earnings commentary and a rebound in beaten-down tech stocks drove the buying surge.",
+      "view": "The broad weekly rally is a short-squeezing relief rally rather than the start of a durable bull leg. While index levels surged on earnings relief, micro-cap breadth and persistent weakness in key tech names like Nvidia reveal an underlying market rotation out of high-beta AI leaders into defensive value.",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jcmRfRzk2ZGwtRmpwS3RZYlhaTHdzQUFsOUFMeWlmdUJoQjlSb2FDUFJyaWtFUGw3VmdQVVJRZTFzbHBybHV0T0xyQlFNUVB4SDlmbWk1V0pEQXcyVmwtenNJWE82dV9VUkVKVGJ3QVRCOXNpSEpr0gF8QVVfeXFMTjFBd1l1a2dUcEE1SjBNRGpXVkJBcVBLdjM3M04zVGJxUnNmVk1qejMxZm1WV0xYdi0tNW4tQ2xHSkpzNjhxZkZ0amRPeldHT2RRai11VlNxUXhWTHhQa3pianhxX0hoWnNMRzVKYXBrR2wwMW16UGc0dlpVbQ?oc=5"
     },
     {
       "section": "markets",
-      "headline": "American Household Assets Hit Record Exposure to Stock Market",
-      "summary": "A historic proportion of wealth held by ordinary US families is now invested in equities, leaving middle-class finances deeply exposed to market swings.",
-      "view": "With American households holding a record 40% of their wealth in equities and over $450 billion flooding into equity funds, consumer spending is now dangerously tethered to stock market valuations via the wealth effect. Asset managers and trading platforms profit short-term, but middle-class balance sheets face systemic tail risk if elevated multiples mean-revert.",
+      "headline": "American Households Hold Record Share of Wealth in Stock Market",
+      "summary": "Data shows US consumers now hold a higher proportion of their net worth in equities than at almost any point in modern history. The trend reflects broad participation through index funds, retirement accounts, and trading apps.",
+      "view": "US household equity exposure reaching 40% represents an extreme late-cycle retail vulnerability. As passive indexation forces retirement capital into overvalued mega-caps, any sharp macro downturn will trigger a reverse wealth effect, hitting consumer spending far faster than in prior cycles.",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5"
     },
     {
       "section": "markets",
-      "headline": "South Korea\u2019s Stock Boom Collapses After Massive Retail-Driven Rally",
-      "summary": "South Korean stocks experienced a sharp market drop, unwinding much of a historic 116 percent market run driven by individual traders.",
-      "view": "The rapid unwinding of Korea's 116% retail-driven rally highlights the danger of margin-fueled FOMO trading in concentrated tech and battery stocks. Institutional short sellers and foreign macro funds profit as retail leverage gets liquidated, while domestic retail sentiment will remain severely depressed for quarters.",
+      "headline": "South Korea Stock Market Collapses After Extraordinary Multi-Year Surge",
+      "summary": "South Korea's stock market experienced a dramatic downturn, wiping out profits after a record-setting double-digit rally. Analysts point to retail leverage unwinding and foreign capital outflows as main triggers.",
+      "view": "The sharp unwinding of South Korea's stock market highlights the acute vulnerability of retail-heavy markets dominated by leveraged margin bets and rapid foreign capital flight. Foreign funds dumped tech-heavy Kospi holdings as global AI sentiment soured, exposing domestic retail traders to cascading margin calls and forced liquidations.",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHZZYTVLR3B2WE1oVXJ5VXFDc1lPZzhvTzktOUpGa2ktTENxZVd2REU3ZGduUHJ5M2pmaGZQMzFOQUxYMV9iQ2tfT3g0aHlJQW1MS2Z2bEphQnhiTjlfNHVxWktZXzBiTWdMOTFIU0ZYMm82M21XU2tJU1dnR2NvcDJLU3luUGF6N19tYnRBSTFfRVdFQTVvdlJiWWFubzB4b184NDAxNENGM2FoMWozRg?oc=5"
     },
     {
       "section": "markets",
-      "headline": "Nasdaq Prepares Extended Trading Hours to Attract Overseas Capital",
-      "summary": "Stock exchange operator Nasdaq plans to widen its daily trading window to enable round-the-clock stock trading for domestic and international investors.",
-      "view": "Shifting to 23-hour trading is a structural win for Nasdaq exchange revenues, capturing lucrative Asian and European retail order flow during their daylight hours. However, lower liquidity during overnight sessions will lead to wider bid-ask spreads and heightened gap risk for megacap tech equities.",
+      "headline": "Nasdaq Plans Expanded Trading Hours to Capture Global Overnight Volume",
+      "summary": "The Nasdaq exchange is moving to significantly lengthen its daily trading hours for listed stocks. The change aims to capture trading demand from overseas investors in Asian and European time zones.",
+      "view": "Nasdaq\u2019s push for 23-hour weekday trading is a strategic bid to capture market share from off-exchange liquidity pools and crypto exchanges operating round-the-clock. While it gives institutional desks continuous execution capabilities, thin overnight liquidity will exacerbate order-book imbalances and drive higher volatility during Asia-Europe handoffs.",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkkta2tGQnpUVVYzR1VPMXgxRjRHXzdZLThiN0hDRTc0X0xxeFE2ZFJycGJDcWd5cWFkQmVMUF9qeENWVFBIMGFRSnhfWm0tZFdEMW5IN2V5aFlmOEozSFFhN2dOSGhpeDk0SXJEMTdwajY5LUgweEJYMTZzU2Z6d2piWGpWYzdSdlHSAY8BQVVfeXFMTWdRN29SelpSXzZlaHBsM0dtbkRVUE1LZE1oc0RGOG5mZWNLMlAzTl80NDBRR2tlU3FBZC1mWnp2VVR2MTJNY1I2VnVEOVVnSURMVG1OeHJrLUJnU2J4bTRYLXNvdzFBRXdNOEtmV2Y1bmFFTlZSamxrTnZ1b3h1aWs2Um04Q1g2MTNaVlc4MXc?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "US Shoppers Spend Record $13.1 Billion Online for Black Friday",
-      "summary": "E-commerce sales jumped to $13.1 billion on Black Friday as deal-seeking consumers relied heavily on promotional discounts and installment payment apps.",
-      "view": "Adobe's analytics data showing $13.1 billion in online spending proves top-line consumer resilience, but the underlying reliance on deep discounts and Buy Now, Pay Later apps signals margin compression for retailers. E-commerce platforms like Amazon win volume, but traditional brick-and-mortar merchants and brand margins take a hit.",
+      "headline": "Online Shoppers Spend Record $13.1 Billion on Black Friday",
+      "summary": "Consumers spent $13.1 billion online during Black Friday, breaking previous records despite elevated living costs. E-commerce platforms reported strong sales driven by heavy discounts and flexible payment options.",
+      "view": "Record Black Friday e-commerce spending reflects elevated price inflation and heavy promotional discounting rather than underlying consumer health. Consumers relied heavily on Buy-Now-Pay-Later (BNPL) platforms and high-interest credit cards to front-load holiday purchases, pulling demand forward from December and setting up retailers for a weak Q1 margin profile.",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNem13d3dkRnItWDU0ZXhGb3ZNX1ozUUZkbXdHMWVBb2lhZHNWa2Q1WUlvcHVmNUpneURuRk9FUTVHT1VEZWZlRmhuTmpoalQ2anR5ZTVjVzlzX2V3OU1CX2d0V05NY1A3VGQtdmZnbEJpN2tPU1RqZ3pBMEtTMHVnT3I3RXc4Zkk0RmlvRUNXTENsYVBSaFBFRUVvVnNoUEllUjFfMnNlRktCdHUweXkw?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Republicans Debate Strategy Following Significant Midterm Election Losses",
-      "summary": "GOP leaders are locked in internal arguments over candidate selection and political strategy after losing key congressional seats in competitive districts.",
-      "view": "Strategic analyses from Morgan Stanley and Chatham House highlight that the GOP's internal division between MAGA populism and traditional fiscal conservatism creates governance gridlock in Washington. This split reduces the risk of aggressive new tariff legislation, benefiting import-dependent sectors like retail and consumer electronics while hurting defense contractors expecting tax-cut extensions.",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkRyVV9rWENYU04wMWVsaWFKSFFGSU5ZUzZTOFFTSTdURDl4S0ZrYlkwYS04ZTdmQVI1QUpTWTBOQmVUSmc0QmFGQ29ibWtsblFnYkptODBwTnpNSU5jTjBMZDEtZ19yOEVOOHF0cU8wR3hLNC0yZVRnVnN6SEd1eXd0LTd1Z3BYd0hPVmhMOThkU19kODFfSzNnQm9Udw?oc=5"
-    },
-    {
-      "section": "us_news",
-      "headline": "Post-Thanksgiving Travel Disrupted by Severe Weather Across US",
-      "summary": "Bad weather and high travel volume created severe delays and cancellations across major US highway corridors and airports over the holiday weekend.",
-      "view": "Severe holiday storm disruptions will hit airline Q4 operational margins hard as re-booking costs, crew re-positioning, and voucher payouts surge. Legacy carriers like United and Delta absorb short-term cost spikes, while local hospitality and airport concessionaires lose out on high-margin holiday foot traffic.",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGtZRDdwMV8yUTlydk56QmU3cDYzcFZwSU1kV255S1JyR0g2bXdfT2FjNmRuai1odU1BLU4tMkcwRW9sbzRZZzNyV0hqREhMczVyMTdrajROM3BXOFFJMWpwR1hSMlpVREE2WGcwTGVacmc2V1VxUl9fcWRHbXFSSjBRNTMzZjMxR1RkbktqOGxoTGNPTWpSTjhfUVo1QQ?oc=5"
-    },
-    {
-      "section": "us_news",
-      "headline": "Lawmakers Push Back Against Executive Branch Involvement in Corporate Boards",
-      "summary": "Congressional leaders publicly criticized top-level political interference in private sector corporate governance and executive appointments within semiconductor firms.",
-      "view": "Congressional pushback against White House governance mandates in CHIPS Act recipients protects corporate decision-making, reassuring institutional investors fearful of state capitalism. Semiconductor board members win operational autonomy, while political appointees lose leverage in steering domestic manufacturing allocations.",
+      "headline": "Lawmakers Criticize Executive Branch Intervention in Corporate Tech Scrutiny",
+      "summary": "Congressional representatives raised concerns after political figures stepped into executive oversight matters involving major semiconductor companies. Lawmakers argued that executive branch meddling undermines independent regulatory processes.",
+      "view": "Executive branch interference in semiconductor regulation undermines the perceived independence of antitrust and export regulators, turning trade enforcement into a transactional tool. This politicization hurts domestic chipmakers by creating regulatory uncertainty, leaving institutional capital reluctant to underwrite multi-year fab investments.",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDItNkZxdFRZc3F6T284WldqMktadGJJcW12d0kwSEdRQU96Q2tZa3owTmF2LWdaem91ZW44Tkl6ZFA0UWZJZEs3a21mM2dfOS1JRTZnZGlXZmVYVi00MWxMb3pUT0twemljeEhtM3JnMTdreFpRSnBtdzQ3aWM5TGJtV3AybWx1RVByU0VJbHZkWDhlbXpTMlB0RjZnMnF0M05iZmRXdWRnN3ozUkI5WW9GeEtkME500gG-AUFVX3lxTFBlNnQ2clFHRkN5LWl5YjhsTXg4anFIaDEtQXJYQUNkVHF5MmwtYWdRek9qNFdja0JzWTRmVFNlRkdWRjhSdnVqblNBZGRHbWNTSi1YZkcweTNDZ3hXcDNYamFxTjdZbGVISFljM09Nc3BSckxCYWZXa3FPbTVPRV9GbDFoN3F4MExMZldsNG1ZejAzajAzQkZJMTFCbDduUVlIaXluc1loMXlrb1UzY19hOHZ3MnRtVDRxWWdtUEE?oc=5"
     },
     {
+      "section": "us_news",
+      "headline": "Foiled Military Plot Highlights Ambitions to Target US Installations",
+      "summary": "US defense officials uncovered a disrupted plot targeting military bases, pointing to persistent foreign security threats. The incident highlights vulnerability risks for overseas security infrastructure.",
+      "view": "The disruption of a plot against domestic military bases underscores escalating asymmetric warfare risks, which will force the Department of Defense to reallocate capital from offensive hardware toward perimeter physical security and intelligence integration. Defense contractors specializing in base security, biometrics, and electronic counter-measures stand to gain lucrative sole-source contract revisions.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnJjZ2xsb0FmZGx2U1lCaUVBR012alJSdlJjVVdyaF8zbm9TRHh2TkdXSl9KTWNFa21LZy03TTFrdlRVbExYUHF4TUdDcGRMRTBMdVl1RGdzdFJoVG9BRGZFNVUwVHIzRjZ3a0VSQ3l1NkFnMzR5d3NGbnRwUk02ZkxacWZJTVZScnZQa3JiMnFDUWtSUGJ5SnJxWVRaanNBMFUxSFNTVFJhaFE3WHlnTXAxM3hIZXZm?oc=5"
+    },
+    {
+      "section": "us_news",
+      "headline": "OPEC+ Stalls on Production Strategy as Member Rifts Widen",
+      "summary": "OPEC+ ministers failed to reach consensus on longer-term oil production targets during recent negotiations. Internal disagreements over country output quotas continue to stall unified policy decisions.",
+      "view": "Internal OPEC+ friction between Saudi Arabia and overproducing members like the UAE and Iraq signals the structural decay of the cartel's pricing power. As quota compliance breaks down, Saudi Arabia will ultimately be forced to choose between defending oil prices through solo market-share sacrifice or opening the taps to punish non-compliant members in a price war.",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5"
+    },
+    {
       "section": "indonesia",
-      "headline": "Indonesia Weighs Fuel Price Hike to Reduce Mounting Fiscal Deficit",
-      "summary": "Indonesian officials are considering reductions in state energy subsidies, which would raise domestic retail fuel prices to ease budget pressures.",
-      "view": "Reducing energy subsidies is a necessary step for Indonesia to preserve its fiscal deficit cap, reassuring sovereign bond markets at the expense of domestic consumption. State energy firm Pertamina and bondholders benefit from reduced state budget strain, while lower-income households and retail consumer stocks face immediate margin pressure.",
+      "headline": "Indonesia Considers Subsidized Fuel Price Increase to Ease Fiscal Deficit",
+      "summary": "Indonesian officials are discussing raising state-subsidized fuel prices as rising global energy costs strain the national budget. A price hike would mark the first major adjustment to fuel subsidies in several years.",
+      "view": "Jakarta raising subsidized fuel prices is a fiscally necessary move to preserve the statutory 3% budget deficit ceiling amidst volatile global oil prices. While the policy strengthens long-term fiscal discipline and defends the Rupiah, it immediately hits domestic consumer purchasing power and risks triggering short-term headline inflation spikes.",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ3FHY0lKeGNiU2dYNEtfT1JlNFBqZDZVUFMwNHJ0WUI2MllTNF84dFprX1hYcG1oZThOeVoya0VXcnZWS2E0MnBXdUtqaXUzRGg2RGw2RHVmeG42VERkUkl5Y2dIRkF3VjUyeHI2XzlxclN1Nmc2ZjBEZUU5SFNId0FCVEdYVmxPWHBzNlVqeWZsQm9SRHE0eU5TSjNyMll1ZTJzSEp5NUtHMHhJWmg3N1pKTl9fdlBQcEtlRUYzcEpTUmZRbjRMSw?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Bank Indonesia Prioritizes Inflation Control and Currency Stability Through 2027",
-      "summary": "Bank Indonesia reaffirmed that its main monetary focus through 2027 will be defending rupiah exchange rates and containing domestic price increases.",
-      "view": "With the rupiah breaching record lows beyond Rp18,000 per USD alongside MSCI portfolio outflow concerns, Bank Indonesia\u2019s commitment to rate stability prioritizes capital preservation over domestic growth. Foreign debt-heavy corporations win currency predictability, but domestic borrowers and credit growth face elevated interest rate drag through 2027.",
+      "headline": "Doubts Mount over New Capital as Key Agency Scraps Relocation",
+      "summary": "Indonesia's financial oversight agency cancelled plans to move its primary office to the new capital city, Nusantara. The U-turn adds to growing skepticism about the timeline and viability of the flagship megaproject.",
+      "view": "The financial oversight agency pulling out of the Nusantara relocation marks the beginning of institutional abandonment for Indonesia\u2019s ambitious new capital project. With government agencies resisting relocation and foreign direct investment failing to cover the 80% private funding target, the project risks morphing into an unsustainable fiscal sinkhole for the state budget.",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc0Zka0pZQjUtZm9VVXpPYUxKVDlyVDhEdDRHZFV1bUJCb09wT281d2oxS3RzZWhta0J5TVNkNS1rNkpxZUNfa3pYcGZ2TFlaSEl3NjBIOVhqZFk2c0lRT3NDVVk0bE5ZX0g3cWJMb2RoaEFfNVYxT0NaTFZ6RTB1RmxHeXdmTUV0UkEwS2RtWXQ0cTI1NEJQSEl1akxxNHhFeUI0azdlZWd5OEZaaVVsMGJ6R09TMU5wSmU2Qy03a0k4MmFULVEwOHJFTzVQWlBOX1ZJ?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Authorities Arrest Three Individuals over Alleged Stock Price Manipulation",
+      "summary": "Indonesian regulators arrested three individuals involved in an artificial price-pumping scheme targeting small-cap stocks. Officials allege the group manipulated daily market volumes to deceive retail investors.",
+      "view": "Regulators cracking down on small-cap pump-and-dump schemes demonstrates a welcome tightening of Indonesia Stock Exchange (IDX) market surveillance. However, targeting retail manipulators without structural enforcement against institutional insider networks leaves systemic governance deficits unaddressed, keeping foreign institutional inflows muted.",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkgxbUVVbGVSSWdqRUUzUW51T3hlRGlmMjhfcEVSVGJGbEp0aWFyc2RGci1OM1RlbG03eGdIZy03ajFVWUxNZUw5YXB1OWNjTFl6alBhb3VxMUdZV0w0YnZnTkpxWjNJUjB4T21oMlphemNiZEN2YmtXWW85N0RZM2c2S0k?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Bank Indonesia Prioritizes Currency Stability and Inflation Control for 2027",
+      "summary": "Bank Indonesia announced that its primary monetary policy focus will remain on stabilizing the rupiah and keeping inflation low. Central bank officials signalled caution regarding aggressive interest rate cuts.",
+      "view": "Bank Indonesia\u2019s commitment to prioritizing rupiah stability signals that monetary policy will remain hawkish to counter external capital flight and severe currency depreciation pressures. By maintaining elevated policy rate differentials against the Federal Reserve, BI protects sovereign debt markets but imposes persistent borrowing cost drag on domestic commercial credit expansion.",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb0RJRE1YanZVdmlEZlVQbzJXTnNneldUS3F0ZW1yOXN6eGQzNF9RcGxIdXVlaEZLbXpnaEdYdUtWZmpNaFY3UHRBNk5CeWtwUURkSmFCOUNNN1FFWXRyNUlOdURyVHlhOUNmU0tWRlBRVjFPQWhDT2xMQjBjTjhGTzlCeWE4MWoyRWhBSnJTdUplY00zR180c2pnOEE3cHVadUZ3bXNJUlN5YlNETXR2ekliaFY?oc=5"
     },
     {
-      "section": "indonesia",
-      "headline": "New Capital City Relocation Faces Doubts as Jakarta Retains Priority",
-      "summary": "Shifted administrative focus and funding reallocation have raised renewed skepticism regarding the timeline and scope of moving Indonesia's capital to Nusantara.",
-      "view": "De-prioritizing funding for Nusantara reflects fiscal pragmatism, as high sovereign debt obligations force the government to focus on immediate economic subsidies. Jakarta real estate developers and infrastructure operators win a lease on life, while early-stage contractors in East Kalimantan face severe revenue write-downs.",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDJpMkR1NWVfM3pzYXRZSWtWS0ZGY2dHVUt4LUVUSkp4ZHZtNUpKTmVhc1h1QXNSTVhNSWdsVTJjek1GOXJfQjNvSVZwZ1NCWVkzVVFwZ3BFbHBRcGxiNHJJT21hZXNwZ3ZlbjNhWXIzbVNMbE9pdkZoREk1d1ZNMnJTem1WUjJqX0hab3FnTjExUE5MUmk3dmkxTU1FTnNUVEtpcE9XczZLLVRQYUh1RXUxdnJ6ZEtKNHplWmpkTnRqQkJ6c2fSAcYBQVVfeXFMUGtyYkVQd1p4RmpKTFlBQXpHSHNyUndaY1ZtRHlhN0lLSmtMMkJBNDNQajQ4NFhNMXVnYnZoXzE4V3ZuLU1mdkN6MTdSSnltNG1DOUw2TkdrdXRKakFUXzVxTWl0NlpQS1p1TENUUnpyUlY1a2t5VTdYT2dRV1lXZ2FsUG5fNGw3SXJ0d3FqQ185MW9SVi1KYzVyQ3NDc1l3X01HYjhhVUdTWkdYcWRGYTVfVnhhdXhJb1BSSGJRdUxWbUw3eGd3?oc=5"
-    },
-    {
-      "section": "indonesia",
-      "headline": "Indonesia Enacts Law Permitting Asset Seizures Without Criminal Convictions",
-      "summary": "New legal measures grant Indonesian authorities the power to confiscate assets linked to financial crimes without securing a formal criminal conviction first.",
-      "view": "Non-conviction-based asset forfeiture strengthens anti-corruption enforcement, but introduces significant jurisdictional and regulatory risk for private enterprise. State tax and anti-graft agencies gain immense power, while domestic tycoons and foreign investors face heightened risk of arbitrary asset freezing.",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2NkNm1tRjQzOUpSdkktRFJLN1Vxd0hWajlOSkRPUjI5S3dUM0VuZlJEUTFpRkRHMEsyZHV5YnZBNVY4V193eW1BV0sweTBBWVBhVmhab1JtSzMwWmZZNmF5UzNpc252czhoTDJjT01jSHdfcXVjRjRmaGllcHdEUm9FZXBycTlrTTh2cTBDdnQxcms4Y0VxNGpWTGZkVFdHUThmWHdkRTZOMmNf?oc=5"
-    },
-    {
       "section": "crypto_fx",
-      "headline": "Kraken Flash Crash Drops Bitcoin and XRP Prices by 70 Percent",
-      "summary": "A sudden liquidity shortfall on crypto exchange Kraken caused Bitcoin and XRP prices to plunge over 70 percent within seconds before quickly recovering.",
-      "view": "Kraken's 70% flash crash exposes paper-thin order book depth and fragile market-maker connectivity during high-volatility events. High-frequency algorithmic arbitrageurs profit by snapping up deeply discounted assets, while retail leveraged traders suffer permanent automated liquidations.",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5"
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Surging US Dollar Triggers $1.6 Billion in Crypto Liquidations",
-      "summary": "Bitcoin broke below $70,000 as a strengthening US dollar forced over $1.6 billion in bullish leveraged crypto trades to close automatically.",
-      "view": "Despite robust institutional ETF inflows like BlackRock\u2019s IBIT attracting nearly $600 million, macro dollar strength triggered a massive $1.6 billion leverage wipeout as derivative markets over-extended. Macro USD buyers win, while retail long position holders taking high leverage on offshore exchanges suffer massive liquidations.",
+      "headline": "Bitcoin Drops Below $70,000 Triggering Mass Derivatives Liquidations",
+      "summary": "Bitcoin fell below the key $70,000 price floor, triggering over $1.6 billion in automated liquidations across crypto exchanges. The decline followed a surging US dollar and broader profit-taking across digital assets.",
+      "view": "Bitcoin breaking below $70,000 exposes the fragility of over-leveraged long positions across offshore derivatives venues. As cascading automated liquidations clear out speculative open interest, spot market liquidity will dictate price action, favoring institutional accumulation at major support levels over retail leverage trading.",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbmN2SHc5R3NaLW95Rkw4bzdvbzA5NldfS0ZDTFlES0hYZjAwVlBXS2t1bk5ocDJfZjlkS0NmTWFqUjdVWFVmYThReUxyWmFueEU5RXQ4NXZoRGxXS3N1UVc4enJueVdwdlZYc2xSQmtsVnNaZTJWWExFU0s5c1N1YjhJMkpIOGtxSmlQbEpveU44OWxSWUtJVC11R09KQlB4TktFd296RE5RODdicENOemhtZU5YLWxmdWhxc0RZZmt3Y24tN1ZES05vSFM5elVsVGYyNjRkUC00cTg?oc=5"
     },
     {
       "section": "crypto_fx",
-      "headline": "Bitcoin Moves in Unusually Tight Lockstep With Japanese Yen",
-      "summary": "Statistical data shows Bitcoin\u2019s inverse correlation with the USD/JPY currency pair reached -0.90, linking digital asset prices to Japanese yen movements.",
-      "view": "The tight -0.90 correlation between Bitcoin and USD/JPY confirms that crypto has become an explicit proxy trade for global yen carry trade unwinding. Macro hedge funds using yen loans to finance risk assets lose their carry trade leverage, while macro FX traders win by using BTC as a liquid proxy for Japanese monetary policy.",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5"
+      "headline": "Kraken Exchange Glitch Triggers Brief 70 Percent Flash Crash",
+      "summary": "A brief technical disruption on crypto exchange Kraken caused spot prices for Bitcoin and XRP to temporarily plummet by over 70 percent. The exchange confirmed that execution orders matched during the glitch will stand.",
+      "view": "Kraken's decision to honor execution orders during a 70% flash crash exposes severe platform risk and destroys retail trust in centralized order execution. Allowing systemic engine failures to execute off-market fills rewards predatory liquidator bots at the direct expense of retail users whose stop-losses were forcibly triggered, inviting intense regulatory intervention.",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5"
     },
     {
       "section": "crypto_fx",
-      "headline": "Bank Study Warns Dollar Stablecoins Threaten Emerging Market Currencies",
-      "summary": "A study by the Bank of Korea concluded that widespread use of US dollar-backed stablecoins weakens local monetary policy and devalues national currencies.",
-      "view": "Research from the Bank of Korea, Council on Foreign Relations, and international central banks highlights that dollar-backed stablecoins are driving rapid digital dollarization in emerging markets, eroding central bank control over domestic liquidity. Issuers like Tether and Circle win massive reserve yield, while emerging market central banks lose control over capital controls and domestic monetary transmission.",
+      "headline": "Central Bank Study Warns Dollar Stablecoins Weaken Local Currencies",
+      "summary": "A new Bank of Korea study found that widespread use of US dollar-backed stablecoins can erode local currency demand in emerging markets. Researchers warned that digital dollarization poses risks to national monetary autonomy.",
+      "view": "The Bank of Korea\u2019s warning on dollar stablecoins highlights central banks' growing fear of digital dollarization undermining local monetary sovereignty in emerging economies. By offering accessible yield-bearing or stable USD proxies, digital assets accelerate domestic currency capital flight during macro stress, forcing central banks to push aggressively for restrictive stablecoin regulations or state-controlled CBDCs.",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVnBXTG1tNUpKWkRVaXhzNjR4QW9YcHZVeDdQckJwaUJaVVNnT0FiaU1tcmNjQjlRY3ZpYU1pcWdSZ0xsQ1E5cGliNGszbVhyWnpaaUpBclhIN3lISjRXczZFRkE4UmppS0xHVWkxWUljVTN1VEhLbWNfYmZKUmt0angzbGxPSHNRbk5ORDh2RHBwRHVLa0xHdG1pVzB0RHBNZ1NSOHNETU5GOFJSREdsaDVvanVKa2w1MW5ZTS15SU9LcE5nRkxF?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin Correlation with Japanese Yen Strengthens to Inverse High",
+      "summary": "Financial data shows Bitcoin's price correlation with the Japanese yen reached a strong negative 0.90 inverse rating. The relationship indicates that yen movements are increasingly linked to global crypto risk sentiment.",
+      "view": "The strong inverse correlation (-0.90) between Bitcoin and the Japanese yen confirms that crypto acts as a pure high-beta liquidity proxy tied directly to global yen carry trade dynamics. When the yen strengthens via BOJ rate hikes, carry-trade unwinding forces global risk reduction, draining capital directly out of crypto markets.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5"
     }
   ]
 }
