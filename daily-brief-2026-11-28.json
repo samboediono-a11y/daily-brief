@@ -6,42 +6,54 @@
       "headline": "Nvidia Prepares for Congressional Scrutiny over Monopoly and AI Power",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3ZkYXRPcVRZeUswdTZ6ZHhQNWptc3I5S3VIZm1qc0plRWlQcVNuYm03Nl9YbEpXZHBiczhZdkdhcTBEMG0zRnA3VmY3dEVwdzdHMU5WaGJseUwyYWxNUnJqUkVwejRZeEZaRFhLeTI5Y2dEZS1mVFllN3RKVzU3ZW1DSWFkOUVwQng3a2dHdS1faV9tazMwNHV2QmZaM2lIQU1rdUhYaS13MkhvcDR6Qi1PZTJydw?oc=5",
       "prediction": "Expect congressional hearings within Q2 where Nvidia executives maintain current pricing structures, but commit to expanded domestic university research programs to defuse regulatory momentum.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No fresh headlines were found regarding Nvidia congressional scrutiny or executive testimony."
     },
     {
       "section": "tech",
       "headline": "Software Giant SAP Prepares Up to 10,000 AI Job Cuts",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRG9lSTVYbmlzVXAwc2ltVUtLUm5PM3dwYnA0OTJSUzRUQ0oxMEdxTmdYbm5jNm9BdmFKZmNUeXFIM0wtRW4wMTBlQnFFRmZiZ0IxVXhjc19TMFAtYkRVbTd6czhrcjlDcWo5TkVoZHoySTN1c1NkbGt0bGdjbDNVeA?oc=5",
       "prediction": "SAP will report operating margin expansion of at least 150 basis points in its first full-year earnings report post-restructuring.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The fresh headlines discuss Cognizant earnings rather than SAP's post-restructuring operating margins."
     },
     {
       "section": "tech",
       "headline": "Europe Launches Industrial Push to Shield Sovereign Quantum Tech",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRGRSOW5JdWhoUDA5TE5iX0lzQUdtaW9jcExpQW1LelFxeExHNW1Hc1AzN2dkQkQ4M1EyNE9VcDc1WnZnbnZNeUVxRHM1d09DdTVObkZwUzgtYklaZktqZmpRdEVHbU14akdVZWpIcTF6U0dKVGhqY2JvWkVwTnZIT0Jra1FsdnhtbHA1RWJTc195N25pNVRKc0pwbTJCM3ZST1RNRVNyTjhrR0tEVWQydUlUQV8tSkxpQno0X01CVXo1MVNLR2ljQ2c5aDdiS2ZHeDBGWi03VHh3UnFZZlZkRFZpcFFTYy13N0hR?oc=5",
       "prediction": "EU sovereign funds will announce a joint mandate allocating at least \u20ac1 billion in direct procurement contracts to domestic quantum hardware startups within 12 months.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The fresh headline does not contain information regarding EU sovereign fund mandates or quantum hardware procurement."
     },
     {
       "section": "tech",
       "headline": "Tech Executive Warns Industry Has Abandoned AI Safety Guardrails",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlVHTXZiY2xqeHEwTFk1WU1QbFZHamVuZnFSUThEYk9qZmJiNWYybmd6YWs1WElmbWZFbTFkSVVvcl9QUHFrSW5oQ0hMc2ZJOTFieGx4RzdLdUlzM183US1GdnFxS3dCd3AxX1JocUFDM0tKSUZLZlQ3bElPTXFBS1dWTWlzLUc5d2czZER1ZE1mRzBaMVJ4WDRLbDRYY0ZtUzhzZkkzSk9KdnV1?oc=5",
       "prediction": "At least one commercial AI laboratory executive will be called to testify before a Senate committee regarding frontier model safety protocols within the next six months.",
-      "grounded": true
+      "grounded": true,
+      "status": "held_up",
+      "note": "Fresh headlines confirm a Senate hearing on 'Rogue AI: Securing the Homeland Against AI Agent Attacks', demonstrating Senate committee scrutiny over frontier AI safety."
     },
     {
       "section": "markets",
       "headline": "Dow Surges 600 Points to Cap Strongest Week in Years",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jcmRfRzk2ZGwtRmpwS3RZYlhaTHdzQUFsOUFMeWlmdUJoQjlSb2FDUFJyaWtFUGw3VmdQVVJRZTFzbHBybHV0T0xyQlFNUVB4SDlmbWk1V0pEQXcyVmwtenNJWE82dV9VUkVKVGJ3QVRCOXNpSEpr0gF8QVVfeXFMTjFBd1l1a2dUcEE1SjBNRGpXVkJBcVBLdjM3M04zVGJxUnNmVk1qejMxZm1WV0xYdi0tNW4tQ2xHSkpzNjhxZkZ0amRPeldHT2RRai11VlNxUXhWTHhQa3pianhxX0hoWnNMRzVKYXBrR2wwMW16UGc0dlpVbQ?oc=5",
       "prediction": "The Dow Jones Industrial Average will give back at least half of these weekly gains within the next five trading sessions as economic growth data re-anchors risk premiums.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "The fresh headlines discuss general market highs and forecasts rather than the specific five-session daily movement of the Dow Jones."
     },
     {
       "section": "markets",
       "headline": "Everyday Americans Hold Record Share of Stock Market Risk",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
       "prediction": "A 5% pullback in the S&P 500 will drive a measurable drop in US retail spending metrics within 45 days.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No fresh headlines were found regarding an S&P 500 pullback or its impact on US retail spending metrics."
     },
     {
       "section": "markets",
