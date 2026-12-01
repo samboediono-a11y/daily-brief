@@ -3,285 +3,229 @@
   "predictions": [
     {
       "section": "tech",
-      "headline": "Indian Tech Workers Facing AI Adapt-or-Die Moment",
+      "headline": "Palo Alto CEO warns AI is creating a Darwinian crisis for IT",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISm15TVFjWGt5ZXYtS2pROUp5OVZUdnFUMkdFNV9nN0Q3NDA1Q1NpTmx1M1A0MmlxQmhMSld3cGo1UTExd240NVhpRkdxamxLMDVWcmE4UFdKVEhlQXkzSHpTRDh0eWs?oc=5",
-      "prediction": "Expect at least two major Indian IT firms to report net headcount reductions in their upcoming quarterly earnings calls.",
+      "prediction": "Expect tier-one Indian IT service providers to report declining revenue per employee and contract pricing pressure in their next two quarterly earnings cycles.",
       "grounded": false
     },
     {
       "section": "tech",
-      "headline": "Amazon Cloud Targets Legal Workloads Without Building Legal Apps",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcW50RTFBVlo0Uml2VVM0N2dBU2xxOXhYbnV5NlVoMjEtTFF0RVQ0bExqc1pxYmVsMExzMEdvTHgyZTF1VzBQRUFJVUlCTVBNSi1BNzN0Z3drcUhVOThPaC1sblJZRlRoYU1OckxUcndydEppQTRJQk1pWEdWT1NYU0ZVenZnZzJpakREVm9aQm9WUExyOXk2U0VINWQxSnZfN2x5anNvSEx5OTBRZUhZ?oc=5",
-      "prediction": "AWS will announce formal legal-cloud infrastructure partnerships with at least two top legal software providers within two quarters.",
-      "grounded": false
-    },
-    {
-      "section": "tech",
-      "headline": "Modern Cars Are Quietly Selling Driving Data to Tech Giants",
+      "headline": "Connected cars are harvesting and selling driver personal data",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRzkyUW9EbUdQYzcyVXF0anNIZjdmSXlIZjhXUG0tQ1NzR1p2UXIwZXExLW5hdmxRbzFWekVBczhJZGN6Yzk0MHRrLWwxbF9QQ0FzbENubURWSGZYcVphdEJlcS1wdTNNLVBfeklkTVAxVzRoMEMxQ0NDMldpQVhzOUJpa2JRNG9acTIzRFRQLXFKMW1Ha0NPa05saTI2cmpMMFFBY3dn?oc=5",
-      "prediction": "The FTC or state attorneys general will initiate formal investigations into automotive driving data selling within six months.",
-      "grounded": false
+      "prediction": "The FTC will initiate a formal enforcement action or inquiry against at least one major automaker regarding consumer data sharing practices within 90 days.",
+      "grounded": true
     },
     {
       "section": "tech",
-      "headline": "Oracle Executive Criticizes Tech Industry for Mismanaging Data Center Expansion",
+      "headline": "Tech giants face growing local backlash over data center expansions",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoQmY4NjdnU0wtR1dsMnlSVDE3SFlzTWs1dFJ1Z0l3eE5wdkdBTjM1dF9JTDFCME00dHFSMzJ4UnVLWjROMmhZTmVjNURKMVBaOUIzclIyWk4xQnBiWDBjOXlqaFdKeHk5c2FvQzFsTjByN09iOEZBb3h6Q2xRdw?oc=5",
-      "prediction": "At least two major tech hubs in Virginia or Arizona will pass local ordinances restricting data center utility access within nine months.",
+      "prediction": "At least two major hyperscale data center development projects will be officially canceled or indefinitely stalled due to municipal zoning rejections before Q2 2025.",
+      "grounded": true
+    },
+    {
+      "section": "tech",
+      "headline": "Amazon Web Services launches vertical targeting legal sector workloads",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcW50RTFBVlo0Uml2VVM0N2dBU2xxOXhYbnV5NlVoMjEtTFF0RVQ0bExqc1pxYmVsMExzMEdvTHgyZTF1VzBQRUFJVUlCTVBNSi1BNzN0Z3drcUhVOThPaC1sblJZRlRoYU1OckxUcndydEppQTRJQk1pWEdWT1NYU0ZVenZnZzJpakREVm9aQm9WUExyOXk2U0VINWQxSnZfN2x5anNvSEx5OTBRZUhZ?oc=5",
+      "prediction": "AWS will announce enterprise cloud migration deals with at least three top-50 global law firms for its legal vertical within six months.",
       "grounded": false
     },
     {
       "section": "markets",
-      "headline": "US Stock Exchanges Gear Up for 23-Hour Daily Trading",
+      "headline": "US stock exchanges gear up for 23-hour daily trading",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdW9aU1RrZVpFOC1nRUJWQjhqV3BRVllfajA2R1ZaQ1IwdlBLWDVXTEZXNlVPZXM0dnFTdTVWSkNmVGg1S3lvYkI4WE1mMXBYMERTTTR0SXZ6MDBHWFFIYzFDSURxVHA4bWpCbjlZaWJDSTZSSHZIMDZvc2JGMG5ZekJTWi1rVXFVaU5ac3JwcmVTYi10akZr?oc=5",
-      "prediction": "Overnight trading volume will account for less than 3% of regular cash session volume during the first month post-launch on December 6.",
+      "prediction": "First-month overnight trading volumes on Nasdaq and NYSE Arca will average less than 3% of regular daytime cash session volume following the Dec 6 launch.",
       "grounded": true
     },
     {
       "section": "markets",
-      "headline": "Fidelity Opts Out of New Overnight Stock Trading Rollout",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTll3aHhVeUdCcWhVelNFdVJCb1BiWG9peDlKcWtOTWFFQWNMaGVWTm4tQXBoZkR4NjZWazh1TnRQRy1WbERiSmJXbDY3VmxBYmVmcWwwdGdldTREcFdkdnJGUnNKWk1XLU1aamtVVDE3b3ZwY3R2TGVzblh6R1RmSTNGUGhuN1ZHYk9kT0RWaTFZQkNReGphTV8yZF9yZDBQSUJZUHVhVGZlNG04dlhQcFZESnp0aVAyUG5IRkR5UUFaRTV2OFJTeVlCZlVTMUU?oc=5",
-      "prediction": "Fidelity will maintain its opt-out policy for extended trading through at least the first two quarters of 2025.",
+      "headline": "Tech bounce fails to prevent back-to-back monthly index losses",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5",
+      "prediction": "The Nasdaq Composite will break and retest its 200-day moving average before the next Federal Reserve interest rate decision.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "Chinese government grows uneasy over persistent stock market slump",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmtsYmhrOTdadWxVVzZ2ejlIR3M3ZGNJbk9KYkpLbWdFR3k5QzAzY212YS1pNVZXWFVKdXl1RWU0QWtud3hqeE9tMklvQTBmdmJhcmxHSFVyLWpHVTR3Zlp3eGRxNjZJOFE1UlZCTlpubzRXVnRaOUhvSHA3cVBtWlhlbzFpNS1telVjUUotWXcycE9VR2NUOTNJV3ZCRHM?oc=5",
+      "prediction": "The CSI 300 Index will test new annual lows within 30 days unless a fiscal stimulus package exceeding RMB 2 trillion is officially enacted.",
       "grounded": false
     },
     {
       "section": "markets",
-      "headline": "Everyday Americans Have Record Amount of Wealth Tied to Stocks",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
-      "prediction": "The Federal Reserve's next Flow of Funds release will show U.S. household equity allocations remaining above historical 40% levels.",
-      "grounded": false
-    },
-    {
-      "section": "markets",
-      "headline": "Tech Stocks Rebound as Nvidia CEO Prepares for Congressional Hearing",
+      "headline": "Tech leaders rally stock futures ahead of Nvidia CEO testimony",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5",
-      "prediction": "Nvidia stock will experience an intraday price swing exceeding 4% on the day of Huang's congressional testimony.",
+      "prediction": "Nvidia stock will experience an intraday price swing exceeding 4% during Jensen Huang's congressional testimony.",
       "grounded": true
     },
     {
       "section": "us_news",
-      "headline": "Washington Issues Direct Warning to US Businesses Operating in China",
+      "headline": "Washington issues rare advisory warning of Chinese business risks",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRkwwX3BmMGlNcFNLSjVQWGQ3LThnSkJXendTRFZTR2tfcTFpX2gtRXFwTmhNNG1meDFocmhkT01aQkY5WlRCWWdab1dseFFtSUVHUEo3U1hHajQ?oc=5",
-      "prediction": "At least three Fortune 500 industrial companies will announce plans to reduce China operations within the next quarter.",
+      "prediction": "At least five Fortune 500 manufacturing firms will explicitly cite Chinese legal regulatory compliance costs as grounds for production relocation in upcoming SEC filings.",
       "grounded": true
     },
     {
       "section": "us_news",
-      "headline": "House Republican Leaders Exclude Intelligence Panel from AI Executive Briefing",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUhXbnY3YmNRem9td1ZkMlZvZG53dm93M2hiZHpBazZSM3g1M0YyQzRzb1Y1aVdBM3FKQ24xRzMyRTFOaDZHRkpuZTh4SVZrTWxnckxsdkJOV1FERTk0OXp3bmlFbDNZa0ZRNHpsM0ZEb0E3dVFTQS02TkpVOC1BX3ZRT3FHUWNZ?oc=5",
-      "prediction": "House Intelligence Committee Democrats will formally file a request for public disclosures regarding executive AI briefings within 30 days.",
-      "grounded": false
-    },
-    {
-      "section": "us_news",
-      "headline": "Southern California Faces Severe Flood Threat From Massive Storm System",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
-      "prediction": "California insurance regulators will see a fresh wave of commercial property rate increase applications within 60 days of the storm.",
+      "headline": "Anthropic AI model discovers potential internet encryption vulnerabilities",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1RfZGJHY0djc2ZXYnJzemxadzVYZGdhMGlYbEtBTjBnUlFTcFJyZGZ0Qm9BVG5JcTVTS2VRQ19JaHkwTWNHbUlxelBULU1MUlN5aXJSUHdDNHBYY08yVlY2MVE5TmEwLWpDZXhlNXNkMjlPMHI2WlQ5TGV4WWpqeGliRHFUT1BUYWZkLTlhaVlEUlBwbHVZQg?oc=5",
+      "prediction": "NIST will issue updated emergency implementation guidance for post-quantum cryptographic standards within 90 days.",
       "grounded": true
     },
     {
       "section": "us_news",
-      "headline": "Senate Democrats Face Leadership Contest as Challenger Seeks Top Spot",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnNPelV3WlgxUDlKdTlLSG1EVk1GdHlKUExWZDVzdEhyTDRHUVZNc0gzdmM3WWx4dTRIc3VrXzBMR285dWVvODZHRWlaOTJYYUdtQ0lZMk15VDNVZGp2YjZ1bWYwbUZwcGNIU1FhZVpqTTN2QjZQVVl0THYwaURpNXZvXzVrX20xbmY0azVR?oc=5",
-      "prediction": "The Senate Democratic leadership vote margin will be fewer than eight votes between the candidates.",
+      "headline": "Iran threatens global economic fallout if military war resumes",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
+      "prediction": "Brent crude futures will trade above $85 per barrel within 14 days of any formal escalation in regional military posture.",
+      "grounded": true
+    },
+    {
+      "section": "us_news",
+      "headline": "Supreme Court reviews state bans on AR-15 assault rifles",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFMlFsb3ZvTmozOXJtYTJ2MUFQcWdyakpIdkthMU1HTndvTS1Zc1NGQlotTmZzSjV5UGVXdDBTVTRheWZHYUROVktiQWpRS193bVFnNVpjeExLT1RKSzBvU0hEUDg4NUJFQS04VFhBTWtDUGxEaEF4cG9CNy1wdw?oc=5",
+      "prediction": "Oral arguments will reveal a 6-3 conservative majority favoring the invalidation of state semi-automatic rifle bans during the current term.",
       "grounded": true
     },
     {
       "section": "indonesia",
-      "headline": "Indonesian President Claims Former Police Chief Plotted to Overthrow Him",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSmF5SFVZZjlWQXZSY0lpYzZvUkV2M1E3QmpjVlRBWGd0N21TM241NS1GQlBfTzJZakRHMFNSblJDSVNXRmhuZl85dF9neV9uYWpoN3BCak9jUXBrQTRhbkNUVExydFI1OUZpT0lTemJ6Nkwydk9LUlBUYjYtc0VYYnd3R2JhVDI1UmNxLXJCWmRDNHNPSWlrM0xmY3F3RGxhQWc2S2RHckF0bVc5cWhUU19R?oc=5",
-      "prediction": "Indonesian sovereign bond yields will widen by at least 20 basis points over the next month as political risk premiums rise.",
+      "headline": "President Prabowo claims former police chief plotted coup and assassination",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTJvYVpLTzlTcG9hVmZ0LVVFbzBWc2RoRkRTVVFFUGNsWUR4bmRTLU54VFp5OVNPb0EzVDdXeXN1cUl5NXdiU21FLV9xU3NSOFFscnYxVXRKTFRXQnYtTl9IdVY2bU5BUHp6MmlVVzhOQ2ZDNlBuOE1mcGRIRFdFSHhrV1BjYkUyY3QwOHlJQUF2QmpzTGdzV2NkQlotWkxqODY4SU1rbG8?oc=5",
+      "prediction": "Indonesia's 10-year government bond yield will widen by at least 25 basis points over the next 30 days as sovereign risk premiums rise.",
       "grounded": true
     },
     {
       "section": "indonesia",
-      "headline": "Political Chaos and Market Index Fears Shake Indonesian Financial Markets",
+      "headline": "Political drama and index downgrades drive Indonesian market angst",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0xCd1pZMjZLRGo4TEMxemFQd0hsdDZsNTFCNUpYVDRPeXEwcnhFNE1XbHZsY0xWWTRtYTFIMk9jSWpKUnFhemdCQnRNZVVTU2FPOGw2MWdzVTFlZ3U4S2hqVmU1VU9xUlhYbzc4aWFiNHNaY3lVQUdVMHRNNnFySmpPejN6UWx6Ni1yVllLZ2N5aGJxR0YyYkVoODktRkdJbTlGd1E4NDB1MXdKdG1VS2p1RVZYTV9JdGww?oc=5",
-      "prediction": "The Jakarta Composite Index (IHSG) will record net foreign equity outflows exceeding $200 million over the next three weeks.",
+      "prediction": "Foreign institutional investors will record net equity outflows from the Jakarta Composite Index exceeding $500 million before the end of the current quarter.",
       "grounded": false
     },
     {
       "section": "indonesia",
-      "headline": "Reversal on Jakarta Status Casts Shadow Over New Capital City",
+      "headline": "Government signals retreat on relocating capital away from Jakarta",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDJpMkR1NWVfM3pzYXRZSWtWS0ZGY2dHVUt4LUVUSkp4ZHZtNUpKTmVhc1h1QXNSTVhNSWdsVTJjek1GOXJfQjNvSVZwZ1NCWVkzVVFwZ3BFbHBRcGxiNHJJT21hZXNwZ3ZlbjNhWXIzbVNMbE9pdkZoREk1d1ZNMnJTem1WUjJqX0hab3FnTjExUE5MUmk3dmkxTU1FTnNUVEtpcE9XczZLLVRQYUh1RXUxdnJ6ZEtKNHplWmpkTnRqQkJ6c2fSAcYBQVVfeXFMUGtyYkVQd1p4RmpKTFlBQXpHSHNyUndaY1ZtRHlhN0lLSmtMMkJBNDNQajQ4NFhNMXVnYnZoXzE4V3ZuLU1mdkN6MTdSSnltNG1DOUw2TkdrdXRKakFUXzVxTWl0NlpQS1p1TENUUnpyUlY1a2t5VTdYT2dRV1lXZ2FsUG5fNGw3SXJ0d3FqQ185MW9SVi1KYzVyQ3NDc1l3X01HYjhhVUdTWkdYcWRGYTVfVnhhdXhJb1BSSGJRdUxWbUw3eGd3?oc=5",
-      "prediction": "International investor funding announcements for Nusantara will remain at zero for the remainder of the quarter.",
+      "prediction": "Major listed Indonesian infrastructure firms will record material asset impairment write-downs related to Nusantara projects in their upcoming annual financial statements.",
       "grounded": false
     },
     {
       "section": "indonesia",
-      "headline": "Indonesia Passes Law Allowing Property Seizures Without Criminal Convictions",
+      "headline": "Indonesia passes law allowing property seizures without criminal conviction",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2NkNm1tRjQzOUpSdkktRFJLN1Vxd0hWajlOSkRPUjI5S3dUM0VuZlJEUTFpRkRHMEsyZHV5YnZBNVY4V193eW1BV0sweTBBWVBhVmhab1JtSzMwWmZZNmF5UzNpc252czhoTDJjT01jSHdfcXVjRjRmaGllcHdEUm9FZXBycTlrTTh2cTBDdnQxcms4Y0VxNGpWTGZkVFdHUThmWHdkRTZOMmNf?oc=5",
-      "prediction": "Foreign direct investment inflows into Indonesia will drop quarter-over-quarter following the law's enactment.",
-      "grounded": false
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Bitcoin Slide Accelerates as Price Drops Down to $59,000",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5",
-      "prediction": "Bitcoin will retest the $55,000 price level before the next monthly PCE inflation report.",
-      "grounded": true
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Trump-Backed WLFI Crypto Token Crashes to All-Time Low",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5",
-      "prediction": "The WLFI token will trade below 60% of its initial listing price through the end of the year.",
-      "grounded": true
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Shrinking Global Money Supply Threatens Liquidity for Crypto and Equities",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ2ppYklTeGlIelpqZWhBUVUxRGJjaHhvaDJxdHFtWUp0ZG13VWVJX1pobHJsOVc4ekc2bl8xc2R6T0pNQXp4Ym5YRXc0R182Vl9vVnR3aEtYSE1YbFlaWmFMNXhJRFRxeHlWY0VBOTZJazFMYXFqUUo0eW13Z20wcjFublZ6bHJ4d2c?oc=5",
-      "prediction": "Total market capitalization for digital assets will drop by another 8% over the next two months.",
-      "grounded": false
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Bolivian Small Businesses Turn to Crypto Amid Severe Dollar Shortages",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcHNKT1ZtUHVhSDhkc2NuZDYwU2RjQXRfZ3FWeDFTRHRGdmI5OWdOZl9LTy01b0YtOGhDWU03WTFvb2lsQ2t0azhneGRqOURJU291ZUJ5UHZCNVJ2Vzdfc1hweUh4RE5HeU5lUm1ybER5elA3MWhUd2ZYVE9Ba3p5WEhIQ09DQ3NmMkFGS21BbTNsanBldDFJU1lrTTdTc0h6MTlHa2M2NVhrYmw4RzFYandMTnZjZjhZenVSVXVKTmJIQQ?oc=5",
-      "prediction": "Stablecoin transaction volume in Bolivia will increase by over 25% over the next two quarters.",
+      "prediction": "Private capital outflows from Indonesia into Singapore wealth management structures will increase significantly over the next two quarters.",
       "grounded": false
     }
   ],
   "stories": [
     {
       "section": "tech",
-      "headline": "Indian Tech Workers Facing AI Adapt-or-Die Moment",
-      "summary": "Palo Alto Networks' chief executive warned that India\u2019s massive IT services sector faces a critical challenge as artificial intelligence automates basic coding and support work. He described the transition as a Darwinian shock for traditional offshore technology firms.",
-      "view": "Indian IT service giants like Infosys and TCS face structural margin compression as AI automated coding contracts compress billable seat-based revenue. Western enterprise clients will demand outcome-based pricing, forcing offshore providers to absorb productivity gains rather than monetizing developer hours. The traditional low-cost labor arbitrage model is permanently broken.",
+      "headline": "Palo Alto CEO warns AI is creating a Darwinian crisis for IT",
+      "summary": "Palo Alto Networks CEO Nikesh Arora stated that India's tech workforce faces an existential threat if workers do not rapidly adapt to AI automation. He warned that traditional IT outsourcing models are losing relevance.",
+      "view": "Indian IT giants like TCS and Infosys face a structural margin collapse as generative AI code automation destroys billable seat-hours in legacy application maintenance contracts. Palo Alto Networks is positioned to capture the resulting budget shift as enterprise IT dollars pivot from legacy headcount toward automated security and AI operations infrastructure.",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISm15TVFjWGt5ZXYtS2pROUp5OVZUdnFUMkdFNV9nN0Q3NDA1Q1NpTmx1M1A0MmlxQmhMSld3cGo1UTExd240NVhpRkdxamxLMDVWcmE4UFdKVEhlQXkzSHpTRDh0eWs?oc=5"
     },
     {
       "section": "tech",
-      "headline": "Amazon Cloud Targets Legal Workloads Without Building Legal Apps",
-      "summary": "Amazon Web Services introduced a dedicated vertical business unit aimed at law firms and legal technology vendors. Rather than creating consumer legal software, AWS is focusing on hosting cloud infrastructure and confidential data for the industry.",
-      "view": "AWS is executing a disciplined cloud tollbooth strategy by selling secure infrastructure to legal software vendors and law firms while avoiding application-layer risk. By avoiding custom app development, AWS secures high-margin storage and compute revenue from law firms managing confidential data while leaving regulatory liability to software vendors.",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcW50RTFBVlo0Uml2VVM0N2dBU2xxOXhYbnV5NlVoMjEtTFF0RVQ0bExqc1pxYmVsMExzMEdvTHgyZTF1VzBQRUFJVUlCTVBNSi1BNzN0Z3drcUhVOThPaC1sblJZRlRoYU1OckxUcndydEppQTRJQk1pWEdWT1NYU0ZVenZnZzJpakREVm9aQm9WUExyOXk2U0VINWQxSnZfN2x5anNvSEx5OTBRZUhZ?oc=5"
-    },
-    {
-      "section": "tech",
-      "headline": "Modern Cars Are Quietly Selling Driving Data to Tech Giants",
-      "summary": "A Consumer Reports investigation revealed that major car manufacturers routinely capture detailed driving and location data to sell to tech firms. The data collection happens via connected vehicle systems with minimal consumer awareness.",
-      "view": "Automakers are exploiting connected vehicle systems to monetization driver telematics and offset massive electric vehicle development expenditures. This opaque data sales model creates severe consumer privacy exposure and will invite aggressive regulatory intervention that erodes this emerging high-margin revenue line.",
+      "headline": "Connected cars are harvesting and selling driver personal data",
+      "summary": "A new Consumer Reports investigation revealed that modern vehicles systematically collect sensitive location and behavioral data, sharing it with major tech platforms.",
+      "view": "Automotive OEMs are aggressively monetizing driver telemetry to create high-margin software revenues, but investigative reporting from Consumer Reports and major tech outlets is accelerating FTC regulatory scrutiny and state-level privacy class actions. Auto insurers lose leverage as hidden driver scoring faces public bans, while compliance and data governance software vendors gain immediate enterprise market share.",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRzkyUW9EbUdQYzcyVXF0anNIZjdmSXlIZjhXUG0tQ1NzR1p2UXIwZXExLW5hdmxRbzFWekVBczhJZGN6Yzk0MHRrLWwxbF9QQ0FzbENubURWSGZYcVphdEJlcS1wdTNNLVBfeklkTVAxVzRoMEMxQ0NDMldpQVhzOUJpa2JRNG9acTIzRFRQLXFKMW1Ha0NPa05saTI2cmpMMFFBY3dn?oc=5"
     },
     {
       "section": "tech",
-      "headline": "Oracle Executive Criticizes Tech Industry for Mismanaging Data Center Expansion",
-      "summary": "An executive at Oracle criticized tech companies for mishandling local relationships and utility resources during rapid data center buildouts. The comments follow growing public pushback against large data center projects in local communities.",
-      "view": "Oracle is publicly calling out competitors to deflect attention from its own utility grid constraints while positioning itself as a responsible corporate partner. Public pushback against data center water and electricity usage will force higher municipal permitting costs across all major hyperscalers.",
+      "headline": "Tech giants face growing local backlash over data center expansions",
+      "summary": "An Oracle executive publicly acknowledged that tech companies botched community outreach during a major data center rollout in Saline Township, Michigan.",
+      "view": "Local voter rejections and municipal zoning bans across the US create a severe structural bottleneck for hyperscalers like Oracle, Microsoft, and Amazon, driving up data center CAPEX and power purchase agreement costs. Power utility providers gain pricing leverage, while tech giants face margin compression and multi-quarter delays in bringing online the compute power required for AI monetization.",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoQmY4NjdnU0wtR1dsMnlSVDE3SFlzTWs1dFJ1Z0l3eE5wdkdBTjM1dF9JTDFCME00dHFSMzJ4UnVLWjROMmhZTmVjNURKMVBaOUIzclIyWk4xQnBiWDBjOXlqaFdKeHk5c2FvQzFsTjByN09iOEZBb3h6Q2xRdw?oc=5"
     },
     {
+      "section": "tech",
+      "headline": "Amazon Web Services launches vertical targeting legal sector workloads",
+      "summary": "AWS announced a dedicated legal industry cloud infrastructure solution designed to directly host law firm workflows rather than serving as an indirect supplier.",
+      "view": "AWS is directly disintermediating specialized legal tech SaaS vendors by deploying cloud infrastructure tailored to strict legal compliance, attorney-client privilege, and data sovereignty mandates. Vertically focused legal software startups will suffer valuation compression as major law firms bypass intermediary SaaS platforms to build directly on AWS.",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcW50RTFBVlo0Uml2VVM0N2dBU2xxOXhYbnV5NlVoMjEtTFF0RVQ0bExqc1pxYmVsMExzMEdvTHgyZTF1VzBQRUFJVUlCTVBNSi1BNzN0Z3drcUhVOThPaC1sblJZRlRoYU1OckxUcndydEppQTRJQk1pWEdWT1NYU0ZVenZnZzJpakREVm9aQm9WUExyOXk2U0VINWQxSnZfN2x5anNvSEx5OTBRZUhZ?oc=5"
+    },
+    {
       "section": "markets",
-      "headline": "US Stock Exchanges Gear Up for 23-Hour Daily Trading",
-      "summary": "Major stock exchanges including the Nasdaq and NYSE Arca are preparing to launch near-continuous 23-hour daily trading on December 6th. The move allows investors to buy and sell stocks around the clock.",
-      "view": "The rollout of 23-hour stock trading across Nasdaq and NYSE Arca will fragment liquidity and broaden bid-ask spreads during overnight sessions. Major exchanges gain additional transaction fees, but retail traders face elevated execution risk and slippage in low-volume hours.",
+      "headline": "US stock exchanges gear up for 23-hour daily trading",
+      "summary": "The Nasdaq and NYSE Arca plan to launch near-round-the-clock trading on December 6, allowing equity trades 23 hours a day.",
+      "view": "Near-round-the-clock stock trading will concentrate institutional liquidity during standard US market hours while creating volatile, thin market depth overnight. Exchange operators like Nasdaq and ICE win higher transaction fee volumes, but retail brokers face elevated margin risk and clearing costs from illiquid off-hours price swings.",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdW9aU1RrZVpFOC1nRUJWQjhqV3BRVllfajA2R1ZaQ1IwdlBLWDVXTEZXNlVPZXM0dnFTdTVWSkNmVGg1S3lvYkI4WE1mMXBYMERTTTR0SXZ6MDBHWFFIYzFDSURxVHA4bWpCbjlZaWJDSTZSSHZIMDZvc2JGMG5ZekJTWi1rVXFVaU5ac3JwcmVTYi10akZr?oc=5"
     },
     {
       "section": "markets",
-      "headline": "Fidelity Opts Out of New Overnight Stock Trading Rollout",
-      "summary": "Retail brokerage giant Fidelity announced it will not participate in the stock market's upcoming shift to 23-hour trading. The company cited risks related to low market liquidity and widened bid-ask spreads during off-peak hours.",
-      "view": "Fidelity's decision to bypass 23-hour trading protects its retail client base from execution slippage during illiquid overnight hours while avoiding major operational overhead. Competitors offering continuous trading bear elevated market-making risk without clear volume rewards.",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTll3aHhVeUdCcWhVelNFdVJCb1BiWG9peDlKcWtOTWFFQWNMaGVWTm4tQXBoZkR4NjZWazh1TnRQRy1WbERiSmJXbDY3VmxBYmVmcWwwdGdldTREcFdkdnJGUnNKWk1XLU1aamtVVDE3b3ZwY3R2TGVzblh6R1RmSTNGUGhuN1ZHYk9kT0RWaTFZQkNReGphTV8yZF9yZDBQSUJZUHVhVGZlNG04dlhQcFZESnp0aVAyUG5IRkR5UUFaRTV2OFJTeVlCZlVTMUU?oc=5"
+      "headline": "Tech bounce fails to prevent back-to-back monthly index losses",
+      "summary": "The Nasdaq Composite rallied over 1% on Monday but still closed out its second consecutive month of negative returns.",
+      "view": "Technical bounces in major tech indices are failing as persistent Middle East geopolitical tensions and high valuation multiples drive institutional capital into short-duration Treasuries and defensive sectors. Semiconductor and software equities face continued multiple compression as macroeconomic uncertainty overrides brief technical oversold rallies.",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5"
     },
     {
       "section": "markets",
-      "headline": "Everyday Americans Have Record Amount of Wealth Tied to Stocks",
-      "summary": "U.S. household exposure to the stock market has climbed to an all-time high as retirement funds and trading apps pull more wealth into equities. Americans now hold a larger share of their personal net worth in stocks than at any point in history.",
-      "view": "Record high household equity exposure leaves U.S. consumer spending uniquely vulnerable to equity valuation pullbacks. If stock multiples compress, the wealth effect will reverse rapidly, triggering a faster slowdown in personal consumption than past cycles.",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5"
+      "headline": "Chinese government grows uneasy over persistent stock market slump",
+      "summary": "Beijing officials expressed deep concern over continuing declines in domestic equity markets despite recent stimulus interventions.",
+      "view": "Beijing's incremental monetary interventions are failing because equity slumps reflect structural balance sheet distress and weak domestic demand rather than market liquidity shortages. State-backed buying funds lose capital trying to floor equity prices while international asset managers continue reallocating capital away from Chinese equities.",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmtsYmhrOTdadWxVVzZ2ejlIR3M3ZGNJbk9KYkpLbWdFR3k5QzAzY212YS1pNVZXWFVKdXl1RWU0QWtud3hqeE9tMklvQTBmdmJhcmxHSFVyLWpHVTR3Zlp3eGRxNjZJOFE1UlZCTlpubzRXVnRaOUhvSHA3cVBtWlhlbzFpNS1telVjUUotWXcycE9VR2NUOTNJV3ZCRHM?oc=5"
     },
     {
       "section": "markets",
-      "headline": "Tech Stocks Rebound as Nvidia CEO Prepares for Congressional Hearing",
-      "summary": "U.S. equity futures rebounded led by gains in key technology firms, supported by private valuation surges for high-profile AI startups. Concurrently, markets are bracing for Nvidia chief executive Jensen Huang to testify before Congress.",
-      "view": "Private AI startup valuation surges are supporting tech equity sentiment, but Jensen Huang's sworn congressional testimony poses immediate regulatory risk around semiconductor export controls and AI hardware market concentration. Equities are underpricing potential political pressure on Nvidia's business model.",
+      "headline": "Tech leaders rally stock futures ahead of Nvidia CEO testimony",
+      "summary": "US equity futures rose sharply, boosted by gains in SpaceX, Tesla, and Anthropic as Nvidia CEO Jensen Huang prepared to testify before Congress.",
+      "view": "Stock futures are rallying on Nvidia-led sentiment, but impending Congressional testimony on national security and AI export controls presents a high-volatility event for tech equities. While Nvidia retains hardware market dominance, tightening chip export restrictions threatens high-margin international revenue and drags on valuations for private AI partners like Anthropic.",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Washington Issues Direct Warning to US Businesses Operating in China",
-      "summary": "The U.S. government issued an explicit alert warning American companies about increasing legal, regulatory, and exit risks when conducting operations in China. The advisory points to unpredictable enforcement and arbitrary detentions.",
-      "view": "Washington's direct risk advisory forces U.S. multinationals to accelerate operational decoupling from China to avoid unpredictable regulatory action and arbitrary detentions. Defense of Chinese market share now carries unsustainable legal and exit risks for corporate boards.",
+      "headline": "Washington issues rare advisory warning of Chinese business risks",
+      "summary": "The US government issued an official advisory cautioning American businesses against operational and legal risks in China.",
+      "view": "Washington's advisory marks a transition from targeted targeted tech sanctions toward comprehensive corporate de-risking from China, forcing US multinationals to accelerate expensive supply chain relocations to Southeast Asia and North America. Multinationals with heavy revenue exposure in China lose operational flexibility, while nearshoring logistics providers and supply chain compliance auditors capture sustained fee demand.",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRkwwX3BmMGlNcFNLSjVQWGQ3LThnSkJXendTRFZTR2tfcTFpX2gtRXFwTmhNNG1meDFocmhkT01aQkY5WlRCWWdab1dseFFtSUVHUEo3U1hHajQ?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "House Republican Leaders Exclude Intelligence Panel from AI Executive Briefing",
-      "summary": "House Democrats publicly criticized Republican leadership for excluding members of the Intelligence Committee from a closed briefing with Nvidia CEO Jensen Huang. The decision raised heated debates over congressional oversight of strategic technologies.",
-      "view": "House Republican leadership excluding the Intelligence Panel from the Nvidia executive briefing reflects deep party friction over high-tech national security oversight. Restricting bipartisan oversight will stall progress on strategic technology and semiconductor legislation.",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUhXbnY3YmNRem9td1ZkMlZvZG53dm93M2hiZHpBazZSM3g1M0YyQzRzb1Y1aVdBM3FKQ24xRzMyRTFOaDZHRkpuZTh4SVZrTWxnckxsdkJOV1FERTk0OXp3bmlFbDNZa0ZRNHpsM0ZEb0E3dVFTQS02TkpVOC1BX3ZRT3FHUWNZ?oc=5"
+      "headline": "Anthropic AI model discovers potential internet encryption vulnerabilities",
+      "summary": "Anthropic reported that unreleased Claude AI models successfully mapped out theoretical methods to compromise modern web encryption protocols.",
+      "view": "Anthropic's revelation that AI models can map theoretical cryptographic flaws forces an expedited shift toward post-quantum encryption standards, placing severe strain on enterprise IT maintainers. Cyber insurance underwriters lose as risk models break down, while specialized quantum-resistant cybersecurity firms gain immediate enterprise budget prioritization.",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1RfZGJHY0djc2ZXYnJzemxadzVYZGdhMGlYbEtBTjBnUlFTcFJyZGZ0Qm9BVG5JcTVTS2VRQ19JaHkwTWNHbUlxelBULU1MUlN5aXJSUHdDNHBYY08yVlY2MVE5TmEwLWpDZXhlNXNkMjlPMHI2WlQ5TGV4WWpqeGliRHFUT1BUYWZkLTlhaVlEUlBwbHVZQg?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Southern California Faces Severe Flood Threat From Massive Storm System",
-      "summary": "Meteorologists issued a rare high-level storm warning across Southern California as a strong atmospheric river threatens widespread flash flooding and mudslides. Local emergency services are preparing for serious infrastructure disruptions.",
-      "view": "Severe atmospheric river storms in Southern California highlight growing infrastructure vulnerability that will push property insurers to increase rates or exit high-risk zones. Repeated severe weather events accelerate property insurance market stress across the region.",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5"
+      "headline": "Iran threatens global economic fallout if military war resumes",
+      "summary": "Iranian officials threatened to provoke the largest economic crisis of the century if the US restarts direct military conflict in the region.",
+      "view": "Iran's threats to trigger a global economic crisis target energy supply chains and Western inflationary vulnerabilities to deter US military action. While Iranian cyber capabilities against Western infrastructure remain limited, global oil markets will price in a higher geopolitical risk premium, pushing fuel prices higher and weighing on consumer confidence.",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Senate Democrats Face Leadership Contest as Challenger Seeks Top Spot",
-      "summary": "Senate Democrats are holding internal elections for top leadership posts, with Senator Chris Van Hollen launching a challenge against established leader Chuck Schumer. The contest reflects internal friction over party strategy and legislative direction.",
-      "view": "Senator Van Hollen's leadership challenge against Chuck Schumer exposes growing caucus frustration over legislative strategy. Even if Schumer retains his post, internal factional friction will impair Democratic caucus unity on key votes.",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnNPelV3WlgxUDlKdTlLSG1EVk1GdHlKUExWZDVzdEhyTDRHUVZNc0gzdmM3WWx4dTRIc3VrXzBMR285dWVvODZHRWlaOTJYYUdtQ0lZMk15VDNVZGp2YjZ1bWYwbUZwcGNIU1FhZVpqTTN2QjZQVVl0THYwaURpNXZvXzVrX20xbmY0azVR?oc=5"
+      "headline": "Supreme Court reviews state bans on AR-15 assault rifles",
+      "summary": "The US Supreme Court formally agreed to evaluate the constitutionality of state-level bans on AR-15 style semi-automatic firearms.",
+      "view": "The Supreme Court agreeing to review state AR-15 bans sets the stage for a ruling that could invalidate assault weapon restrictions nationwide, delivering a major victory to firearm manufacturers. Gun makers win expanded addressable markets and legal certainty, while state and municipal governments face rising litigation expenses defending local gun laws.",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFMlFsb3ZvTmozOXJtYTJ2MUFQcWdyakpIdkthMU1HTndvTS1Zc1NGQlotTmZzSjV5UGVXdDBTVTRheWZHYUROVktiQWpRS193bVFnNVpjeExLT1RKSzBvU0hEUDg4NUJFQS04VFhBTWtDUGxEaEF4cG9CNy1wdw?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Indonesian President Claims Former Police Chief Plotted to Overthrow Him",
-      "summary": "Indonesian President Prabowo Subianto publicly accused the nation's former police chief of plotting a coup and attempting an assassination. He directly tied the alleged treason plot to recent political unrest and street protests.",
-      "view": "President Prabowo's coup and assassination claims represent a aggressive political consolidation effort intended to clear opposition inside security services. This political instability raises domestic country risk and deters foreign direct investment into critical infrastructure.",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSmF5SFVZZjlWQXZSY0lpYzZvUkV2M1E3QmpjVlRBWGd0N21TM241NS1GQlBfTzJZakRHMFNSblJDSVNXRmhuZl85dF9neV9uYWpoN3BCak9jUXBrQTRhbkNUVExydFI1OUZpT0lTemJ6Nkwydk9LUlBUYjYtc0VYYnd3R2JhVDI1UmNxLXJCWmRDNHNPSWlrM0xmY3F3RGxhQWc2S2RHckF0bVc5cWhUU19R?oc=5"
+      "headline": "President Prabowo claims former police chief plotted coup and assassination",
+      "summary": "Indonesian President Prabowo Subianto publicly accused a former national police chief of attempting to remove him from office and plot his assassination.",
+      "view": "President Prabowo's public treason accusations against a former police chief reveal severe internal instability within Indonesia's security elite. Foreign investors and sovereign credit rating agencies will view the internal power struggle as a structural risk, driving up sovereign risk premiums and placing downward pressure on the Indonesian Rupiah.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTJvYVpLTzlTcG9hVmZ0LVVFbzBWc2RoRkRTVVFFUGNsWUR4bmRTLU54VFp5OVNPb0EzVDdXeXN1cUl5NXdiU21FLV9xU3NSOFFscnYxVXRKTFRXQnYtTl9IdVY2bU5BUHp6MmlVVzhOQ2ZDNlBuOE1mcGRIRFdFSHhrV1BjYkUyY3QwOHlJQUF2QmpzTGdzV2NkQlotWkxqODY4SU1rbG8?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Political Chaos and Market Index Fears Shake Indonesian Financial Markets",
-      "summary": "Indonesian financial assets suffered steep sell-offs as high-level political drama joined growing fears of potential index reclassifications by MSCI. Investors are worried that ongoing volatility could spark sustained foreign capital outflows.",
-      "view": "Political instability combined with potential MSCI index reclassification threatens sustained capital flight from Jakarta financial markets. Foreign institutional investors will cut exposure to Indonesian assets until regulatory and political clarity returns.",
+      "headline": "Political drama and index downgrades drive Indonesian market angst",
+      "summary": "Escalating political conflict between top leaders pushed Indonesian financial markets lower, compounding fears over MSCI benchmark index weight reductions.",
+      "view": "Escalating domestic political infighting combined with potential MSCI index weight downgrades creates a major capital flight risk for Indonesian equities. Foreign institutional investors will continue dumping Jakarta-listed blue chips, forcing domestic state pension funds to absorb heavy selling at depressed valuations.",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0xCd1pZMjZLRGo4TEMxemFQd0hsdDZsNTFCNUpYVDRPeXEwcnhFNE1XbHZsY0xWWTRtYTFIMk9jSWpKUnFhemdCQnRNZVVTU2FPOGw2MWdzVTFlZ3U4S2hqVmU1VU9xUlhYbzc4aWFiNHNaY3lVQUdVMHRNNnFySmpPejN6UWx6Ni1yVllLZ2N5aGJxR0YyYkVoODktRkdJbTlGd1E4NDB1MXdKdG1VS2p1RVZYTV9JdGww?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Reversal on Jakarta Status Casts Shadow Over New Capital City",
-      "summary": "Indonesian officials walked back plans to completely strip Jakarta of its capital functions, signaling continued reliance on the historical city. The sudden policy shift raises fresh doubts about the costly Nusantara capital city project.",
-      "view": "Walking back Jakarta's capital status removal exposes the severe financing gaps and unrealistic timeline of the Nusantara capital city project. Foreign investors will withhold capital commitments for Nusantara as project viability comes under doubt.",
+      "headline": "Government signals retreat on relocating capital away from Jakarta",
+      "summary": "A major state agency reversed course on moving primary government operations to the flagship new capital project in Nusantara, refocusing on Jakarta.",
+      "view": "Reversing the administrative move to Nusantara is a necessary fiscal retreat, but it leaves state-backed contractors and property developers holding billions in non-performing assets. State construction firms suffer heavy impairments on abandoned capital projects, while Jakarta commercial real estate owners regain long-term asset value.",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDJpMkR1NWVfM3pzYXRZSWtWS0ZGY2dHVUt4LUVUSkp4ZHZtNUpKTmVhc1h1QXNSTVhNSWdsVTJjek1GOXJfQjNvSVZwZ1NCWVkzVVFwZ3BFbHBRcGxiNHJJT21hZXNwZ3ZlbjNhWXIzbVNMbE9pdkZoREk1d1ZNMnJTem1WUjJqX0hab3FnTjExUE5MUmk3dmkxTU1FTnNUVEtpcE9XczZLLVRQYUh1RXUxdnJ6ZEtKNHplWmpkTnRqQkJ6c2fSAcYBQVVfeXFMUGtyYkVQd1p4RmpKTFlBQXpHSHNyUndaY1ZtRHlhN0lLSmtMMkJBNDNQajQ4NFhNMXVnYnZoXzE4V3ZuLU1mdkN6MTdSSnltNG1DOUw2TkdrdXRKakFUXzVxTWl0NlpQS1p1TENUUnpyUlY1a2t5VTdYT2dRV1lXZ2FsUG5fNGw3SXJ0d3FqQ185MW9SVi1KYzVyQ3NDc1l3X01HYjhhVUdTWkdYcWRGYTVfVnhhdXhJb1BSSGJRdUxWbUw3eGd3?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Indonesia Passes Law Allowing Property Seizures Without Criminal Convictions",
-      "summary": "Indonesia enacted a new asset recovery law that empowers the state to confiscate private property linked to illegal activity without requiring a criminal conviction. Authorities say the law is required to combat systemic corruption.",
-      "view": "Indonesia's non-conviction asset recovery law creates serious legal uncertainty and risks arbitrary state confiscation of private assets. Foreign commercial enterprises will curtail investments due to weakened private property protections.",
+      "headline": "Indonesia passes law allowing property seizures without criminal conviction",
+      "summary": "Indonesia enacted new asset recovery legislation permitting state authorities to confiscate property suspected of illicit origins without requiring a prior criminal conviction.",
+      "view": "Non-conviction asset forfeiture laws grant broad regulatory authority to state prosecutors, significantly elevating legal risk for domestic business conglomerates and private capital holders. Although government coffers receive short-term windfalls from asset seizures, long-term domestic private investment will contract as capital flows outward to safe havens like Singapore.",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2NkNm1tRjQzOUpSdkktRFJLN1Vxd0hWajlOSkRPUjI5S3dUM0VuZlJEUTFpRkRHMEsyZHV5YnZBNVY4V193eW1BV0sweTBBWVBhVmhab1JtSzMwWmZZNmF5UzNpc252czhoTDJjT01jSHdfcXVjRjRmaGllcHdEUm9FZXBycTlrTTh2cTBDdnQxcms4Y0VxNGpWTGZkVFdHUThmWHdkRTZOMmNf?oc=5"
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Bitcoin Slide Accelerates as Price Drops Down to $59,000",
-      "summary": "Bitcoin suffered a broad market sell-off, dropping down to the $59,000 level as general risk assets fell across the board. The sudden decline triggered large-scale liquidations across leveraged trading accounts.",
-      "view": "Bitcoin's drop to $59,000 was driven by hot PCE inflation data that crushed Federal Reserve rate-cut expectations and forced leverage unwinding across crypto derivatives. Contracting macro liquidity directly hits speculative assets first.",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5"
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Trump-Backed WLFI Crypto Token Crashes to All-Time Low",
-      "summary": "World Liberty Financial, the crypto venture affiliated with the Trump family, saw its underlying token collapse to a record low. The sell-off sparked broad concerns over thin liquidity and project financing structures.",
-      "view": "The collapse of the WLFI token highlights structural weaknesses in political crypto ventures dependent on insider token lockups and thin liquidity. Investors face heavy losses, damaging institutional appetite for politically branded digital assets.",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5"
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Shrinking Global Money Supply Threatens Liquidity for Crypto and Equities",
-      "summary": "Global M2 money supply growth has turned negative, indicating a contraction in circulating excess cash. Financial analysts warn that shrinking liquidity will disproportionately drag on high-risk speculative assets like cryptocurrencies.",
-      "view": "Negative global M2 money supply growth removes excess liquidity needed to support high-risk asset valuations across equity and crypto markets. Speculative tokens will experience continuous downward valuation pressure until global central bank balance sheets resume expansion.",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ2ppYklTeGlIelpqZWhBUVUxRGJjaHhvaDJxdHFtWUp0ZG13VWVJX1pobHJsOVc4ekc2bl8xc2R6T0pNQXp4Ym5YRXc0R182Vl9vVnR3aEtYSE1YbFlaWmFMNXhJRFRxeHlWY0VBOTZJazFMYXFqUUo0eW13Z20wcjFublZ6bHJ4d2c?oc=5"
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Bolivian Small Businesses Turn to Crypto Amid Severe Dollar Shortages",
-      "summary": "Merchants and local businesses across Bolivia are increasingly turning to digital tokens like stablecoins to execute international trade transactions. The movement is accelerating due to an acute local shortage of physical U.S. dollars.",
-      "view": "Severe U.S. dollar illiquidity in Bolivia is driving small businesses to adopt dollar-pegged stablecoins like USDT for cross-border commerce out of survival necessity. Digital dollar stablecoins will increasingly displace standard bank settlement across stressed emerging markets.",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcHNKT1ZtUHVhSDhkc2NuZDYwU2RjQXRfZ3FWeDFTRHRGdmI5OWdOZl9LTy01b0YtOGhDWU03WTFvb2lsQ2t0azhneGRqOURJU291ZUJ5UHZCNVJ2Vzdfc1hweUh4RE5HeU5lUm1ybER5elA3MWhUd2ZYVE9Ba3p5WEhIQ09DQ3NmMkFGS21BbTNsanBldDFJU1lrTTdTc0h6MTlHa2M2NVhrYmw4RzFYandMTnZjZjhZenVSVXVKTmJIQQ?oc=5"
     }
   ]
 }
