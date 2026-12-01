@@ -1,0 +1,287 @@
+{
+  "date": "2026-11-30",
+  "predictions": [
+    {
+      "section": "tech",
+      "headline": "Oracle executive admits big tech bungled local data center buildouts",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoQmY4NjdnU0wtR1dsMnlSVDE3SFlzTWs1dFJ1Z0l3eE5wdkdBTjM1dF9JTDFCME00dHFSMzJ4UnVLWjROMmhZTmVjNURKMVBaOUIzclIyWk4xQnBiWDBjOXlqaFdKeHk5c2FvQzFsTjByN09iOEZBb3h6Q2xRdw?oc=5",
+      "prediction": "Oracle will announce a revised Midwest data center site selection or a major municipal power-sharing compromise within the next two quarters.",
+      "grounded": false
+    },
+    {
+      "section": "tech",
+      "headline": "Semiconductor makers invest in repair tech as memory prices skyrocket",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0c4SVBCY3l1WFR4TjJQbmdHYjlMRDlwcFkwdHhUNGk4UHBSRWNFTHVXTjZPdnhxLVA4M29tTVZ3N3RudmxUZ3U0MktlelhMTmFhWnVEcDFkWjdWVy1VOGhnRGNFOWhFZ0UyODlHSEJxUkZjV3dLSTVKbEJlNUxKU21fWDE3RDhQ?oc=5",
+      "prediction": "HBM yield-repair equipment spending will increase by over 25% year-over-year in upcoming Q1 financial reporting from major equipment vendors.",
+      "grounded": true
+    },
+    {
+      "section": "tech",
+      "headline": "Palo Alto Networks CEO warns Indian IT workers face severe AI disruption",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISm15TVFjWGt5ZXYtS2pROUp5OVZUdnFUMkdFNV9nN0Q3NDA1Q1NpTmx1M1A0MmlxQmhMSld3cGo1UTExd240NVhpRkdxamxLMDVWcmE4UFdKVEhlQXkzSHpTRDh0eWs?oc=5",
+      "prediction": "At least two top-tier Indian IT service firms will report sub-2% quarterly revenue growth and announce restructuring plans in their next annual results.",
+      "grounded": false
+    },
+    {
+      "section": "tech",
+      "headline": "Tech companies struggle with widespread internal AI skill gaps",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1hvUjhEeks5SHdCUm5oT21wQXdHU2VsOWtmeG1oNmNQbElpdWo5WUZEeUhJVEpsbVAyZ3J4YTJKMVVqQUtxVjBzMklkNlJZSVBRLWtuNGZNTVd6QnFOeDN6cnVRMzdvVVM2MEUtaUpja1Ftc01BU2cxbkRZSGN2SGZQTmFrek9WdTVkOQ?oc=5",
+      "prediction": "Over 30% of enterprise AI software contracts up for renewal over the next two quarters will scale back seat counts or negotiate lower pricing tiers.",
+      "grounded": false
+    },
+    {
+      "section": "markets",
+      "headline": "US stocks rally to close out turbulent month led by AI rebound",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5",
+      "prediction": "Alphabet will outperform Nvidia by at least 5 percentage points over the next 30 days as software monetization gains favor over hardware supply.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "Beijing uses state funds to support falling Chinese stock market",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVR6M3dvbkhDZGF3ei1BTEVFNFdlN0ZoNUI2ZkE0WUowam9neDdwSlBTUXFJQVpmcGE0ZEJiX0p4TlBZbmlVV1Vkb0U5ajBWTURWZENiaHNzVkdOUzhkTjhmUjJSWnZRY3Q4S3pZY1VITEFyLVhzUHBSNndYRXVfNUVtdHNLTml6WmJNUTN5U29Da3FtMTd6bnN2NVFiS01JZjR2OVAzNjk?oc=5",
+      "prediction": "The MSCI China Index will surrender its intervention-driven gains and retest recent lows within the next 60 days.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "US stock exchanges prepare to launch nearly 24-hour trading sessions",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdW9aU1RrZVpFOC1nRUJWQjhqV3BRVllfajA2R1ZaQ1IwdlBLWDVXTEZXNlVPZXM0dnFTdTVWSkNmVGg1S3lvYkI4WE1mMXBYMERTTTR0SXZ6MDBHWFFIYzFDSURxVHA4bWpCbjlZaWJDSTZSSHZIMDZvc2JGMG5ZekJTWi1rVXFVaU5ac3JwcmVTYi10akZr?oc=5",
+      "prediction": "Overnight trading volume on December 6 launch week will account for less than 1.5% of total combined daily U.S. cash equity volume.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "Billionaire investor Bill Ackman predicts strong year-end stock market rally",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeDdiXzZiSWNTV2gyYjkwblhBblVIT3FDMWlnaGFJcGxUazJNV3RySGFFaGFXeXFaSjNvMUJhTzcwRUpxb3NMaEpfLUVKc0lHSjhvbmtJS1lwQWlBTXkwMERMeGpTZVJ6YjE3QjR1VlhwRWNib1Zxa0ctaXVocVh6STBPUlV1UWZnUU94NnVaRFgtaHFpaUZvaUZ3?oc=5",
+      "prediction": "The S&P 500 will gain at least 3% between now and December 31, led by mega-cap tech outperformance.",
+      "grounded": true
+    },
+    {
+      "section": "us_news",
+      "headline": "Southern California braces for extreme flooding from atmospheric river storm",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
+      "prediction": "Insured loss estimates for Southern California from this single storm event will exceed $2.5 billion within 30 days of landfall.",
+      "grounded": true
+    },
+    {
+      "section": "us_news",
+      "headline": "Alabama settles federal lawsuit with Justice Department over prison conditions",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcndkTUR1VUV1S0Rrcm5aaHVDMk1MaWtOLVZoZ0MtX3pFdlB5TXV0WG1vS1ZfdmhhQ2Nic1BBMzhlNVRXcEJGMTZTcXdLMWNnSjBqOVN2UkNObmlIa3F3UlBiV0RjbTZ5ejJtQUk3R1FtVEY1OGF0RWNab0s3RXBRZGpKb1pKYXk4SVJYQmFNUklGZ2wyUnlKdG55OHlIc1ZuVGcxOU9fM2JEQUlHYU40LXZhZ3NSOHp4aVJfVmNtVUNGRjJR?oc=5",
+      "prediction": "Alabama\u2019s state legislature will introduce an emergency supplemental budget allocation of over $150 million for prison reform within the next legislative session.",
+      "grounded": true
+    },
+    {
+      "section": "us_news",
+      "headline": "US issues fresh warnings to businesses operating inside China",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHdKRmdlVEVKMWxZN1dZLUxobW03VVFlb1dsaUI2a2M3eDlOWm9KTlBEdmF4c3ZzM0hFeGVoYU5HMW05N0RYV3ZsNUdCUTlORnNOOGh5bHFTQUtTaXM2OHNsZmtpdGZVeXpvUjIyc1dvR0RNM2FNUFY2WWt5QlpiSzVUTGRVOUV1?oc=5",
+      "prediction": "At least three S&P 500 companies will announce formal plans to divest or relocate Chinese manufacturing operations during Q1 earnings calls.",
+      "grounded": true
+    },
+    {
+      "section": "us_news",
+      "headline": "Anthropic chief executive pauses model training to demand AI guardrails",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5",
+      "prediction": "Anthropic will officially publish a proposed industry safety framework and lobby for congressional hearings within the next 45 days.",
+      "grounded": true
+    },
+    {
+      "section": "indonesia",
+      "headline": "President Prabowo accuses former police chief of plotting a coup",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUZSbzV3X3hKd1ZaMDVGN2ZyeDc0a2tPSWZhR3FmT2dPSHl1V044VEFSY2ltek9oQVZudGQ3NWx6MmJfdWMtenVuNnVXQVIyZlFYdnhZTUg2X0psZXRLN1hkQTVmQlhtc2hXMDM0S25YSnFIQS1mY0JOVXBJaEpBRU05Q2FPWE8xNDBHZ2NWVGFBNkUzRTRqXzh6RHFmd0pYNWZ6X1dNdUU2bHg4QlRXY3lvRENfcm1a?oc=5",
+      "prediction": "Indonesia\u2019s 10-year sovereign bond yield will rise by at least 25 basis points over the next three weeks as political risk premiums are priced in.",
+      "grounded": true
+    },
+    {
+      "section": "indonesia",
+      "headline": "Jakarta administrative reversal casts doubt on new capital city relocation",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDJpMkR1NWVfM3pzYXRZSWtWS0ZGY2dHVUt4LUVUSkp4ZHZtNUpKTmVhc1h1QXNSTVhNSWdsVTJjek1GOXJfQjNvSVZwZ1NCWVkzVVFwZ3BFbHBRcGxiNHJJT21hZXNwZ3ZlbjNhWXIzbVNMbE9pdkZoREk1d1ZNMnJTem1WUjJqX0hab3FnTjExUE5MUmk3dmkxTU1FTnNUVEtpcE9XczZLLVRQYUh1RXUxdnJ6ZEtKNHplWmpkTnRqQkJ6c2fSAcYBQVVfeXFMUGtyYkVQd1p4RmpKTFlBQXpHSHNyUndaY1ZtRHlhN0lLSmtMMkJBNDNQajQ4NFhNMXVnYnZoXzE4V3ZuLU1mdkN6MTdSSnltNG1DOUw2TkdrdXRKakFUXzVxTWl0NlpQS1p1TENUUnpyUlY1a2t5VTdYT2dRV1lXZ2FsUG5fNGw3SXJ0d3FqQ185MW9SVi1KYzVyQ3NDc1l3X01HYjhhVUdTWkdYcWRGYTVfVnhhdXhJb1BSSGJRdUxWbUw3eGd3?oc=5",
+      "prediction": "Indonesian state-owned construction equities will decline by 5-10% over the next 30 days as project backlog valuations are downgraded.",
+      "grounded": false
+    },
+    {
+      "section": "indonesia",
+      "headline": "Governing party proposes ending direct public votes for regional leaders",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObzhSZTVkc0NsTnZOLWEtNmJLLU9YM1VvX29oclpOaXdBYWFjY1BfNzN1cXRjVnhwUlQ4M0xvRFQyUEoyclltZTVJZ3B1VGlkdU1nUW5hVkduYms2dEZzSWZIN2JTeGVrQXB5a0NOZXNMaThDdUZRVmo5TXJkMkZ0ZG5VV1RCU2JqWTlVUlBVSDNGMWFyNGJNbTJLXy1qVFZiT0N0STUtYWVhVFk0TkluWkQzNWNZaUU5RGFQZGtxa1h1QU5GR0xpZjBaSWdpc196SGJMMUg2ZC1QNUFUcnh4azBPV2JPOWUydWdPZ1VsR3p1bDg?oc=5",
+      "prediction": "The Indonesian parliament will formally table the regional election bill for committee debate before the end of the current legislative session.",
+      "grounded": false
+    },
+    {
+      "section": "indonesia",
+      "headline": "Indonesian stocks and currency tumble amid political chaos and index fears",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0xCd1pZMjZLRGo4TEMxemFQd0hsdDZsNTFCNUpYVDRPeXEwcnhFNE1XbHZsY0xWWTRtYTFIMk9jSWpKUnFhemdCQnRNZVVTU2FPOGw2MWdzVTFlZ3U4S2hqVmU1VU9xUlhYbzc4aWFiNHNaY3lVQUdVMHRNNnFySmpPejN6UWx6Ni1yVllLZ2N5aGJxR0YyYkVoODktRkdJbTlGd1E4NDB1MXdKdG1VS2p1RVZYTV9JdGww?oc=5",
+      "prediction": "Foreign net selling on the Jakarta Composite Index (IHSG) will exceed $500 million over the next 15 trading days.",
+      "grounded": true
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Kraken flash crash drops Bitcoin and XRP prices by 70%",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5",
+      "prediction": "Kraken\u2019s spot trading volume market share among major U.S. exchanges will drop by at least 3 percentage points over the next month.",
+      "grounded": true
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin slides below $70k triggering over $1 billion in liquidations",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLUFvUmV4NkRTR3k0bnVVUjBYQTh5Z1BNX3NsTE1YWE9YUEpRMTJ4TEF5NFJfVmxPaUZQWl9CZEJpNGQtOTRMNmtYRHV0N3NUM2FtOUp1dWNaSV9OSlVYMFRwNld4ZWI4bUV4a251VjdzeUVnTW1EbFBuUndERzNjTWg1cDZ4Y1d1aXFPbzZYUXFoT2NJcnVBcXFXdFo?oc=5",
+      "prediction": "Total open interest in Bitcoin futures across major exchanges will decline by more than 15% over the next two weeks as leverage flushes out.",
+      "grounded": true
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin correlation with the Japanese Yen reaches historic high",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5",
+      "prediction": "Any 10-basis-point increase in 10-year Japanese Government Bond yields will coincide with a 3-5% drop in Bitcoin within 24 hours over the next month.",
+      "grounded": true
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Federal Reserve liquidity policy set to dictate Bitcoin's next move",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWowck9uTTBPRi11WjBMQ1czLWVxTm1qVjZzOTVNNlo1LXdKekp5SG1HbjRidzlhMEFDbVZYb2QzQjZMa0d4X285ZVJJem1KNUctbFpyTUgyd0dXYjROeWRfTzRteEVoOWY0R1JMTTJTTGMyZXRDajVEamFFYXlCc0V2cVIwVzRfNW5NQ0NGczNoQl9VeWVCaS05ampPdjc4dWo5WHZ3MGRSWDNEZ2VHcmZ2RVFNZi1PNnprNUpB?oc=5",
+      "prediction": "Bitcoin will trade strictly within a 5% correlation band of U.S. 2-year Treasury yield movements following the next FOMC rate announcement.",
+      "grounded": true
+    }
+  ],
+  "stories": [
+    {
+      "section": "tech",
+      "headline": "Oracle executive admits big tech bungled local data center buildouts",
+      "summary": "An Oracle executive acknowledged that tech companies botched community relations around a major Michigan data center project, triggering heavy pushback over power and environmental concerns.",
+      "view": "Oracle's public admission of blundering local data center relations in Michigan highlights a structural bottleneck: hyperscaler land-and-expand strategies are failing against localized grid and environmental pushback. The real losers are mid-tier cloud providers who lack the balance sheet to absorb protracted legal delays, while incumbent local utility monopolies gain pricing power as they dictate grid interconnection terms. Expect capex to pivot toward rural energy corridors, pushing deployment timelines out by 6 to 12 months.",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoQmY4NjdnU0wtR1dsMnlSVDE3SFlzTWs1dFJ1Z0l3eE5wdkdBTjM1dF9JTDFCME00dHFSMzJ4UnVLWjROMmhZTmVjNURKMVBaOUIzclIyWk4xQnBiWDBjOXlqaFdKeHk5c2FvQzFsTjByN09iOEZBb3h6Q2xRdw?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Semiconductor makers invest in repair tech as memory prices skyrocket",
+      "summary": "Leading chip manufacturers are increasing investments in advanced inspection and defect-repair technology to boost production yields for High-Bandwidth Memory chips.",
+      "view": "Yield bottlenecks in High-Bandwidth Memory (HBM) are driving chipmakers toward advanced repair tech, aligning with analyst consensus from Morningstar and Deloitte that the memory crunch could stretch past 2028. Semiconductor inspection equipment vendors like KLA and Camtek win massive order flows, while hyperscalers lose margin leverage as HBM pricing premiums remain locked in. This shifts the semi cap-equipment battleground from raw node shrinking to post-fabrication recovery tools.",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0c4SVBCY3l1WFR4TjJQbmdHYjlMRDlwcFkwdHhUNGk4UHBSRWNFTHVXTjZPdnhxLVA4M29tTVZ3N3RudmxUZ3U0MktlelhMTmFhWnVEcDFkWjdWVy1VOGhnRGNFOWhFZ0UyODlHSEJxUkZjV3dLSTVKbEJlNUxKU21fWDE3RDhQ?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Palo Alto Networks CEO warns Indian IT workers face severe AI disruption",
+      "summary": "Palo Alto Networks' chief executive cautioned that India's massive IT workforce faces an adapt-or-die moment as AI automation replaces routine software tasks.",
+      "view": "The warning from Palo Alto Networks highlights a structural margin squeeze for traditional Indian IT services giants like Infosys and Wipro. Automated AI agents are replacing lower-tier maintenance, testing, and application management, shifting corporate spend directly to SaaS software platforms and security vendors. Offshore IT consultancies will see contract values decline unless they rapidly pivot from headcount-based billing to outcome-based software deployment.",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISm15TVFjWGt5ZXYtS2pROUp5OVZUdnFUMkdFNV9nN0Q3NDA1Q1NpTmx1M1A0MmlxQmhMSld3cGo1UTExd240NVhpRkdxamxLMDVWcmE4UFdKVEhlQXkzSHpTRDh0eWs?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Tech companies struggle with widespread internal AI skill gaps",
+      "summary": "A new industry report shows that despite massive spending on enterprise AI tools, tech companies face a severe lack of AI literacy among their own staff.",
+      "view": "High enterprise AI software spend coupled with severe internal literacy gaps means corporate buyer ROI on AI investments will remain depressed. B2B software vendors selling raw AI capabilities lose pricing power as IT departments pause seat expansion, while specialized executive training and implementation consultancies win high-margin advisory work. Until internal talent catches up, enterprise software deployments will yield diminished productivity gains.",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1hvUjhEeks5SHdCUm5oT21wQXdHU2VsOWtmeG1oNmNQbElpdWo5WUZEeUhJVEpsbVAyZ3J4YTJKMVVqQUtxVjBzMklkNlJZSVBRLWtuNGZNTVd6QnFOeDN6cnVRMzdvVVM2MEUtaUpja1Ftc01BU2cxbkRZSGN2SGZQTmFrek9WdTVkOQ?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "US stocks rally to close out turbulent month led by AI rebound",
+      "summary": "Major Wall Street indexes closed sharply higher to end a volatile month, powered by a big rebound in AI-focused tech stocks.",
+      "view": "November's sharp bounce back\u2014highlighted by Google's massive jump even as Nvidia endured steep monthly pullbacks\u2014signals a thematic rotation within tech rather than a uniform tide lift. Big Tech platform owners with in-house inference scale win investor preference, while over-leveraged hardware suppliers lose short-term momentum as Wall Street scrutinizes capex payback periods. The broad market index will remain volatile as capital shifts from pure hardware plays to software monetization winners.",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Beijing uses state funds to support falling Chinese stock market",
+      "summary": "China deployed state-backed investment funds to buy domestic equities and stabilize falling markets, though underlying economic growth remains weak.",
+      "view": "Beijing\u2019s redeployment of its 'Plunge Protection Team' offers a temporary floor for domestic equities, but state liquidity injections cannot fix underlying balance-sheet recession dynamics. State-backed funds win short-term index stabilization, but international institutional investors lose confidence, treating rallies as exit opportunities due to structural weakness in property and consumer spending. Without broad fiscal stimulus targeting household consumption, intervention simply delays price discovery.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVR6M3dvbkhDZGF3ei1BTEVFNFdlN0ZoNUI2ZkE0WUowam9neDdwSlBTUXFJQVpmcGE0ZEJiX0p4TlBZbmlVV1Vkb0U5ajBWTURWZENiaHNzVkdOUzhkTjhmUjJSWnZRY3Q4S3pZY1VITEFyLVhzUHBSNndYRXVfNUVtdHNLTml6WmJNUTN5U29Da3FtMTd6bnN2NVFiS01JZjR2OVAzNjk?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "US stock exchanges prepare to launch nearly 24-hour trading sessions",
+      "summary": "Major U.S. stock exchanges like Nasdaq and NYSE Arca are launching 23-hour weekday trading on December 6.",
+      "view": "Nasdaq and NYSE Arca's move to 23/5 trading favors retail brokerages like Robinhood seeking round-the-clock volume, but threatens asset managers with illiquidity traps during off-peak hours. Traditional custodians like Fidelity lose short-term volume by opting out over risk concerns, while high-frequency market makers extract wider bid-ask spreads during low-depth overnight windows. The structural shift will fragment equity liquidity and amplify overnight price gap risk.",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdW9aU1RrZVpFOC1nRUJWQjhqV3BRVllfajA2R1ZaQ1IwdlBLWDVXTEZXNlVPZXM0dnFTdTVWSkNmVGg1S3lvYkI4WE1mMXBYMERTTTR0SXZ6MDBHWFFIYzFDSURxVHA4bWpCbjlZaWJDSTZSSHZIMDZvc2JGMG5ZekJTWi1rVXFVaU5ac3JwcmVTYi10akZr?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Billionaire investor Bill Ackman predicts strong year-end stock market rally",
+      "summary": "Hedge fund manager Bill Ackman publicly projected that U.S. equities are poised for a sustained bull run to close out the year.",
+      "view": "Ackman\u2019s bullish call hinges on hedge fund leverage unwinding and attractive tech valuations, positioning mega-cap tech holding funds as clear winners. The unwinding of institutional short hedges creates structural buy pressure into year-end window dressing, driving cash off the sidelines into liquid mega-cap equities. However, this rally is a tactical repositioning play rather than a fundamental re-acceleration of earnings growth.",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeDdiXzZiSWNTV2gyYjkwblhBblVIT3FDMWlnaGFJcGxUazJNV3RySGFFaGFXeXFaSjNvMUJhTzcwRUpxb3NMaEpfLUVKc0lHSjhvbmtJS1lwQWlBTXkwMERMeGpTZVJ6YjE3QjR1VlhwRWNib1Zxa0ctaXVocVh6STBPUlV1UWZnUU94NnVaRFgtaHFpaUZvaUZ3?oc=5"
+    },
+    {
+      "section": "us_news",
+      "headline": "Southern California braces for extreme flooding from atmospheric river storm",
+      "summary": "Weather officials issued a rare high-risk storm warning for Los Angeles and Southern California, warning of flash floods and dangerous mudslides.",
+      "view": "The severe Super El Ni\u00f1o atmospheric river hitting Southern California puts property and casualty insurers under acute margin stress, driving further underwriting pullbacks in high-risk coastal and hillside zones. Regional municipal infrastructure loses, while specialized catastrophe response contractors and short-term municipal bond yields experience immediate demand shocks. This storm accelerates the secular repricing of climate hazard risk across Western U.S. real estate.",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5"
+    },
+    {
+      "section": "us_news",
+      "headline": "Alabama settles federal lawsuit with Justice Department over prison conditions",
+      "summary": "The state of Alabama agreed to a legal settlement with the U.S. Department of Justice over allegations of widespread prison violence and systemic abuse.",
+      "view": "The DOJ settlement forces a mandatory structural overhaul of Alabama\u2019s Department of Corrections, shifting state budget allocations heavily toward staffing, healthcare, and facility compliance. Private prison contractors and healthcare service providers face margin compressions under strict federal oversight, while municipal bond issuers for state correctional facilities will see debt-servicing costs rise. The state loses fiscal flexibility as court-mandated operational spending takes precedence over discretionary infrastructure.",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcndkTUR1VUV1S0Rrcm5aaHVDMk1MaWtOLVZoZ0MtX3pFdlB5TXV0WG1vS1ZfdmhhQ2Nic1BBMzhlNVRXcEJGMTZTcXdLMWNnSjBqOVN2UkNObmlIa3F3UlBiV0RjbTZ5ejJtQUk3R1FtVEY1OGF0RWNab0s3RXBRZGpKb1pKYXk4SVJYQmFNUklGZ2wyUnlKdG55OHlIc1ZuVGcxOU9fM2JEQUlHYU40LXZhZ3NSOHp4aVJfVmNtVUNGRjJR?oc=5"
+    },
+    {
+      "section": "us_news",
+      "headline": "US issues fresh warnings to businesses operating inside China",
+      "summary": "The Trump administration issued updated advisories cautioning American companies about rising regulatory, legal, and operational risks when doing business in China.",
+      "view": "The Trump administration's updated advisories on Chinese operational risks force U.S. multinationals to accelerate supply chain decoupling, benefiting Vietnam and Mexico as secondary manufacturing hubs. U.S. tech and hardware firms lose near-term operational visibility, while regulatory compliance consultancies and cross-border legal firms win lucrative restructuring mandates. Increased regulatory friction will suppress cross-border direct investment and widen the valuation gap between domestic and China-exposed U.S. corporates.",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHdKRmdlVEVKMWxZN1dZLUxobW03VVFlb1dsaUI2a2M3eDlOWm9KTlBEdmF4c3ZzM0hFeGVoYU5HMW05N0RYV3ZsNUdCUTlORnNOOGh5bHFTQUtTaXM2OHNsZmtpdGZVeXpvUjIyc1dvR0RNM2FNUFY2WWt5QlpiSzVUTGRVOUV1?oc=5"
+    },
+    {
+      "section": "us_news",
+      "headline": "Anthropic chief executive pauses model training to demand AI guardrails",
+      "summary": "Anthropic's CEO announced a pause on training their next advanced AI model, urging regulators and industry rivals to set mandatory safety standards first.",
+      "view": "Dario Amodei\u2019s pause on next-generation model training is a strategic maneuver to compel federal regulation, raising barrier-to-entry costs that favor incumbent frontier labs. Open-source AI developers and lower-tier competitors lose as safety compliance burdens increase, while Anthropic burnishes its enterprise governance reputation. This self-imposed delay shifts the competition from pure parameter scaling to enterprise safety and integration reliability.",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "President Prabowo accuses former police chief of plotting a coup",
+      "summary": "Indonesian President Prabowo Subianto claimed nationwide street protests were part of a treasonous plot by the former national police chief to overthrow him.",
+      "view": "President Prabowo\u2019s public treason allegations against the former police chief consolidate executive power while signaling severe factional instability within Indonesia\u2019s security apparatus. Foreign direct investors lose confidence as sovereign risk premiums widen, while political insiders allied with Prabowo gain centralized control over law enforcement appointments. High political friction will pressure sovereign bond spreads and stifle private capital investment.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUZSbzV3X3hKd1ZaMDVGN2ZyeDc0a2tPSWZhR3FmT2dPSHl1V044VEFSY2ltek9oQVZudGQ3NWx6MmJfdWMtenVuNnVXQVIyZlFYdnhZTUg2X0psZXRLN1hkQTVmQlhtc2hXMDM0S25YSnFIQS1mY0JOVXBJaEpBRU05Q2FPWE8xNDBHZ2NWVGFBNkUzRTRqXzh6RHFmd0pYNWZ6X1dNdUU2bHg4QlRXY3lvRENfcm1a?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Jakarta administrative reversal casts doubt on new capital city relocation",
+      "summary": "Indonesian state officials walked back plans regarding Jakarta's status, signaling that moving government operations to the new capital Nusantara is stalled.",
+      "view": "Stalling the Nusantara relocation demonstrates fiscal reality overriding political ambitions, penalizing real estate developers and infrastructure contractors heavily invested in the new capital. The Indonesian central government wins short-term fiscal relief by preserving budget liquidity, while state-owned construction firms face asset write-downs on uncompleted projects. Jakarta retains its commercial primacy, maintaining commercial property values in the legacy capital.",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDJpMkR1NWVfM3pzYXRZSWtWS0ZGY2dHVUt4LUVUSkp4ZHZtNUpKTmVhc1h1QXNSTVhNSWdsVTJjek1GOXJfQjNvSVZwZ1NCWVkzVVFwZ3BFbHBRcGxiNHJJT21hZXNwZ3ZlbjNhWXIzbVNMbE9pdkZoREk1d1ZNMnJTem1WUjJqX0hab3FnTjExUE5MUmk3dmkxTU1FTnNUVEtpcE9XczZLLVRQYUh1RXUxdnJ6ZEtKNHplWmpkTnRqQkJ6c2fSAcYBQVVfeXFMUGtyYkVQd1p4RmpKTFlBQXpHSHNyUndaY1ZtRHlhN0lLSmtMMkJBNDNQajQ4NFhNMXVnYnZoXzE4V3ZuLU1mdkN6MTdSSnltNG1DOUw2TkdrdXRKakFUXzVxTWl0NlpQS1p1TENUUnpyUlY1a2t5VTdYT2dRV1lXZ2FsUG5fNGw3SXJ0d3FqQ185MW9SVi1KYzVyQ3NDc1l3X01HYjhhVUdTWkdYcWRGYTVfVnhhdXhJb1BSSGJRdUxWbUw3eGd3?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Governing party proposes ending direct public votes for regional leaders",
+      "summary": "The head of the ruling Golkar party revived a proposal to eliminate direct elections for governors and mayors, returning voting power to local councils.",
+      "view": "Golkar\u2019s proposal to eliminate direct elections for governors and mayors concentrates political power back into national party elites and local councils. Local grassroots reform candidates lose access to power, while national oligarchic coalitions win by reducing campaign spending demands and locking in regional political control. This centralization reduces local policy predictability for foreign mining and agricultural concessions operating in key provinces.",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObzhSZTVkc0NsTnZOLWEtNmJLLU9YM1VvX29oclpOaXdBYWFjY1BfNzN1cXRjVnhwUlQ4M0xvRFQyUEoyclltZTVJZ3B1VGlkdU1nUW5hVkduYms2dEZzSWZIN2JTeGVrQXB5a0NOZXNMaThDdUZRVmo5TXJkMkZ0ZG5VV1RCU2JqWTlVUlBVSDNGMWFyNGJNbTJLXy1qVFZiT0N0STUtYWVhVFk0TkluWkQzNWNZaUU5RGFQZGtxa1h1QU5GR0xpZjBaSWdpc196SGJMMUg2ZC1QNUFUcnh4azBPV2JPOWUydWdPZ1VsR3p1bDg?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Indonesian stocks and currency tumble amid political chaos and index fears",
+      "summary": "Indonesian financial markets hit heavy selling pressure due to domestic political conflicts and threat of index weight downgrades by global providers like MSCI.",
+      "view": "The double blow of domestic political infighting and potential MSCI index downgrades is triggering aggressive foreign fund outflows from Jakarta equities, directly threatening Prabowo's broader economic agenda. International asset managers lose capital value as the Rupiah weakens, while offshore FX trading desks win on heightened volatility and hedging demand. Until index providers confirm weightings and political rhetoric stabilizes, domestic equities will trade at a persistent discount.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0xCd1pZMjZLRGo4TEMxemFQd0hsdDZsNTFCNUpYVDRPeXEwcnhFNE1XbHZsY0xWWTRtYTFIMk9jSWpKUnFhemdCQnRNZVVTU2FPOGw2MWdzVTFlZ3U4S2hqVmU1VU9xUlhYbzc4aWFiNHNaY3lVQUdVMHRNNnFySmpPejN6UWx6Ni1yVllLZ2N5aGJxR0YyYkVoODktRkdJbTlGd1E4NDB1MXdKdG1VS2p1RVZYTV9JdGww?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Kraken flash crash drops Bitcoin and XRP prices by 70%",
+      "summary": "A sudden liquidity collapse on the Kraken exchange caused Bitcoin and XRP prices to briefly plunge over 70% before rebounding, with the exchange confirming trades stand.",
+      "view": "Kraken\u2019s order book collapse highlights fragile market-depth liquidity on centralized exchanges during macro liquidation cascades, as linked to recent tariff threats and geopolitical volatility. Automated leverage traders lose heavily to automated liquidation bots, while institutional OTC desks win by buying distressed assets at massive localized discounts. Exchange standing-trade policies protect platform liquidity but permanently erode retail confidence in order-matching integrity during stress events.",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin slides below $70k triggering over $1 billion in liquidations",
+      "summary": "Bitcoin dropped under the $70,000 level, forcing the liquidation of over $1.2 billion in bullish crypto derivative bets.",
+      "view": "The drop below $70,000\u2014sparked in part by corporate holder selling like MicroStrategy's first BTC trim in four years\u2014exposes structural leverage fragility in crypto derivative markets. High-leverage long positions face complete wipeouts, while market makers capture massive spread profits. Corporate treasury balance sheets holding crypto will face renewed impairment scrutinies from traditional equity analysts.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLUFvUmV4NkRTR3k0bnVVUjBYQTh5Z1BNX3NsTE1YWE9YUEpRMTJ4TEF5NFJfVmxPaUZQWl9CZEJpNGQtOTRMNmtYRHV0N3NUM2FtOUp1dWNaSV9OSlVYMFRwNld4ZWI4bUV4a251VjdzeUVnTW1EbFBuUndERzNjTWg1cDZ4Y1d1aXFPbzZYUXFoT2NJcnVBcXFXdFo?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin correlation with the Japanese Yen reaches historic high",
+      "summary": "Financial data reveals Bitcoin's inverse relationship with the U.S. Dollar/Japanese Yen rate hit an extreme -0.90, linking crypto directly to Tokyo monetary trends.",
+      "view": "A extreme inverse correlation between Bitcoin and USD/JPY confirms that BTC has become a macro proxy for global monetary liquidity and Japanese bond yield spikes. Bank of Japan rate hikes win by unwinding the global yen carry trade, while leveraged crypto long positions lose as global cheap fiat leverage vanishes. Crypto markets are now deeply integrated into sovereign yield curves, removing their status as an isolated asset class.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Federal Reserve liquidity policy set to dictate Bitcoin's next move",
+      "summary": "Market analysts report that upcoming Federal Reserve liquidity measures and potential dollar weakness will serve as the main drivers for Bitcoin's trend.",
+      "view": "With FOMC rate expectations and PPI data guiding broader capital flows, Bitcoin pricing is firmly chained to Federal Reserve balance sheet liquidity. Risk assets win when Fed liquidity expectations accelerate, while unhedged crypto traders lose as hawkish macro data immediately triggers automated risk-off selling. The crypto market narrative has completely transitioned from an inflation hedge to a high-beta Fed liquidity barometer.",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWowck9uTTBPRi11WjBMQ1czLWVxTm1qVjZzOTVNNlo1LXdKekp5SG1HbjRidzlhMEFDbVZYb2QzQjZMa0d4X285ZVJJem1KNUctbFpyTUgyd0dXYjROeWRfTzRteEVoOWY0R1JMTTJTTGMyZXRDajVEamFFYXlCc0V2cVIwVzRfNW5NQ0NGczNoQl9VeWVCaS05ampPdjc4dWo5WHZ3MGRSWDNEZ2VHcmZ2RVFNZi1PNnprNUpB?oc=5"
+    }
+  ]
+}
