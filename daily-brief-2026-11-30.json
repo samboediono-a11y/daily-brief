@@ -6,42 +6,54 @@
       "headline": "Palo Alto CEO warns AI is creating a Darwinian crisis for IT",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISm15TVFjWGt5ZXYtS2pROUp5OVZUdnFUMkdFNV9nN0Q3NDA1Q1NpTmx1M1A0MmlxQmhMSld3cGo1UTExd240NVhpRkdxamxLMDVWcmE4UFdKVEhlQXkzSHpTRDh0eWs?oc=5",
       "prediction": "Expect tier-one Indian IT service providers to report declining revenue per employee and contract pricing pressure in their next two quarterly earnings cycles.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "None of the fresh headlines provide earnings or contract pricing data for tier-one Indian IT service providers."
     },
     {
       "section": "tech",
       "headline": "Connected cars are harvesting and selling driver personal data",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRzkyUW9EbUdQYzcyVXF0anNIZjdmSXlIZjhXUG0tQ1NzR1p2UXIwZXExLW5hdmxRbzFWekVBczhJZGN6Yzk0MHRrLWwxbF9QQ0FzbENubURWSGZYcVphdEJlcS1wdTNNLVBfeklkTVAxVzRoMEMxQ0NDMldpQVhzOUJpa2JRNG9acTIzRFRQLXFKMW1Ha0NPa05saTI2cmpMMFFBY3dn?oc=5",
       "prediction": "The FTC will initiate a formal enforcement action or inquiry against at least one major automaker regarding consumer data sharing practices within 90 days.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No new headlines were found to indicate whether the FTC has initiated enforcement actions against automakers regarding data sharing."
     },
     {
       "section": "tech",
       "headline": "Tech giants face growing local backlash over data center expansions",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoQmY4NjdnU0wtR1dsMnlSVDE3SFlzTWs1dFJ1Z0l3eE5wdkdBTjM1dF9JTDFCME00dHFSMzJ4UnVLWjROMmhZTmVjNURKMVBaOUIzclIyWk4xQnBiWDBjOXlqaFdKeHk5c2FvQzFsTjByN09iOEZBb3h6Q2xRdw?oc=5",
       "prediction": "At least two major hyperscale data center development projects will be officially canceled or indefinitely stalled due to municipal zoning rejections before Q2 2025.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No new headlines were found to report on the cancellation or stalling of hyperscale data center projects due to zoning rejections."
     },
     {
       "section": "tech",
       "headline": "Amazon Web Services launches vertical targeting legal sector workloads",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcW50RTFBVlo0Uml2VVM0N2dBU2xxOXhYbnV5NlVoMjEtTFF0RVQ0bExqc1pxYmVsMExzMEdvTHgyZTF1VzBQRUFJVUlCTVBNSi1BNzN0Z3drcUhVOThPaC1sblJZRlRoYU1OckxUcndydEppQTRJQk1pWEdWT1NYU0ZVenZnZzJpakREVm9aQm9WUExyOXk2U0VINWQxSnZfN2x5anNvSEx5OTBRZUhZ?oc=5",
       "prediction": "AWS will announce enterprise cloud migration deals with at least three top-50 global law firms for its legal vertical within six months.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "The provided headlines mention Google Cloud and tech layoffs, but offer no information on AWS cloud migration deals with law firms."
     },
     {
       "section": "markets",
       "headline": "US stock exchanges gear up for 23-hour daily trading",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdW9aU1RrZVpFOC1nRUJWQjhqV3BRVllfajA2R1ZaQ1IwdlBLWDVXTEZXNlVPZXM0dnFTdTVWSkNmVGg1S3lvYkI4WE1mMXBYMERTTTR0SXZ6MDBHWFFIYzFDSURxVHA4bWpCbjlZaWJDSTZSSHZIMDZvc2JGMG5ZekJTWi1rVXFVaU5ac3JwcmVTYi10akZr?oc=5",
       "prediction": "First-month overnight trading volumes on Nasdaq and NYSE Arca will average less than 3% of regular daytime cash session volume following the Dec 6 launch.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Headlines discuss the shift toward 23-hour trading starting Dec. 6, but do not provide post-launch volume data to assess the prediction."
     },
     {
       "section": "markets",
       "headline": "Tech bounce fails to prevent back-to-back monthly index losses",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5",
       "prediction": "The Nasdaq Composite will break and retest its 200-day moving average before the next Federal Reserve interest rate decision.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Headlines report that tech sell-offs put 200-day averages in focus, but do not confirm whether the Nasdaq Composite broke and retested its 200-day moving average."
     },
     {
       "section": "markets",
