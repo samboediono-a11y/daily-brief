@@ -8,7 +8,7 @@
       "prediction": "Expect at least two major hardware OEMs to announce delayed product launch schedules in the EU market by Q2 2026.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "The fresh headline about upcoming phones provides no information on hardware OEMs delaying EU product launches due to battery regulations."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Retail prices for mid-range gaming GPUs will rise at least 15% above MSRP over the next two quarters.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "While headlines report rising component and overall GPU prices, none explicitly confirm that mid-range gaming GPU retail prices have risen at least 15% above MSRP."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Saline Township or neighboring local boards will pass a binding moratorium on data center zoning within the next 90 days.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No fresh headlines were found regarding data center zoning moratoriums in Saline Township or surrounding areas."
     },
     {
       "section": "tech",
@@ -34,8 +34,8 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2hYT05OLWJLZ3lWMnljbUF6TWJDN1FGOWNNSnV0V0ZIUUVjSnk3NERBLVlYc05RdGlpZW5ibWlMdVF1bVVCUTlHM3pua1d4VGVnQmtoaFdqSHM2czBzNWh1Z214Mk1iMkhuVVEtVWJEbWtHYjhoR2VCUWVOeVI0QlRKb3IxT0RsVVlOR3N1TlJvUVJEU1JIbGxrVG1QeDhzWktFTGtKS2RsZw?oc=5",
       "prediction": "Apple will announce multi-model integrations with Anthropic or Google Gemini prior to WWDC to break OpenAI's leverage.",
       "grounded": false,
-      "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "status": "held_up",
+      "note": "A fresh headline directly confirms that Apple selected Google's Gemini to power AI features for Siri."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "Berkshire Hathaway Class A shares will underperform the S&P 500 by at least 3-5% over the next six months as institutional holders rebalance.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "The fresh headline regarding investment portfolio examples contains no data on Berkshire Hathaway's stock performance relative to the S&P 500."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Net foreign institutional outflows from mainland Chinese equities will breach $5 billion within the next 30 days.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No fresh headlines were found regarding foreign institutional outflows from mainland Chinese equities."
     },
     {
       "section": "markets",
