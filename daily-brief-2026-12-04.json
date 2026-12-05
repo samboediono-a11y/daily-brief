@@ -8,7 +8,7 @@
       "prediction": "Expect the US Federal Acquisition Regulatory Council to mandate post-quantum encryption standards for all government IT contractors within six months.",
       "grounded": true,
       "status": "too_early",
-      "note": "While headlines indicate a broader shift toward post-quantum cryptography mandates, there is no specific update on a US Federal Acquisition Regulatory Council mandate for IT contractors."
+      "note": "While fresh headlines indicate rising industry and regulatory focus on post-quantum encryption, there is no confirmation yet of a specific mandate issued by the US Federal Acquisition Regulatory Council."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "None of the major signatory AI labs will alter their core model training schedules or push back product launch dates over the next two quarters as a result of this framework.",
       "grounded": true,
       "status": "too_early",
-      "note": "The fresh headlines discuss general enterprise AI use cases and policy guides without providing information on AI labs' training schedules or product launch dates."
+      "note": "The provided headlines cover Google Cloud use cases and disinformation policy, providing no details on whether major AI labs have altered training schedules or delayed product launches."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Big Tech operating margins will expand by at least 150 basis points year-over-year in upcoming 2026 quarterly earnings reports.",
       "grounded": true,
       "status": "too_early",
-      "note": "Today's headlines feature earnings call transcripts from non-tech firms like Xylem and Dollar General, leaving Big Tech operating margin data unconfirmed."
+      "note": "The fresh earnings reports cover companies like Cooper Companies, Xylem, Dollar General, and Cognizant, offering no data on Big Tech operating margin expansion."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "Washington state will introduce targeted tax credits for satellite manufacturing capital expenditures before the close of its next legislative session.",
       "grounded": false,
       "status": "too_early",
-      "note": "No new headlines were available to determine whether Washington state introduced targeted satellite manufacturing tax credits."
+      "note": "No new headlines were found regarding Washington state aerospace legislation or satellite manufacturing tax credits."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "The PHLX Semiconductor Index (SOX) will retest its 200-day moving average before the end of the current trading month.",
       "grounded": true,
       "status": "too_early",
-      "note": "Headlines report general market sell-offs and ETF listings, but lack specific technical analysis on whether the SOX index retested its 200-day moving average."
+      "note": "Fresh headlines note falling stock prices and link to SOXL ETF charts, but they do not confirm whether the PHLX Semiconductor Index has touched its 200-day moving average."
     },
     {
       "section": "markets",
@@ -52,8 +52,8 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
       "prediction": "Major central banks will hold benchmark policy rates elevated longer than futures markets currently price over the next two quarters to anchor inflation expectations.",
       "grounded": true,
-      "status": "held_up",
-      "note": "Fresh reporting that global interest rates will remain higher for years due to geopolitical conflicts supports the prediction of prolonged elevated central bank policy rates."
+      "status": "too_early",
+      "note": "Although headlines point to higher global interest rate outlooks, there is not yet enough evidence on actual central bank policy rate decisions compared to futures pricing over the two-quarter window."
     },
     {
       "section": "markets",
