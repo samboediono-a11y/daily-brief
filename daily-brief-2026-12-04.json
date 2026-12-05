@@ -6,42 +6,54 @@
       "headline": "Big Tech and NSA issue urgent warning on AI quantum threats",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
       "prediction": "Expect the US Federal Acquisition Regulatory Council to mandate post-quantum encryption standards for all government IT contractors within six months.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "While headlines indicate a broader shift toward post-quantum cryptography mandates, there is no specific update on a US Federal Acquisition Regulatory Council mandate for IT contractors."
     },
     {
       "section": "tech",
       "headline": "King Charles and tech leaders outline principles for ethical AI",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw?oc=5",
       "prediction": "None of the major signatory AI labs will alter their core model training schedules or push back product launch dates over the next two quarters as a result of this framework.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The fresh headlines discuss general enterprise AI use cases and policy guides without providing information on AI labs' training schedules or product launch dates."
     },
     {
       "section": "tech",
       "headline": "Tech lay-off wave extends into 2026 across major giants",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
       "prediction": "Big Tech operating margins will expand by at least 150 basis points year-over-year in upcoming 2026 quarterly earnings reports.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Today's headlines feature earnings call transcripts from non-tech firms like Xylem and Dollar General, leaving Big Tech operating margin data unconfirmed."
     },
     {
       "section": "tech",
       "headline": "Washington state forms aerospace council to protect space tech dominance",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTkJyMWhITGF6Wk9UVVdxMEdXQW5PZUN1R1VNb19iV3YtVlZWY0ZXRnpqNmRKN2hOZ1RiUkV6cFNaZ0d4cENJV3hueWI3SFA1aFNBN2w4aWtNTnMydUxDYWtKZmRleUJyZUZfVFU1cnJMZ05oSFJRTUxnbzIwU1ZIQ2pfNzJGbU5YdWtiYWRRQTlrTkJQVkN4RmUwMllWRWxzd0FGR0RWd2RmbDVUS1ZEc3VfR1BlMnRrc0NMVjNuYWtMT2YyTjlLMWRVMmVjeUc3QWpVOXVwNm4?oc=5",
       "prediction": "Washington state will introduce targeted tax credits for satellite manufacturing capital expenditures before the close of its next legislative session.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No new headlines were available to determine whether Washington state introduced targeted satellite manufacturing tax credits."
     },
     {
       "section": "markets",
       "headline": "Nasdaq drops nearly 2% as Nvidia and AMD lead chip sell-off",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaVkwcHdTV2RzemZsNmlNN0VTSDZjMFFEOUkzeWdzWGxXRnJDbGIwV1ZpcUZsMW9NVFl3ZDdpYXFFS3VOUi1xNlV5eW85M05wSFNpN3kxX0JINXhKNkRxS0tkajdYTk12RTNDYXczVHpiUWhVWXI5MmFrUk9Qc1lWc3ZLeVRyOHFJcGlXMWtoYmFLZ01M?oc=5",
       "prediction": "The PHLX Semiconductor Index (SOX) will retest its 200-day moving average before the end of the current trading month.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Headlines report general market sell-offs and ETF listings, but lack specific technical analysis on whether the SOX index retested its 200-day moving average."
     },
     {
       "section": "markets",
       "headline": "OECD warns AI market bubble and war threaten global economic stability",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
       "prediction": "Major central banks will hold benchmark policy rates elevated longer than futures markets currently price over the next two quarters to anchor inflation expectations.",
-      "grounded": true
+      "grounded": true,
+      "status": "held_up",
+      "note": "Fresh reporting that global interest rates will remain higher for years due to geopolitical conflicts supports the prediction of prolonged elevated central bank policy rates."
     },
     {
       "section": "markets",

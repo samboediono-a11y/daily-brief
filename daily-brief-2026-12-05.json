@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-05",
+  "predictions": [
+    {
+      "section": "tech",
+      "headline": "Tech Giants Demand Urgent Shift to Encryption Safe From AI",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlcxWUVEZkxrVU55Q2VpNW5jblVpUVNtNFlzY0FoanItZHlCcDl0X0VUakQtdGc0VmlqNXdjU3VJU2NISlpPV3Vnd2t3WHdxdl9kMlBtZHRtcm5BYWc5dUZmMmt5N0JnTzVLQ3dHc3FTbG56VGJIOVBaMWtwVXhjRlJSNlAwVmhRWEdObWlR?oc=5",
+      "prediction": "Expect CISA or NIST to issue mandatory compliance timelines for federal agencies on post-quantum migration within the next six months.",
+      "grounded": false
+    },
+    {
+      "section": "tech",
+      "headline": "Cybersecurity and Quantum Stocks Surge After Industry Encryption Warning",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDhGOEZJY3Q1d2k3TUVGSXpPMVVxS0xLaU5UVFQ4b2xBWFBvYUVTSlpPa1Z6VU90OFNfSmxiLW9mLTJoNGpsZVRocjA2UEFPTFVpdVNJSkVmNE9nTHhld2txdk93THViNXJzODJXR2NReVROeElQWkxRZmh0RWtUeVBtSHF5d2ZzNDZRSGtIekhVMlFRZVJJ?oc=5",
+      "prediction": "IonQ and Cloudflare will report at least a 15% year-over-year expansion in enterprise pipeline mentions for quantum-ready security products in their next quarterly earnings reports.",
+      "grounded": true
+    },
+    {
+      "section": "tech",
+      "headline": "Major Tech Companies Continue Trimming Workforce Numbers into 2026",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
+      "prediction": "Meta and Amazon will post operating margin expansions of at least 150 basis points year-over-year in their next quarterly results despite massive capital expenditure guidance increases.",
+      "grounded": false
+    },
+    {
+      "section": "tech",
+      "headline": "US Weighs Purging Chinese Hardware Without Slowing AI Infrastructure",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTlBWZUxBU2szMm5pNl8tOE1XWnFmZ2tFZzc0cE1temQ4NkhCLXB5U1E4a2RYX000aERIV0dJNTlObzhOSWxnZWdGVzRMekY0U2t5SS1sM1RmRkJydUxvSWJJcnNtRV80c0RuS0VKenAyU2lqZWlQaUMwMUdqVGVDTTM3N2R3LTgtb2FOV0h1M3lVdC1xZUhtT0hZWnF5bzVEVmQtSmp6aDNrWGsxc2Y4dEpsY1BvME1EdVFOajJRaTIxcy1jZXV0WE5R?oc=5",
+      "prediction": "The US Commerce Department will issue a formal rule detailing specific hardware exemption windows for AI data centers within the next 90 days.",
+      "grounded": false
+    },
+    {
+      "section": "markets",
+      "headline": "Tech Sell-Off Triggers S&P Breakdown as Nvidia Delays Report",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+      "prediction": "Nvidia will issue an official SEC filing resolving its 10-Q delay within ten business days, accompanied by an intraday price volatility swing of over 8%.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "Wall Street Moves to Nearly 24-Hour Stock Trading",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSjBrMm84TmYxU2txZy1LaWFaaFNWdklZSEY1U2JIM0tnbXdydUpheFJBQnpFQ0tfcnN4blBkVENNMkxubGFkZ1NIV1JOdS1DeHVmaG9WQ2VRR2QyMlRucVhEUHA5RWJlZlJQWnpwM2dtVV9Dd2d3SC1CV2c1eUc0SlRsSFF5N2g4Q2VqRUVkME1VY1R5MENpaFA3NHlOc05QbEQwR2hOWlBLUjJKYmVlcm8zQVI3ckhXQXptdDRqSmVad0xadUE?oc=5",
+      "prediction": "At least one major US exchange will experience an overnight flash-crash event in a mega-cap equity within six months of launching 23-hour trading.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "Uncertain Federal Rate Outlook Tests Fragile Stock Market Rebound",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+      "prediction": "The S&P 500 will trade in a tight 4% range around current levels until the next Federal Open Market Committee (FOMC) interest rate decision.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "Investors Prepare for Berkshire Hathaway in Post-Buffett Era",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUxMcG9xU29aQ1BfRnc3T3hZdEZsT2h1R2VfdHNwdVZPQkNvUGhVc1A0MW5zZF9EM2VRQ2EyNHAwNW1objg1VURXdmRzNFoyU2tpM2ZuOUR4dEVnREQxdFEwOGxCRmE0MVg2bGRwQktBUmhPb2hZbjNJTGtmN3h4eWEwODJaQQ?oc=5",
+      "prediction": "Berkshire Hathaway will announce a major cash deployment or share repurchase authorization exceeding $20 billion during its next annual shareholders meeting.",
+      "grounded": true
+    },
+    {
+      "section": "us_news",
+      "headline": "Military Executes Fort Hood Shooter Following Extended Appeals",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVW03MnBYenRicHBPdVRrTFVCOEY1WDdDYV9nVTJjekdGTEVFdkhpYVZmSlVDV3FuRldVclpBSTRlUHllQ3FRcUVfdENHTDFhSW1IcUZMWXNDNU5meWp3UEdieVlReUZhM0xOaFNqeTZxTlJoRk9WbU5La2ZLSHAxRw?oc=5",
+      "prediction": "Congress will see no successful legislative push to amend the Uniform Code of Military Justice regarding capital punishment within the next year.",
+      "grounded": true
+    },
+    {
+      "section": "us_news",
+      "headline": "US Fighter Jet Pilot Rescued After Crash Near Iran",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+      "prediction": "Brent crude oil futures will trade at a geopolitical risk premium of at least $3\u2013$5 per barrel over the next two weeks as investigation details emerge.",
+      "grounded": true
+    },
+    {
+      "section": "us_news",
+      "headline": "Health CEO Murder Suspect Rejects Hero Label in Statement",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekZfRTBJdXJFNWl3ZmhzME9fTEdYRlozWmdQblJOSkpibGhmQXhtbjNjSm13bV9YTHNpb1FWSXNvbnFjQzVUQlgxRkhxQXh1a2ZuNWVpUmxpeWxZZ2s5Q182eVpaYWNNRHU1S20ydGNmcVlKMmFQaEZld0RJSjNMVklMOVRHbEVaRG9PQ3laUFlXVGF6NEsyb2Z4bk5sRG9aNkQ5Q2p5Ym9DXzdpUTF5SXlHS2I?oc=5",
+      "prediction": "Major health insurers will accelerate investment in executive security services, increasing administrative security overhead by at least 10% across key health care corporate budgets this fiscal year.",
+      "grounded": false
+    },
+    {
+      "section": "us_news",
+      "headline": "Trump Taps UN Representative Mike Waltz as Press Secretary",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVJTZVpBWC1WZzZJMmdFTjVKY0VIeGdyR18zT2JoLWJHdFhjdlQ4a1JWbF9VODU2bkM4ZTBZeV90dF9JbVA5MS1iR3FOSlRrUm9LZmdoclFTYjR0VnVWNjJsNmhZSGtLQ3djTDIwUTNrRVV2X3VmdlVxZFFpQkNIbjZnSkZHZHp1QzlPRjFGY25oMFd1T2tzVU83b1BCanVLRURF?oc=5",
+      "prediction": "The White House will increase daily press briefing focus on national security and Indo-Pacific defense by over 30% during Waltz\u2019s first 60 days in office.",
+      "grounded": true
+    },
+    {
+      "section": "indonesia",
+      "headline": "Deadly Violence Clashes Erupt Across Papua During Protests",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZk1zbXNaOS1uZE5sUGg5MUplNTFoT1B1RWpGZlZvX25pMk9yRk9xOGF6ZlVpMENYMjE3TFV3b3pvTWlaWTBZQWswZVMxUjFoTTNkVmJ0Y1lhZVUtZnlZdFV1TmJvRkdGc1FRTERCNG9ZV05id1BVVXFnUWNpSGFqZS1uT0tVbjhqdVFLSC1ESFFJMEdCZWJUSkNzUEE1cC05?oc=5",
+      "prediction": "Mining operators in Papua will report heightened security delays and reduced operational output guidance in their upcoming quarterly operations updates.",
+      "grounded": true
+    },
+    {
+      "section": "indonesia",
+      "headline": "Australia and Indonesia Formalize Major Bilateral Defense Deal",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSTV0NDNfcGttV0lVcU01NEhoUFU0MkxUbzJIenRnY0wzdUdKQU5PRWZlU1VYS3owVTRzZzdIRW16X0JFNzhLZnFtc1JaSk44T2Rydld5a1JYVDdPMUlNLUJVTUhPU05XVTl5ZGF5V3NoMHVmOC1VcHMtTmtNSS1SRmdVbzNEbUxYYVRSZDZhMmFrVHc?oc=5",
+      "prediction": "Australia and Indonesia will announce their largest-ever joint bilateral naval exercise in the Lombok Strait within the next nine months.",
+      "grounded": true
+    },
+    {
+      "section": "indonesia",
+      "headline": "Indonesia Acknowledges Overlapping South China Sea Maritime Claims",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNFNWVkpCVzI0LUZIbUY0YUVuMkpVQnA2M1FZRzd6QUR0NXVldmNBeWZqTjM3elZOYzJIT1hsb2hYdGE4alZCUWNJN0hnZjRVQXlycGE5VzJleTB4dnNON0ZieW5oVlY3c1NuQ2xObzduWHlvZzlxcjdMbFRSQUY0Tk5sLUpfMU1GZzVwOUtUQ2NnZDEwQVRmT3lpdjVWazZYMUV0ODRYTmlhREIyX1pSOHVWcw?oc=5",
+      "prediction": "Indonesia\u2019s foreign ministry will issue a statement reaffirming non-recognition of China\u2019s Nine-Dash Line within 30 days to appease ASEAN partners.",
+      "grounded": true
+    },
+    {
+      "section": "indonesia",
+      "headline": "New Indonesian Law Allows Property Seizures Without Conviction",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2NkNm1tRjQzOUpSdkktRFJLN1Vxd0hWajlOSkRPUjI5S3dUM0VuZlJEUTFpRkRHMEsyZHV5YnZBNVY4V193eW1BV0sweTBBWVBhVmhab1JtSzMwWmZZNmF5UzNpc252czhoTDJjT01jSHdfcXVjRjRmaGllcHdEUm9FZXBycTlrTTh2cTBDdnQxcms4Y0VxNGpWTGZkVFdHUThmWHdkRTZOMmNf?oc=5",
+      "prediction": "Indonesia\u2019s anti-graft agency (KPK) will execute its first high-profile multi-million dollar non-conviction asset seizure within four months of the law taking effect.",
+      "grounded": false
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin Plummets Below $41,000 in Sharp Liquidation Cascade",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPanF4WXF1b0t1akJUSXNMQ3NFRXAzZDlnV2VRc3JDaVk2SktLZF9yZEp0LWZ4YWo5VjFodmdIUHk1VmNDSy1Tc2ZkLXpCeFBjX285dm1rbG4wblN1d0JjV0hnRTMzMXVta3NhdGRBRDVqbFJNVUFFeDlJMFVpbTVILXNJNA?oc=5",
+      "prediction": "Bitcoin open interest across major derivative venues will contract by over 25% over the next two weeks before spot price consolidates.",
+      "grounded": true
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Surging Real Yields Pressure Gold and Crypto Asset Prices",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpseEFwZVVJNExHTzVwMTc5Sk1tRm5LUHNsRXFMUXpZelRqMHFSQTZ6SmgwbXNmTUR4bmp6VVctZFphMVl0NmdaSTlWN21odXhfQy1fZ1czeHp5RC1iak5sallNUnVXOFJCbExuZUVfZ1FhaUFzeUZzTGhnV1dXODJHdjY2Rkw0YzRwcTBycWZQX1dsbElWNmM0SFlJZnFkYzFSNkItcmV0Zw?oc=5",
+      "prediction": "Gold spot prices will test key technical support levels near $3,500/oz before the end of the current fiscal quarter if 10-year real yields remain above 2.25%.",
+      "grounded": true
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin Correlation to Japanese Yen Reaches Record Level",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5",
+      "prediction": "A 25-basis-point rate hike by the Bank of Japan will trigger an immediate sub-5% intraday drop in Bitcoin price within minutes of the announcement.",
+      "grounded": true
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Kraken Upholds Discounted Trades After Exchange Flash Crash",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5",
+      "prediction": "Kraken will raise minimum order depth and liquidity buffer requirements for all non-USD fiat trading pairs within 30 days.",
+      "grounded": true
+    }
+  ],
+  "stories": [
+    {
+      "section": "tech",
+      "headline": "Tech Giants Demand Urgent Shift to Encryption Safe From AI",
+      "summary": "Major technology companies and cybersecurity agencies warned that advancing AI capabilities threaten existing encryption standards. They urged businesses and governments to quickly transition to post-quantum cryptographic systems.",
+      "view": "Major legacy enterprise software vendors and cybersecurity leaders stand to win massive multi-year migration budgets as post-quantum cryptography becomes mandatory across federal and commercial IT stacks. Hardware security module manufacturers will see demand spike while smaller SaaS players without capital for rapid cryptographic refactoring will face regulatory penalties and market share loss.",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlcxWUVEZkxrVU55Q2VpNW5jblVpUVNtNFlzY0FoanItZHlCcDl0X0VUakQtdGc0VmlqNXdjU3VJU2NISlpPV3Vnd2t3WHdxdl9kMlBtZHRtcm5BYWc5dUZmMmt5N0JnTzVLQ3dHc3FTbG56VGJIOVBaMWtwVXhjRlJSNlAwVmhRWEdObWlR?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Cybersecurity and Quantum Stocks Surge After Industry Encryption Warning",
+      "summary": "Shares of quantum computing and cybersecurity firms like CrowdStrike and IonQ rallied strongly following industry calls for updated security standards. Investors rushed into companies positioned to build post-quantum defenses.",
+      "view": "Wall Street is pricing in a structural multi-decade upgrade cycle for cybersecurity incumbents like Cloudflare and pure-play quantum defense firms as post-quantum encryption shifts from theoretical risk to immediate C-suite priority. The real winner here is the cyber-security layer that can seamlessly implement quantum-resistant handshakes without blowing up latency, while pure-play hardware quantum plays will see temporary valuation spikes that outpace immediate revenue realities.",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDhGOEZJY3Q1d2k3TUVGSXpPMVVxS0xLaU5UVFQ4b2xBWFBvYUVTSlpPa1Z6VU90OFNfSmxiLW9mLTJoNGpsZVRocjA2UEFPTFVpdVNJSkVmNE9nTHhld2txdk93THViNXJzODJXR2NReVROeElQWkxRZmh0RWtUeVBtSHF5d2ZzNDZRSGtIekhVMlFRZVJJ?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Major Tech Companies Continue Trimming Workforce Numbers into 2026",
+      "summary": "Corporate tech layoffs have persisted across major players including Amazon, Microsoft, and Meta throughout 2026. Companies cite restructuring needs and shifting budgets toward artificial intelligence infrastructure.",
+      "view": "Big Tech is executing a structural margin expansion by permanently replacing mid-level engineering and administrative headcount with AI-automated workflows and reallocating capital directly into GPU clusters and data center power agreements. Hyperscalers win on long-term operating efficiency and free cash flow conversion, while traditional white-collar software talent suffers persistent compensation compression.",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "US Weighs Purging Chinese Hardware Without Slowing AI Infrastructure",
+      "summary": "Policy experts outlined strategies for removing Chinese equipment from American telecom and tech infrastructure without stalling AI development. The challenge centers on swapping out affordable hardware without delaying compute buildout.",
+      "view": "US telecom equipment vendors like Cisco and Ciena along with Western power component suppliers stand to gain market share as Washington mandates ripping out lingering Chinese hardware from data center supply chains. The immediate bottleneck will shift to component pricing and delivery timelines, squeezing margins for regional cloud providers who lack the purchasing power to outbid hyperscalers for non-Chinese optical transceivers and power units.",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTlBWZUxBU2szMm5pNl8tOE1XWnFmZ2tFZzc0cE1temQ4NkhCLXB5U1E4a2RYX000aERIV0dJNTlObzhOSWxnZWdGVzRMekY0U2t5SS1sM1RmRkJydUxvSWJJcnNtRV80c0RuS0VKenAyU2lqZWlQaUMwMUdqVGVDTTM3N2R3LTgtb2FOV0h1M3lVdC1xZUhtT0hZWnF5bzVEVmQtSmp6aDNrWGsxc2Y4dEpsY1BvME1EdVFOajJRaTIxcy1jZXV0WE5R?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Tech Sell-Off Triggers S&P Breakdown as Nvidia Delays Report",
+      "summary": "The S&P 500 fell past key technical support levels after Nvidia postponed its quarterly filing and interest rate fears resurfaced. Tech stocks dragged down broader market indexes during heavy trading.",
+      "view": "Nvidia\u2019s 10-Q filing delay is triggering an acute crisis of confidence across the entire AI ecosystem, driving rapid decompression in sky-high tech valuation multiples. Short sellers and defensive equity income funds win as risk management mandates force systematic funds to unload leveraged long positions across the S&P 500.",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Wall Street Moves to Nearly 24-Hour Stock Trading",
+      "summary": "Major stock exchanges are expanding weekday equity trading to 23 hours a day to capture global demand. The change aligns retail brokerage trading with continuous global finance hours.",
+      "view": "High-frequency trading firms and retail-focused brokerages win substantial fee revenue by capturing continuous global news flow, while institutional asset managers face thinner liquidity and wider bid-ask spreads during overnight sessions. The shift fundamentally accelerates price discovery during off-hours, but exposes retail traders to heightened gap risk and flash crashes when market depth thins outside standard US trading hours.",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSjBrMm84TmYxU2txZy1LaWFaaFNWdklZSEY1U2JIM0tnbXdydUpheFJBQnpFQ0tfcnN4blBkVENNMkxubGFkZ1NIV1JOdS1DeHVmaG9WQ2VRR2QyMlRucVhEUHA5RWJlZlJQWnpwM2dtVV9Dd2d3SC1CV2c1eUc0SlRsSFF5N2g4Q2VqRUVkME1VY1R5MENpaFA3NHlOc05QbEQwR2hOWlBLUjJKYmVlcm8zQVI3ckhXQXptdDRqSmVad0xadUE?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Uncertain Federal Rate Outlook Tests Fragile Stock Market Rebound",
+      "summary": "Stock markets face renewed instability as mixed economic reports cloud expectations for future Federal Reserve interest rate moves. Investors are reassessing high equity valuations after weeks of choppy trading.",
+      "view": "The Fed's rate ambiguity is driving market polarization, hurting rate-sensitive commercial banks and high-multiple growth equities while favoring cash-rich corporate mega-caps. Equity risk premiums will remain compressed as bond yields fluctuate wildly, leaving broader equity indexes prone to sharp pullbacks on any upside inflation surprises.",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Investors Prepare for Berkshire Hathaway in Post-Buffett Era",
+      "summary": "Financial markets are adjusting long-term valuations for Berkshire Hathaway as investors evaluate the firm's leadership transition plans. Markets are focused on how successor executives will allocate Berkshire's massive cash pile.",
+      "view": "Market pricing for Berkshire Hathaway is shifting from a Warren Buffett premium to a traditional conglomerate discount as investors weigh whether incoming leadership will hold its massive cash fortress passive or initiate aggressive buybacks and capital deployments. Private equity firms and industrial targets stand to win if Berkshire\u2019s next leaders actively deploy cash into acquisitions rather than sitting on T-bills.",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUxMcG9xU29aQ1BfRnc3T3hZdEZsT2h1R2VfdHNwdVZPQkNvUGhVc1A0MW5zZF9EM2VRQ2EyNHAwNW1objg1VURXdmRzNFoyU2tpM2ZuOUR4dEVnREQxdFEwOGxCRmE0MVg2bGRwQktBUmhPb2hZbjNJTGtmN3h4eWEwODJaQQ?oc=5"
+    },
+    {
+      "section": "us_news",
+      "headline": "Military Executes Fort Hood Shooter Following Extended Appeals",
+      "summary": "Convicted mass shooter Nidal Hasan was executed by firing squad at a military facility after federal appeals concluded. The execution represents a rare application of military capital punishment.",
+      "view": "The Supreme Court\u2019s refusal to stay Nidal Hasan\u2019s firing squad execution draws a final legal boundary around decades of military capital punishment litigation, reaffirming broad judicial deference to military tribunals. The outcome legally closes one of the most visible terrorism-related court cases, insulating military death penalty procedures from further emergency Supreme Court stays.",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVW03MnBYenRicHBPdVRrTFVCOEY1WDdDYV9nVTJjekdGTEVFdkhpYVZmSlVDV3FuRldVclpBSTRlUHllQ3FRcUVfdENHTDFhSW1IcUZMWXNDNU5meWp3UEdieVlReUZhM0xOaFNqeTZxTlJoRk9WbU5La2ZLSHAxRw?oc=5"
+    },
+    {
+      "section": "us_news",
+      "headline": "US Fighter Jet Pilot Rescued After Crash Near Iran",
+      "summary": "A US F-16 pilot was recovered in good condition after their aircraft went down near Iranian territory. Military officials confirmed the pilot was safely rescued shortly after ejecting.",
+      "view": "Confirmation of a downed US F-16 near the Strait of Hormuz\u2014with friendly fire under active investigation\u2014spikes geopolitical risk premiums across crude oil futures while heightening naval defense posture in the region. Defense contractors providing electronic warfare and identification upgrades win immediate procurement prioritizations, while global shipping lines bear higher maritime insurance surcharges.",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5"
+    },
+    {
+      "section": "us_news",
+      "headline": "Health CEO Murder Suspect Rejects Hero Label in Statement",
+      "summary": "Luigi Mangione, charged in the killing of a UnitedHealthcare executive, issued a statement apologizing for the murder and rejecting attempts to label him a hero. The case continues to command national media focus.",
+      "view": "Mangione's rejection of populist hero status complicates defense strategies aiming for jury nullification and shifts public discourse back to legal liability and anti-vigilante consensus. Managed care organizations and commercial health insurers win public relations relief from this statement, reducing immediate risk of copycat threats against health executive personnel.",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekZfRTBJdXJFNWl3ZmhzME9fTEdYRlozWmdQblJOSkpibGhmQXhtbjNjSm13bV9YTHNpb1FWSXNvbnFjQzVUQlgxRkhxQXh1a2ZuNWVpUmxpeWxZZ2s5Q182eVpaYWNNRHU1S20ydGNmcVlKMmFQaEZld0RJSjNMVklMOVRHbEVaRG9PQ3laUFlXVGF6NEsyb2Z4bk5sRG9aNkQ5Q2p5Ym9DXzdpUTF5SXlHS2I?oc=5"
+    },
+    {
+      "section": "us_news",
+      "headline": "Trump Taps UN Representative Mike Waltz as Press Secretary",
+      "summary": "President Donald Trump announced that UN Ambassador Mike Waltz will take over as White House press secretary. The move restructures high-level media and communications management within the administration.",
+      "view": "Moving a high-profile national security figure like Mike Waltz to Press Secretary signals an administration strategy to centralize foreign policy framing directly from the White House briefing room. Media outlets and international allies will face a far more aggressive, foreign-policy-heavy communications apparatus designed to project strength, while foreign ministry diplomatic desks lose a key direct liaison channel at the UN.",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVJTZVpBWC1WZzZJMmdFTjVKY0VIeGdyR18zT2JoLWJHdFhjdlQ4a1JWbF9VODU2bkM4ZTBZeV90dF9JbVA5MS1iR3FOSlRrUm9LZmdoclFTYjR0VnVWNjJsNmhZSGtLQ3djTDIwUTNrRVV2X3VmdlVxZFFpQkNIbjZnSkZHZHp1QzlPRjFGY25oMFd1T2tzVU83b1BCanVLRURF?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Deadly Violence Clashes Erupt Across Papua During Protests",
+      "summary": "Widespread violence surrounding Papua independence anniversary protests left dozens dead in eastern Indonesia. Human rights groups and local officials reported severe casualties as security forces responded.",
+      "view": "Escalating deadly unrest in Papua directly threatens operations for foreign mining majors and natural resource extraction concessions in eastern Indonesia as security operations escalate. The Jakarta administration loses international diplomatic leverage on regional human rights issues while military logistics and security expenditures in Papua will surge.",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZk1zbXNaOS1uZE5sUGg5MUplNTFoT1B1RWpGZlZvX25pMk9yRk9xOGF6ZlVpMENYMjE3TFV3b3pvTWlaWTBZQWswZVMxUjFoTTNkVmJ0Y1lhZVUtZnlZdFV1TmJvRkdGc1FRTERCNG9ZV05id1BVVXFnUWNpSGFqZS1uT0tVbjhqdVFLSC1ESFFJMEdCZWJUSkNzUEE1cC05?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Australia and Indonesia Formalize Major Bilateral Defense Deal",
+      "summary": "Australia and Indonesia signed a landmark security agreement designed to expand joint military exercises and maritime defense cooperation. Leaders described the deal as a milestone for regional stability.",
+      "view": "The formal security pact locks Indonesia firmer into a regional maritime defense alignment with Canberra and Washington, boosting Australian defense suppliers and joint operational training contracts. China loses strategic leverage in attempt to isolate Indonesian maritime policy, while Jakarta secures crucial technological and surveillance support for its archipelagic waters.",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSTV0NDNfcGttV0lVcU01NEhoUFU0MkxUbzJIenRnY0wzdUdKQU5PRWZlU1VYS3owVTRzZzdIRW16X0JFNzhLZnFtc1JaSk44T2Rydld5a1JYVDdPMUlNLUJVTUhPU05XVTl5ZGF5V3NoMHVmOC1VcHMtTmtNSS1SRmdVbzNEbUxYYVRSZDZhMmFrVHc?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Indonesia Acknowledges Overlapping South China Sea Maritime Claims",
+      "summary": "President Prabowo Subianto publicly noted overlapping maritime claims with China in the South China Sea, marking a shift in diplomatic phrasing. The statement addresses long-standing territorial ambiguities in resource-rich waters.",
+      "view": "Prabowo\u2019s public acknowledgement of overlapping claims breaks long-standing diplomatic ambiguity, giving Beijing official leverage to demand joint development rights while alarming domestic nationalists and ASEAN neighbors. Offshore oil and gas concession holders in the Natuna Sea face heightened operational regulatory uncertainty as diplomatic lines are redrawn.",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNFNWVkpCVzI0LUZIbUY0YUVuMkpVQnA2M1FZRzd6QUR0NXVldmNBeWZqTjM3elZOYzJIT1hsb2hYdGE4alZCUWNJN0hnZjRVQXlycGE5VzJleTB4dnNON0ZieW5oVlY3c1NuQ2xObzduWHlvZzlxcjdMbFRSQUY0Tk5sLUpfMU1GZzVwOUtUQ2NnZDEwQVRmT3lpdjVWazZYMUV0ODRYTmlhREIyX1pSOHVWcw?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "New Indonesian Law Allows Property Seizures Without Conviction",
+      "summary": "Indonesia passed asset forfeiture legislation allowing the state to seize property linked to illegal activity without securing a criminal conviction first. Lawmakers promoted the measure as a powerful anti-corruption tool.",
+      "view": "The non-conviction asset forfeiture law equips state prosecutors with massive leverage against corrupt political figures and tax evaders, but introduces major sovereign risk for foreign investors concerned about administrative overreach. State coffers win through immediate liquidity injections from seized wealth, while real estate and private equity asset classes will see capital flight as high-net-worth domestic figures move wealth offshore.",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2NkNm1tRjQzOUpSdkktRFJLN1Vxd0hWajlOSkRPUjI5S3dUM0VuZlJEUTFpRkRHMEsyZHV5YnZBNVY4V193eW1BV0sweTBBWVBhVmhab1JtSzMwWmZZNmF5UzNpc252czhoTDJjT01jSHdfcXVjRjRmaGllcHdEUm9FZXBycTlrTTh2cTBDdnQxcms4Y0VxNGpWTGZkVFdHUThmWHdkRTZOMmNf?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin Plummets Below $41,000 in Sharp Liquidation Cascade",
+      "summary": "Bitcoin's price sank below $41,000 following a sudden wave of automated liquidations on derivative exchanges. The rapid market drop wiped out billions in leveraged positions within hours.",
+      "view": "The cascade below $41,000 highlights extreme leverage fragility across offshore crypto derivative exchanges, liquidating over-leveraged long positions and transferring supply into deep-pocketed spot buyers. Centralized exchanges lose trading fee volumes as retail open interest collapses, while institutional OTC desks capitalize on discounted spot accumulation.",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPanF4WXF1b0t1akJUSXNMQ3NFRXAzZDlnV2VRc3JDaVk2SktLZF9yZEp0LWZ4YWo5VjFodmdIUHk1VmNDSy1Tc2ZkLXpCeFBjX285dm1rbG4wblN1d0JjV0hnRTMzMXVta3NhdGRBRDVqbFJNVUFFeDlJMFVpbTVILXNJNA?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Surging Real Yields Pressure Gold and Crypto Asset Prices",
+      "summary": "Rising real interest rates pulled down gold prices and drove sustained selling in Bitcoin. Higher inflation-adjusted returns on government bonds reduced investor interest in non-yielding assets.",
+      "view": "Sustained expansion in US real yields is systematically draining capital out of zero-yield hedges like gold and speculative assets like Bitcoin, funneling capital into high-yielding Treasury bills and US Dollar cash reserves. Short-duration bond funds and US dollar bulls win, while gold miners and crypto exchange-traded products face persistent redemptions as holding costs mount.",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpseEFwZVVJNExHTzVwMTc5Sk1tRm5LUHNsRXFMUXpZelRqMHFSQTZ6SmgwbXNmTUR4bmp6VVctZFphMVl0NmdaSTlWN21odXhfQy1fZ1czeHp5RC1iak5sallNUnVXOFJCbExuZUVfZ1FhaUFzeUZzTGhnV1dXODJHdjY2Rkw0YzRwcTBycWZQX1dsbElWNmM0SFlJZnFkYzFSNkItcmV0Zw?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin Correlation to Japanese Yen Reaches Record Level",
+      "summary": "The price relationship between Bitcoin and the US Dollar/Japanese Yen currency pair tightened significantly, recording a strong negative correlation of -0.90. Macro traders are increasingly treating Bitcoin as a proxy for currency carry trades.",
+      "view": "The deep negative correlation between Bitcoin and USD/JPY confirms that crypto has become the primary liquid outlet for the global Yen carry trade unwind. Quantitative macro funds win by using crypto liquidity for rapid macro hedging, while retail crypto traders are caught flat-footed by Bank of Japan rate decisions that directly dictate crypto liquidity.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Kraken Upholds Discounted Trades After Exchange Flash Crash",
+      "summary": "Crypto exchange Kraken confirmed it will honor orders executed during a brief flash crash that saw token prices drop sharply on its platform. Traders who placed low buy orders had their deeply discounted trades fulfilled.",
+      "view": "Kraken\u2019s decision to honor deeply discounted flash-crash executions absorbs short-term proprietary trading losses to protect platform trust and market maker relationships in non-USD fiat books. Opportunistic algorithmic arbitrageurs win windfalls, while alternative centralized exchanges face market pressure to match Kraken's execution guarantee standards or lose market share.",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5"
+    }
+  ]
+}
