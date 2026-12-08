@@ -6,42 +6,54 @@
       "headline": "Spy Agencies and Tech Giants Warn AI Threatens Modern Encryption",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
       "prediction": "Expect the White House or CISA to mandate binding post-quantum transition timelines for critical infrastructure contractors within the next six months.",
-      "grounded": true
+      "grounded": true,
+      "status": "held_up",
+      "note": "NIST IR 8547 finalizes post-quantum deadlines into vendor requirements, supporting the predicted shift toward binding mandates."
     },
     {
       "section": "tech",
       "headline": "Senate Grills Nvidia as Washington Weighs Chip Security and Export Controls",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43M1AwSExmZ0FRNFMxNnNZVTZscExxcDB0czBaRHhqZnc3SDBPcFVPbDZUY1pzamRIYml1QWNBeE9HTVdJU3FCU1BIb2gyR2lGZ2VUaUVYYUJjbkNyUkVKSkRR?oc=5",
       "prediction": "Watch for the Commerce Department's BIS to issue updated 'know-your-customer' cloud computing rules targeting foreign access to US-hosted GPUs before Q3.",
-      "grounded": true
+      "grounded": true,
+      "status": "held_up",
+      "note": "Fresh reporting on Commerce's remote GPU rule indicates action on closing foreign cloud access loopholes for U.S. GPUs."
     },
     {
       "section": "tech",
       "headline": "States Race Ahead on AI Rules While Congress Drags Its Feet",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPel9JeVNLSEFiZVhtdHg0NGF5d0RHdUVacjVXRnJpMVdCY29IaWNLaFN3eHVRam13VnVDWVdXT3BmX0JveGFySzkzM2c5Mm9BUzV2eGEyRGZ4dlpWRkJqdXh4SlZQOVJ2U25zem94bGFZT0lpUkNpcHZKMXlaZWx5Q05BY3lVVU5RdUJBYWoyWUhoSjV1WDM4eVAtcVdZNjRaM3BjVXBjNA?oc=5",
       "prediction": "At least three tier-two AI model providers will halt direct consumer service in California and Texas by year-end to avoid conflicting state audit mandates.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "General regulatory trackers provide no evidence that AI providers have halted direct consumer services in California or Texas."
     },
     {
       "section": "tech",
       "headline": "Veterans Affairs Demands Tech Vendors Prove Software Works Before Buying",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZDI2VU1nWGVsSTJVRWhoS193alJsRWZQUzNRbF90UlZ6dkg3THF0eklyZldIRGthTmFHSHdXRy1fYjdzc2VZRHFOVUx5QWRpNzhwTjhIOGMxSGMzQVNOX1E2N2lUZ3dDU2xLNnNBWm5OU3FZZTJIeVd1YnFFeTZ2Qlc1UEJpejdlRmxDSy1LZHlvd3J4TGZnQ2VWNEhvLWtMV2o1Y0k2b1c5cnBHTkJEMDVn?oc=5",
       "prediction": "The Department of Defense and HHS will formally adopt similar working-prototype procurement hurdles across all enterprise software RFPs within the next twelve months.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No fresh headlines were found to indicate whether the DoD or HHS adopted prototype procurement hurdles."
     },
     {
       "section": "markets",
       "headline": "Wall Street Launches Nearly 24-Hour Trading on Major Stock Exchanges",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52TDdqamQ1ZEhSSW82NVdwVmZXZE9QdzBhY09rNUtqdWNMUnZzQkt1OVB5SXptSGVTcW9Zb2JETUZTTXJQNjlWOWpqTTlvaVVFdUtueXl5UjdDTTB3UUlOWWRzNkpQRUlTY2EwenMxLUJBcW5y0gF6QVVfeXFMTWtiLWVYcWY3ZHZlQ292WGZLX05abkZwbUlSY1ZLRE11TXNRSm9xZWlyLUhPcEpYSS1wc281aXU5X1otSHNBcXp0cER1UFF5YURWOXRZTmd2bHhXTTBiQU1MTm1WSjl6YVdGTV8yZHpQTVVrb3F4SzU2NFE?oc=5",
       "prediction": "A single overnight earnings leak will trigger a 15%+ liquidity-starved gap event in a mega-cap tech name during off-hours within the first 90 days of rollout.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No new headlines are available to verify whether an off-hours liquidity gap event occurred following an earnings leak."
     },
     {
       "section": "markets",
       "headline": "Hedge Funds Bet Big on Extended Volatility Across Artificial Intelligence",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3VUcEZmaUlBN0FhVFpDMFl4UHM1bmhrWmhzTklMVjdJVlN0WnhMb2xDcnJ6Y01oTTNJaWZFT2Exc2pndkloTy01bDJiVzZzQ0ZXd2ZrNW81QmN6a3dQTHpNaVMtWW1ZcGZjVWZnamJibm5SbUVVamVUdEdFVnQtXy02VGVERktETV9JNVpPOERjTzhBNkVvbEFtWW9DZ3F1Z1VrVFU4Zk5oT2tzajlvMzlB?oc=5",
       "prediction": "The spread between semiconductor implied volatility and broad software index volatility will widen by at least 8 volatility points before the next earnings season.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The general commentary headline from Citadel Securities provides no specific data on semiconductor versus software volatility spreads."
     },
     {
       "section": "markets",
