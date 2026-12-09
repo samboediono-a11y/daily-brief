@@ -7,8 +7,8 @@
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
       "prediction": "Expect the White House or CISA to mandate binding post-quantum transition timelines for critical infrastructure contractors within the next six months.",
       "grounded": true,
-      "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "status": "held_up",
+      "note": "Fresh headlines showing NIST IR 8547 finalizing post-quantum vendor requirement deadlines indicate that federal binding transition timelines for contractors are on track."
     },
     {
       "section": "tech",
@@ -16,8 +16,8 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43M1AwSExmZ0FRNFMxNnNZVTZscExxcDB0czBaRHhqZnc3SDBPcFVPbDZUY1pzamRIYml1QWNBeE9HTVdJU3FCU1BIb2gyR2lGZ2VUaUVYYUJjbkNyUkVKSkRR?oc=5",
       "prediction": "Watch for the Commerce Department's BIS to issue updated 'know-your-customer' cloud computing rules targeting foreign access to US-hosted GPUs before Q3.",
       "grounded": true,
-      "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "status": "held_up",
+      "note": "The headline regarding the Commerce Department's remote GPU rule closing the China cloud loophole confirms action on restricting foreign access to US-hosted GPUs."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "At least three tier-two AI model providers will halt direct consumer service in California and Texas by year-end to avoid conflicting state audit mandates.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "A general state regulatory tracker headline does not provide evidence of tier-two AI providers pulling consumer services from California or Texas."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "The Department of Defense and HHS will formally adopt similar working-prototype procurement hurdles across all enterprise software RFPs within the next twelve months.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No new reporting has emerged on whether the DoD or HHS have adopted prototype-first procurement hurdles."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "A single overnight earnings leak will trigger a 15%+ liquidity-starved gap event in a mega-cap tech name during off-hours within the first 90 days of rollout.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No fresh headlines indicate an overnight earnings leak or off-hours 15%+ liquidity gap event has occurred."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "The spread between semiconductor implied volatility and broad software index volatility will widen by at least 8 volatility points before the next earnings season.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "A general market update from Citadel Securities does not provide the specific volatility spread data needed to confirm or deny the 8-point divergence."
     },
     {
       "section": "markets",
