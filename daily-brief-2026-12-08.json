@@ -6,42 +6,54 @@
       "headline": "Defense Tech Startups Face Shakeout Over Scarce Pentagon Procurement Contracts",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQVhjSVprblpBbmFJWUwxdlIwZ0t3MFZEU08zNWVsR1I2QjBJY2gyTUdjX3NoZFE4TmtrcmRrLTZzTmhsWjZYbEZIanc4SGtiN1hxVU5zTHNSTVpTOElySm9KWGhiOUE3UFZRWnk0NnRkMW1KMGhkajVjOXp1V2MyLVd2b2RPWVRWdmFTbTVSa0x0dWFFYWpWbm1RcnlkeDRQTXJxRnFJNC1VUFZkM2xJOU1sVUowTDZoQ3UwVGhQcnQycWEtZFdXaWNB?oc=5",
       "prediction": "Expect at least three high-profile VC-backed defense tech startups to undergo distress sales or restructuring within the next two quarters.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No fresh headlines were found regarding distress sales or restructurings among defense tech startups."
     },
     {
       "section": "tech",
       "headline": "Tech Giants Push Federal Lawmakers for Binding Rules on AI Safety",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXRFYkRXb3NHVU1OLVN2TGh5cFVuRDFraXE0YkhPLWU2V1ZNeXEwLThQMS01by1XNGtCekN1UTR1WFg3RFhtU192S0RfUXlOYWdOcnVfTTg4a1FzVjkwZGNweHA0ZVNLdkJod0ZOSlZHYUpJVEh6V0dHVmZNYTZSa2E1Z1ZtLW1PWlB3?oc=5",
       "prediction": "Look for draft federal legislation containing preemption clauses for state AI laws to be formally introduced in the Senate within 90 days.",
-      "grounded": true
+      "grounded": true,
+      "status": "held_up",
+      "note": "The headline reporting a proposed federal AI bill that would pre-empt states for three years supports the prediction of federal legislation introduced with preemption clauses."
     },
     {
       "section": "tech",
       "headline": "Tech Industry Pushes Fast Migration to Quantum-Resistant Encryption Standards",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcll1aFZtZHBsQ1FoTmJOVnd2NVA0MXJCRHRNVk5GbU5STUhDX3Y1d3UtWGhNTllsMHZkamhrNl9BZ1VwVWJJQnJQNW5yb1JoZTJRdTN2elJCZjJHSGpYcDNIMmFUOThUR2NCVUVGdkdIX2FCMlBIaDc5MTVqb3ZXVWVqQy13d1g3SkR1V2k1NDV1ZjhMaE1EYUhoU1E?oc=5",
       "prediction": "Expect top-tier cybersecurity vendors to report over 40% year-over-year growth in PQC assessment and upgrade services in upcoming earnings calls.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "None of the fresh headlines provide earnings call details or growth metrics regarding PQC assessment and upgrade services from cybersecurity vendors."
     },
     {
       "section": "tech",
       "headline": "Global Weapons Sales Hit Record $766 Billion Amid War Frictions",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91bi1MdlN3VnlIZ1pOTTBDTlEzWm1xdURDNHJJODBnVGt2SGVuRXJxRXJZNkVQUGlnYlJmZHhMVko1TkVlSllNTTItcVlUV1ppN2pLTWRJYUFUb2MxMkJhTEctOA?oc=5",
       "prediction": "Defense AI spending allocations within NATO member nation budgets will expand by at least 20% year-over-year in the next fiscal budget release.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "While general NATO and defense spending headlines were found, none provide specific figures confirming or disproving a 20% expansion in defense AI allocations."
     },
     {
       "section": "markets",
       "headline": "Tesla Shares Drop Further After Deal Talks With SpaceX Collapse",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYW82VEp5UXFiVzI0bElmVjdvYnBNZld0U1Q1cHZrd19Idk5tR2c5UmJpQzVIVk5rSlVVdEJ4aEJ5c1Q4eWJuUl83dTdzbmJJcDQ1NGNkVkIzOWtJVXBObHdnMThxTzRINnpONnJQZDQtMVZvZ2FEZDdGak1Ib0JVWHNRZ1kyWm8?oc=5",
       "prediction": "Wall Street sell-side analysts will issue at least three target price downgrades pulling TSLA price targets below major technical support over the next 30 days.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The fresh analyst call summaries do not mention any price target downgrades for Tesla."
     },
     {
       "section": "markets",
       "headline": "Wall Street Rallies Ahead of Federal Reserve Interest Rate Decision",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2N1SjQyejFoTHk3cEhLdlp2R0Faa05HOEhLQlo2aWFYem9aMFNuWWhybzJvUWVOVWctVmQwQ3o1YUJfbGhtU01tOFMwYTV5WUh2aDJPZ2wwamVxVWVKZG9tdTV5R3Frbm9SMHpTOTFwU0hpWlhIQTFVTFlwQkRITmhNM3RrNGNjVzlOY2FOSm8xV0JzQllpSVg4S091bS14QU5zcG9Bb21XR2VhSzhHczFFMzNfQXhqWWNsMlJqeUh0MUZhcGR4Yg?oc=5",
       "prediction": "Expect the S&P 500 to retest recent lows within two weeks if the FOMC post-meeting statement omits explicit rate-cut timeline guidance.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No new headlines were found to evaluate the Fed's statement or subsequent S&P 500 market movements."
     },
     {
       "section": "markets",
