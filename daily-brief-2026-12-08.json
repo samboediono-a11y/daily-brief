@@ -17,7 +17,7 @@
       "prediction": "Look for draft federal legislation containing preemption clauses for state AI laws to be formally introduced in the Senate within 90 days.",
       "grounded": true,
       "status": "held_up",
-      "note": "The headline reporting a proposed federal AI bill that would pre-empt states for three years supports the prediction of federal legislation introduced with preemption clauses."
+      "note": "The GovTech headline reporting a proposed federal AI bill that would pre-empt states directly supports the prediction."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Expect top-tier cybersecurity vendors to report over 40% year-over-year growth in PQC assessment and upgrade services in upcoming earnings calls.",
       "grounded": true,
       "status": "too_early",
-      "note": "None of the fresh headlines provide earnings call details or growth metrics regarding PQC assessment and upgrade services from cybersecurity vendors."
+      "note": "The reported cybersecurity and tech outlooks do not provide earnings data or growth figures for post-quantum cryptography services."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "Defense AI spending allocations within NATO member nation budgets will expand by at least 20% year-over-year in the next fiscal budget release.",
       "grounded": true,
       "status": "too_early",
-      "note": "While general NATO and defense spending headlines were found, none provide specific figures confirming or disproving a 20% expansion in defense AI allocations."
+      "note": "While broader NATO and national defense spending headlines were found, none specifically detail the growth rate of defense AI budget allocations."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "Wall Street sell-side analysts will issue at least three target price downgrades pulling TSLA price targets below major technical support over the next 30 days.",
       "grounded": true,
       "status": "too_early",
-      "note": "The fresh analyst call summaries do not mention any price target downgrades for Tesla."
+      "note": "Recent analyst call roundups do not show the predicted target price downgrades for Tesla stock."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Expect the S&P 500 to retest recent lows within two weeks if the FOMC post-meeting statement omits explicit rate-cut timeline guidance.",
       "grounded": true,
       "status": "too_early",
-      "note": "No new headlines were found to evaluate the Fed's statement or subsequent S&P 500 market movements."
+      "note": "No fresh headlines were found concerning the FOMC meeting statement or S&P 500 performance."
     },
     {
       "section": "markets",
