@@ -8,7 +8,7 @@
       "prediction": "Expect at least two high-profile, venture-backed defense hardware startups to announce distressed acquisitions by legacy prime contractors before mid-2027.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found to provide information on defense tech startup acquisitions."
+      "note": "No new headlines were found to evaluate defense hardware startup acquisitions by prime contractors."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Expect valuation multiples for mid-tier point-solution cybersecurity vendors to contract by at least 15% over the next two earnings cycles.",
       "grounded": true,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding valuation multiples for mid-tier cybersecurity vendors."
+      "note": "No new headlines were found to evaluate cybersecurity valuation multiples."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Hyperscaler capital expenditure guidance will reach record highs in upcoming earnings calls while software engineering payroll expenditures trend lower year-over-year.",
       "grounded": true,
       "status": "too_early",
-      "note": "Fresh headlines cover broad tech and economic perspectives but do not contain data on hyperscaler capex or software engineering payroll expenditures."
+      "note": "The fresh headlines discuss general industry outlooks, but lack specific data on hyperscaler capex guidance or software engineering payroll spending."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "Average CPM rates across ad-supported video networks will decline 10-15% within six months as programmatic data brokers lose individual device-tracking capabilities.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding CPM rates or ad-supported video tracking capabilities."
+      "note": "No new headlines were found to evaluate video ad CPM rates or tracking changes."
     },
     {
       "section": "markets",
@@ -43,8 +43,8 @@
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWhCT3ptQnpPdjhwNjlYck9QdE5CUnFiMVI2b0FqMzVSSFEzZTY0eUxEb1dDZzJ1dzl2cGI5eUdWdFNWRnFLU1czZm5uZjhPWkl0NGNhakNTUDduUHZWUzV1cFBCZkJabHhLUzhyUFZWMDI3c0ZLUGFmUlRqQzdURkIzcEhXYXk5ZjZKdmlWQWl0ZnY1VEo4R1Y1bUxjNXg1M0xJSHY4eEFsMk1XTm1lYkF5RG9XNHNUaE9Mb296Ri1yQ0tqZU41ZmNTNUVTUUNpYWc?oc=5",
       "prediction": "Yields on 2-year US Treasuries will re-test multi-month highs within the next 30 days while gold trades lower toward key technical support levels.",
       "grounded": true,
-      "status": "held_up",
-      "note": "Fresh headlines confirm gold was slammed lower as hawkish Fed rate hikes and repricing reignited dollar strength."
+      "status": "too_early",
+      "note": "Fresh headlines mention gold rebounding as Treasury yields ease, but lack detailed data to confirm whether 2-year yields re-tested multi-month highs within 30 days."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Nvidia shares will erase their delay-induced valuation discount and return to trade near record high multiples before its next earnings reporting cycle.",
       "grounded": false,
       "status": "missed",
-      "note": "Fresh headlines report that Nvidia shares slid 47% from their record high, directly contradicting the prediction that shares would return to near-record high multiples."
+      "note": "Fresh headlines report that Nvidia shares slid 47% from their record high, contradicting the prediction that shares would trade near record high multiples."
     },
     {
       "section": "markets",

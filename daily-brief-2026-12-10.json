@@ -1,286 +1,117 @@
 {
   "date": "2026-12-10",
-  "predictions": [
-    {
-      "section": "tech",
-      "headline": "Samsung Bets $14.5 Billion on Data Center Cooling Firm Modexus",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVRNSG9STjV2NkdfNmVCNnZsY0ZwbFlrdnVlYmZUcWI2cEhuZGM3d2V2eGdUVXNlbzcyek91azdLSzFvTDVWdkxGTmhHTks4b0dOOUcyTGR0amhWNndZLVVBNGF0Q2xXX0dhSUhlUVlpdUdvSW82ODhialZQNFJBWGxiMVJOZmNFbFV3WmxBSHFVZE0yVXh0dTdydXItbkI5M25tVXIzQlMwVVRUS09yalpDZVpKZk15R2ppSQ?oc=5",
-      "prediction": "Samsung\u2019s semiconductor division operating margins will contract by at least 150 basis points over the next two quarters as transaction fees and integration costs hit reported earnings.",
-      "grounded": true
-    },
-    {
-      "section": "tech",
-      "headline": "IBM Forecasts $30 Billion in Annual Quantum Computing Sales",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0RVODFnQVJXTlU2UEZRTEZfQWZSTFF0Sl9BWkprUGRyeUZPSVZEVXk2U2pwdjlmQlotT3B3NDI3YlJaOGlHR0RRNWFZclJXS3Vnb0s0b0I5Nm82dmN3c2RpRDVTeThSUzR6dVlYNzU1ODZwZmMtcS0zTDBGSDZHWDVDWFVaOUVZOFpSQU9yTGE0b2VXSjhCNXpEckR5Y3FENHg3V2ZPdlZINll6eXMxY0NGaHg?oc=5",
-      "prediction": "IBM will suffer further Wall Street downgrades and be forced to reduce its full-year earnings-per-share guidance within the next two quarterly reporting cycles.",
-      "grounded": true
-    },
-    {
-      "section": "tech",
-      "headline": "Tech Layoffs Accelerate as Companies Pivot Budgets Toward AI",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1NWTTJ2TGI3cDVoMW1DdGFETmJ1dDd5TE9lME1vTWNpTFhaZHRaQ3VRX0JzbHlDWUU4WnJoTkstekxjMENERGEwdmFBN1pPOUlueHRhTmdRM0k4QUNuRHFveEVSVlBrczVLVkpxYV9kMm54OUcyRFY3OVV3SV9DYkg5bkNhamxlR0VFQTFUZ05VTE1lTG42dXFYXzVpY3l1cUMxZg?oc=5",
-      "prediction": "Total technology sector job cuts will surpass 180,000 before year-end as non-AI legacy business units face further headcount reductions.",
-      "grounded": true
-    },
-    {
-      "section": "tech",
-      "headline": "Tech Lobby Pitches Voluntary Federal AI Safety Rules",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVRTjFQOTdoZnlJVWl5TzdvVDk1SVZVZGFtRmRjejU4TVFLLW5ETThYM3dtLVBSMlMtRnN4Ym9ONWRLbzBPeGdVRUlHNFV2SHFSZHhxdDVWN2tHYzZYSnh0dGVzejE0TU1SQVFySEk2bUJab0NQU08tSkVQeVhINVZleXZMSVhfanBj?oc=5",
-      "prediction": "Congress will fail to pass comprehensive binding AI legislation over the next six months, functionally leaving the tech lobby's voluntary guidelines as the de facto policy framework.",
-      "grounded": false
-    },
-    {
-      "section": "markets",
-      "headline": "Stocks Slide as Hot Inflation Data Sparks Rate Hike Fears",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5",
-      "prediction": "The 10-year US Treasury yield will break above 4.75% before the next Federal Open Market Committee rate decision.",
-      "grounded": true
-    },
-    {
-      "section": "markets",
-      "headline": "Nvidia Rout Erases $1.9 Trillion in Market Value",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
-      "prediction": "Nvidia equity will trade in a wide 15% consolidation range with elevated implied volatility through the end of the current calendar month.",
-      "grounded": false
-    },
-    {
-      "section": "markets",
-      "headline": "Trump Slams the Fed Over Recent Market Drops",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5",
-      "prediction": "US sovereign credit default swaps and equity market volatility indices (VIX) will move measurably higher over the next 30 days as executive pressure on the Fed intensifies.",
-      "grounded": true
-    },
-    {
-      "section": "markets",
-      "headline": "Nasdaq Plans Tokenized Equities Exchange for Mid-2027",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT3hWR3N0WnBoWkFoNzA1ZmQySnNZWGIwRzlUSEJ4aWtDRW55Y1NTaHVYVlpycUJ1VldlSDFhWXNueVpUZlJrM194NmFTSGNJWnk1ZERqOGtZSTlqUnM5RE9NbHRSUnJmZVctam5ha1BWMG1lem9PLVNmaUhfUEZ0V0xLRkE1a0xaX05STFlpYjBjRERUcVdFTWFFbEVwbzN1Tm5Sb1NyZW9YclU0UE9scVFlWTJrcmQ2TnpWVUN2NmNGZTNVbTNpeERBcDV3SjdRU3c?oc=5",
-      "prediction": "At least two top-tier Wall Street liquidity providers will announce official market-making commitments for Nasdaq's tokenized venue within the next nine months.",
-      "grounded": true
-    },
-    {
-      "section": "us_news",
-      "headline": "Lawmakers Accuse Nvidia of National Security Failures",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRm9LVjhvWTV5WXVKNGhJVkFfd2JrZl9IanM2MTREMmxlMmVEaDloSjJ6d1VsTVRFNlBFUGxyaHJDd0tvc0U3MXlhM0xVeXZiRnBscDc1SzZXOWpNVFVFZU5BWnJXTDVlQVBicExjRU5kS0xWOVFLWU5wTlJTY00wWEY4Q0tsMUh2cG5TZnhnTU9qZU90UUxrZUdGTFNWS3VQWGdsR25XamxQQ0pGUmRtWi01VG5JYmNHaUh0SQ?oc=5",
-      "prediction": "The Bureau of Industry and Security (BIS) will publish stricter rules restricting international intermediate chip sales within the next 90 days.",
-      "grounded": true
-    },
-    {
-      "section": "us_news",
-      "headline": "Senate Advances Stopgap Bill to Avert Government Shutdown",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHBOX3B6cnlQX0gtU2JDX0pkS0diWFZURmR1V0t2QmMxYXJhV09Sc3FHVXBqSnZtR0QwdVRCQ1hBeU8yeHlOVkdwM0lfNS01Ny1MTWNheHQwbF8yZXg3al8zUW1lc1puclhMdzNoYk5wSU1feGV4NDdrV2JlamZFdGxPQW5WdDhDcFhwYW5CX210VjNwYWlJ?oc=5",
-      "prediction": "The Senate will pass the stopgap spending measure with a bipartisan majority within 48 hours, extending federal funding by no more than 60 days.",
-      "grounded": true
-    },
-    {
-      "section": "us_news",
-      "headline": "Defense Bill Blocks Trump Military Rebrand and Demands Answers",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0drbm9DLUcxa3l4MU1VTTlFYk5KQzhOYlNxM2xkV3A1MU1CZDF5ZkVTdXMxeFBYRXpxMGlmNFhmMmZlSVl0a0FTdksyT3J0RUtBVThad09TX3pTQ0JKXy12YnJyNG56LXhyNlZfbUNlR2xmZ0Y1ZHRXSUwwRTNBQ1BtLTBwVWFDQ2RhbXR1dnRKU2xwSmN0bHpwX0dqSXVwaHU3Nw?oc=5",
-      "prediction": "The defense policy bill containing the structural rebrand prohibition will pass both houses of Congress with veto-proof majorities before the end of the session.",
-      "grounded": false
-    },
-    {
-      "section": "us_news",
-      "headline": "Cyberattacks Paralyze State Benefit Systems and Payrolls",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
-      "prediction": "At least three impacted state governments will sign emergency cyber defense procurement contracts with private security vendors within 30 days.",
-      "grounded": false
-    },
-    {
-      "section": "indonesia",
-      "headline": "Parliament Selects New Vice President to Steady Government",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDY0RjE5b3NNQ2FrSHlzZXZyR2xyQ05jYUtIdEo3OWVGc3FycVBkMnlEd2tYaGVvSm95aFI0bDlsUjFhZkdvX0tPb1EwdTQ1V0RJeF84ZXhscXU1d2ZfZEtUTFFfQTNQY3QxNlRHaXFUVVFqT3R3SG9UODFCVDlEVjZpUnl2TkY3UzBhcXJjTHBweWNWVUVtVGltbG44LTlCY1c5OGp1dlgweFU4WnEwV9IBtgFBVV95cUxOSzR3OEhaelM5YnBBZlNLeTRFSHhfREc1dDB5QUVkdkU2RERUajF2LThCREtLYUdUblhBSmdZc2VYWXp0X3hyS2cxVzlFMkpFdzZYQ0cwRFZMdEc3WWYyeC0wOTJTZXpvakZRZjdGYTRLOWM3N1l2R3hnLTA3MThVNHoxeTR4dmhHTEd5MUhmal8yU0pnalZxV2tnWmhZN3pNR2E2TG1mOXN5RmlSZkRxcTBseVFkQQ?oc=5",
-      "prediction": "Prabowo's priority legislative agenda, including expanded infrastructure spending, will pass parliamentary review with over 60% backing over the next quarter.",
-      "grounded": true
-    },
-    {
-      "section": "indonesia",
-      "headline": "Prabowo Expands Executive Powers Amid Economic Distress",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1NiU2Jqcks5MlVkM2E0QlRHcHBKSGYwdGROTGNVeHpMVk80RG1yZl9sQUc5WmRncEZjQmU1Y21BOG1nLV9UTU9SMjlvZ05qYW5zd0lPTExESTl5MFdNRW1CT25TTlNITHRpWmxlT0ptWHJraDlwNUhqelQxMzJoMldVYS1zblNoaFhXZkc2QQ?oc=5",
-      "prediction": "Non-mining foreign direct investment into Indonesia will post a year-over-year decline of at least 10% over the next two quarters due to elevated regulatory risk.",
-      "grounded": false
-    },
-    {
-      "section": "indonesia",
-      "headline": "Security Forces Ordered to Contain Papua Unrest",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0ItQ3Nhc01nOG1YMjJnTzNOXzFBT1MtRXctT1BoRGVlUXdVOXZCbnd4emJFUWdSZFFsUXZRQ3gtNnBwckpTV0Z0MEhPWERVck1VTWM2OEtHR3dYdTFURjZPWUliN3gzcFJYQUI1X2VWVUFpdEM0VnJDQnVOckdBX3NwZ0RkeTJnQjBDVW53aFFubW91Vm5PdjFkNWZ3SkNWNFNveHQzeVU3elo5QU5RckpOOHdJX01xZEUw?oc=5",
-      "prediction": "Major resource and mining operations in West Papua will report heightened security costs and periodic logistical delays over the next 60 days.",
-      "grounded": true
-    },
-    {
-      "section": "indonesia",
-      "headline": "Economists Project Indonesian Growth Will Slow to 5.2%",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWRhZzZzTHlKVldBeW9GbUhINHZDNHhTVmxUVjFkVF9fWUtrWTN2cnpVVWRnMkw3NF9Da0Y2X25fTGc4LUZBVW9XQXdpZ082TFB4UnI1ZHZXazdSYUdtdm50WWhwLTlBMGwwOTBHZENXa2NuNWhsNi1PbGtMMHlnS0JvaUlrc05sZ3BYbDR0dDBodw?oc=5",
-      "prediction": "Bank Indonesia will cut its benchmark interest rate by 25 basis points within its next two policy meetings to counter decelerating domestic economic growth.",
-      "grounded": false
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Bitcoin Breaks Below $70,000 as Dollar Surge Sparks Liquidations",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbmN2SHc5R3NaLW95Rkw4bzdvbzA5NldfS0ZDTFlES0hYZjAwVlBXS2t1bk5ocDJfZjlkS0NmTWFqUjdVWFVmYThReUxyWmFueEU5RXQ4NXZoRGxXS3N1UVc4enJueVdwdlZYc2xSQmtsVnNaZTJWWExFU0s5c1N1YjhJMkpIOGtxSmlQbEpveU44OWxSWUtJVC11R09KQlB4TktFd296RE5RODdicENOemhtZU5YLWxmdWhxc0RZZmt3Y24tN1ZES05vSFM5elVsVGYyNjRkUC00cTg?oc=5",
-      "prediction": "Bitcoin will test secondary support in the $64,000\u2013$66,000 price corridor within the next two weeks as macro dollar strength persists.",
-      "grounded": true
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Bitcoin Correlation With Japanese Yen Reaches Record Level",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5",
-      "prediction": "Further yield gains in Japanese sovereign debt will drive additional USD/JPY unwinds, triggering another wave of crypto asset de-risking within 30 days.",
-      "grounded": true
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Kraken Glitch Hands Traders 70% Discount on Major Coins",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5",
-      "prediction": "Kraken will issue a detailed post-mortem and introduce stricter price-collar circuit breakers on major trading pairs within 14 days.",
-      "grounded": false
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Quantum-Proof Bitcoin Transaction Costs Drop to $1",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUxGSzBYS2VURGY4TGdWZkZ0emtFcVE4N25ZdUFhb0pPMW1WOHpTbnRzcXJ2aDNES3I1YnhPTFlFbWpzTlFDa3lIbkVGb1picV9QdW1zREs3UUJmenZfZlBQZzNXWFpacE1vb3NqcFNtd2sxU0ZDVUhscVh5Rzl6OEwtcnBiYXRNQ3UtU1ZIN280cEREVVJmYVh4elcyYmhsMUhENS1PUlhoWVY0S3lyTFI1UFVKMEpxZUE?oc=5",
-      "prediction": "Developer implementation of post-quantum transaction formats on Bitcoin testnets will expand by more than 50% over the next six months.",
-      "grounded": true
-    }
-  ],
+  "predictions": [],
   "stories": [
     {
       "section": "tech",
-      "headline": "Samsung Bets $14.5 Billion on Data Center Cooling Firm Modexus",
-      "summary": "Samsung agreed to purchase Modexus, a specialist in cooling infrastructure for power-hungry AI server farms, for $14.5 billion.",
-      "view": "Samsung\u2019s massive $14.5 billion buyout of Modexus is an aggressive play to corner the high-density datacenter thermal market, but equity markets are rightly penalizing the stock over severe integration risks and margin dilution. While liquid cooling is the critical bottleneck for next-generation AI clusters, Samsung is paying a massive premium to compensate for its lagging performance in high-bandwidth memory relative to SK Hynix.",
+      "headline": "Samsung Drops $14.5 Billion on Data Center Cooling Firm",
+      "summary": "Samsung is acquiring liquid cooling specialist Modexus for $14.5 billion to solve severe thermal throttling in AI hardware. The deal targets the growing energy and heat bottlenecks facing next-generation data centers.",
+      "view": "AI expansion is constrained by basic physics as much as raw silicon, turning data center thermal management into a lucrative, high-margin bottleneck. Next-gen cooling developers and chipmakers win by boosting server efficiency, while legacy air-cooled facility operators face costly retrofits. Watch whether liquid cooling standards become a mandatory requirement for future cloud infrastructure buildouts.",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVRNSG9STjV2NkdfNmVCNnZsY0ZwbFlrdnVlYmZUcWI2cEhuZGM3d2V2eGdUVXNlbzcyek91azdLSzFvTDVWdkxGTmhHTks4b0dOOUcyTGR0amhWNndZLVVBNGF0Q2xXX0dhSUhlUVlpdUdvSW82ODhialZQNFJBWGxiMVJOZmNFbFV3WmxBSHFVZE0yVXh0dTdydXItbkI5M25tVXIzQlMwVVRUS09yalpDZVpKZk15R2ppSQ?oc=5"
     },
     {
       "section": "tech",
-      "headline": "IBM Forecasts $30 Billion in Annual Quantum Computing Sales",
-      "summary": "IBM told investors it expects commercial quantum computing hardware and enterprise software to generate $30 billion every year within a decade.",
-      "view": "Wall Street's 3% sell-off in IBM stock reflects institutional skepticism over speculative 10-year forecasts while core enterprise hardware collapses in real time. With mainframe revenues plummeting 42%, management is using a distant $30 billion quantum addressable market figure to distract from accelerating budget cuts in traditional enterprise IT infrastructure.",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0RVODFnQVJXTlU2UEZRTEZfQWZSTFF0Sl9BWkprUGRyeUZPSVZEVXk2U2pwdjlmQlotT3B3NDI3YlJaOGlHR0RRNWFZclJXS3Vnb0s0b0I5Nm82dmN3c2RpRDVTeThSUzR6dVlYNzU1ODZwZmMtcS0zTDBGSDZHWDVDWFVaOUVZOFpSQU9yTGE0b2VXSjhCNXpEckR5Y3FENHg3V2ZPdlZINll6eXMxY0NGaHg?oc=5"
-    },
-    {
-      "section": "tech",
-      "headline": "Tech Layoffs Accelerate as Companies Pivot Budgets Toward AI",
-      "summary": "Major American tech companies are stepping up layoffs across traditional product teams to redirect payroll toward artificial intelligence infrastructure.",
-      "view": "Tech giants are executing a structural re-allocation of corporate capital, purging expensive traditional product roles to fund spiraling compute and GPU infrastructure. As industry executives acknowledge, raw compute expenses now dwarf human overhead, compelling profitable tech majors to sacrifice payroll to sustain their $700 billion AI infrastructure race.",
+      "headline": "AI Automation Drives New Wave of U.S. Tech Layoffs",
+      "summary": "U.S. tech companies are accelerating headcount reductions as corporate restructuring pivots toward automated software workflows. Enterprise leadership is replacing routine administrative and coding roles with AI-driven tools.",
+      "view": "Tech firms are cutting operational payroll to offset massive capital expenditure on hardware, trading human headcount for artificial intelligence software. Tech shareholders win on expanding profit margins, while mid-level knowledge workers lose corporate job stability. Watch whether corporate earnings reflect genuine productivity gains or if headcount cuts trigger operational bottlenecks.",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1NWTTJ2TGI3cDVoMW1DdGFETmJ1dDd5TE9lME1vTWNpTFhaZHRaQ3VRX0JzbHlDWUU4WnJoTkstekxjMENERGEwdmFBN1pPOUlueHRhTmdRM0k4QUNuRHFveEVSVlBrczVLVkpxYV9kMm54OUcyRFY3OVV3SV9DYkg5bkNhamxlR0VFQTFUZ05VTE1lTG42dXFYXzVpY3l1cUMxZg?oc=5"
     },
     {
       "section": "tech",
-      "headline": "Tech Lobby Pitches Voluntary Federal AI Safety Rules",
-      "summary": "The Information Technology Industry Council unveiled a proposed federal framework for governing advanced AI models, urging Washington to adopt standardized safety rules.",
-      "view": "The IT Industry Council's proposal for voluntary federal AI safety standards is a classic regulatory capture strategy designed to head off binding statutory mandates from Congress. Tech incumbents win by establishing soft self-governance rules that satisfy Washington politicians while erecting compliance noise that disadvantages open-source competitors.",
+      "headline": "IBM Targets $30 Billion in Annual Quantum Revenue",
+      "summary": "IBM projected its quantum computing division will generate $30 billion in annual revenue within a decade. The company expects enterprise adoption of quantum hardware to scale rapidly for complex computational problems.",
+      "view": "IBM is trying to lock in enterprise leadership before classical high-performance computing runs out of architectural efficiency gains. Commercial clients in logistics and materials science win early optimization advantages, while rival cloud providers risk falling behind in next-gen compute. Watch for multi-year enterprise contracts to confirm real-world quantum commercialization.",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0RVODFnQVJXTlU2UEZRTEZfQWZSTFF0Sl9BWkprUGRyeUZPSVZEVXk2U2pwdjlmQlotT3B3NDI3YlJaOGlHR0RRNWFZclJXS3Vnb0s0b0I5Nm82dmN3c2RpRDVTeThSUzR6dVlYNzU1ODZwZmMtcS0zTDBGSDZHWDVDWFVaOUVZOFpSQU9yTGE0b2VXSjhCNXpEckR5Y3FENHg3V2ZPdlZINll6eXMxY0NGaHg?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Tech Industry Trade Group Proposes National AI Safety Rules",
+      "summary": "The Information Technology Industry Council released a policy framework urging federal regulators to establish unified frontier AI safety rules. The proposal aims to pre-empt a fragmented patchwork of state-level tech regulations.",
+      "view": "Incumbent tech companies want one predictable federal rulebook to lower compliance uncertainty and limit state-level legal liability. Big tech platforms win by locking in manageable standards, while smaller startups lose ground under heavier legal and audit overhead. Watch whether Congress adopts the trade group's framework for upcoming federal AI legislation.",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVRTjFQOTdoZnlJVWl5TzdvVDk1SVZVZGFtRmRjejU4TVFLLW5ETThYM3dtLVBSMlMtRnN4Ym9ONWRLbzBPeGdVRUlHNFV2SHFSZHhxdDVWN2tHYzZYSnh0dGVzejE0TU1SQVFySEk2bUJab0NQU08tSkVQeVhINVZleXZMSVhfanBj?oc=5"
     },
     {
-      "section": "markets",
-      "headline": "Stocks Slide as Hot Inflation Data Sparks Rate Hike Fears",
-      "summary": "Major equity indices dropped sharply after November inflation figures came in hotter than expected, dampening hopes for monetary easing.",
-      "view": "The sharp drop in stock indices following hotter-than-expected inflation metrics extinguishes near-term Fed rate-cut pricing and revives tightening risks. Surging Treasury yields reflect a structural market pivot toward hawkish Fed policy as sticky CPI prints force policymakers to hold interest rates higher for longer.",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5"
-    },
-    {
-      "section": "markets",
-      "headline": "Nvidia Rout Erases $1.9 Trillion in Market Value",
-      "summary": "A brutal drop in Nvidia shares led a broader Wall Street tech sell-off, wiping out roughly $1.9 trillion in equity value in a single session.",
-      "view": "A single-session $1.9 trillion market value destruction in Nvidia highlights extreme concentration risk at the head of market-cap weighted benchmarks. Systematic de-risking and quantitative unwinds will drag the broader tech index lower as funds rush to trim exposure in over-extended AI market leaders.",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
-    },
-    {
-      "section": "markets",
-      "headline": "Trump Slams the Fed Over Recent Market Drops",
-      "summary": "President Trump publicly attacked the Federal Reserve's monetary stance, calling its tight interest rate policy insane after equities tumbled.",
-      "view": "President Trump's public assault on the Fed calling rate policy 'insane' is an effort to shift blame for market volatility away from fiscal chatter and onto central bankers. However, publicly badgering the Fed destabilizes asset pricing by injecting institutional uncertainty into fixed-income markets.",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5"
-    },
-    {
-      "section": "markets",
-      "headline": "Nasdaq Plans Tokenized Equities Exchange for Mid-2027",
-      "summary": "Nasdaq announced plans to launch a fully tokenized stock trading platform by the second quarter of 2027 to modernize clearing and settlement.",
-      "view": "Nasdaq\u2019s plan for the Latitude ATS tokenized stock venue by mid-2027 is a defensive play to prevent liquidity migration to Cboe and crypto-native trading venues. By facilitating issuer-sponsored tokenization, legacy exchanges aim to capture structural efficiencies in clearing and instant settlement without relinquishing their core exchange fee pools.",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT3hWR3N0WnBoWkFoNzA1ZmQySnNZWGIwRzlUSEJ4aWtDRW55Y1NTaHVYVlpycUJ1VldlSDFhWXNueVpUZlJrM194NmFTSGNJWnk1ZERqOGtZSTlqUnM5RE9NbHRSUnJmZVctam5ha1BWMG1lem9PLVNmaUhfUEZ0V0xLRkE1a0xaX05STFlpYjBjRERUcVdFTWFFbEVwbzN1Tm5Sb1NyZW9YclU0UE9scVFlWTJrcmQ2TnpWVUN2NmNGZTNVbTNpeERBcDV3SjdRU3c?oc=5"
-    },
-    {
       "section": "us_news",
-      "headline": "Lawmakers Accuse Nvidia of National Security Failures",
-      "summary": "Nvidia CEO Jensen Huang faced intense bipartisan criticism during classified congressional testimony regarding the flow of advanced chips to foreign rivals.",
-      "view": "Bipartisan accusations of 'willful blindness' against CEO Jensen Huang indicate that congressional oversight of advanced semiconductors is shifting from economic competition to strict national security enforcement. Washington is building momentum to audit global supply chains and restrict intermediate chip shipments to foreign counter-parties.",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRm9LVjhvWTV5WXVKNGhJVkFfd2JrZl9IanM2MTREMmxlMmVEaDloSjJ6d1VsTVRFNlBFUGxyaHJDd0tvc0U3MXlhM0xVeXZiRnBscDc1SzZXOWpNVFVFZU5BWnJXTDVlQVBicExjRU5kS0xWOVFLWU5wTlJTY00wWEY4Q0tsMUh2cG5TZnhnTU9qZU90UUxrZUdGTFNWS3VQWGdsR25XamxQQ0pGUmRtWi01VG5JYmNHaUh0SQ?oc=5"
-    },
-    {
-      "section": "us_news",
-      "headline": "Senate Advances Stopgap Bill to Avert Government Shutdown",
-      "summary": "The Senate moved forward with a short-term spending bill to fund federal agencies and bypass an imminent government closure.",
-      "view": "The Senate's movement toward a short-term spending bill highlights strategic friction between House GOP leaders and Senate Republicans over legislative leverage. While a government shutdown will be temporarily avoided, kicking budget caps down the line guarantees another market-disrupting fiscal cliff early next quarter.",
+      "headline": "Senate Advances Stopgap Spending Bill to Prevent Government Shutdown",
+      "summary": "The U.S. Senate is voting on a temporary funding measure to keep federal agencies open past the upcoming budget deadline. The stopgap bill averts an immediate shutdown while setting up another fiscal showdown early next year.",
+      "view": "Congress is kicking fundamental budget negotiations down the road, offering brief operational certainty at the expense of fiscal clarity. Federal contractors and municipal bond markets win short-term stability, but public sector departments lose the ability to plan long-term capital investments. Watch for whether lawmakers can agree on full-year spending limits before the extension expires.",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHBOX3B6cnlQX0gtU2JDX0pkS0diWFZURmR1V0t2QmMxYXJhV09Sc3FHVXBqSnZtR0QwdVRCQ1hBeU8yeHlOVkdwM0lfNS01Ny1MTWNheHQwbF8yZXg3al8zUW1lc1puclhMdzNoYk5wSU1feGV4NDdrV2JlamZFdGxPQW5WdDhDcFhwYW5CX210VjNwYWlJ?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Defense Bill Blocks Trump Military Rebrand and Demands Answers",
-      "summary": "The latest congressional defense policy package bars renaming the Pentagon to the Department of War and mandates disclosures on Middle East operations.",
-      "view": "Congressional action blocking the Department of War rebrand and enforcing Middle East operational disclosures represents a clear assertion of legislative oversight over executive military authority. Defense primes win from predictable procurement cycles, while executive unilateralism in foreign operations faces growing legislative hurdles.",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0drbm9DLUcxa3l4MU1VTTlFYk5KQzhOYlNxM2xkV3A1MU1CZDF5ZkVTdXMxeFBYRXpxMGlmNFhmMmZlSVl0a0FTdksyT3J0RUtBVThad09TX3pTQ0JKXy12YnJyNG56LXhyNlZfbUNlR2xmZ0Y1ZHRXSUwwRTNBQ1BtLTBwVWFDQ2RhbXR1dnRKU2xwSmN0bHpwX0dqSXVwaHU3Nw?oc=5"
+      "headline": "Lawmakers Grill Nvidia CEO Over Chip Security and Export Risks",
+      "summary": "Nvidia CEO Jensen Huang faced sharp bipartisan criticism during congressional testimony regarding advanced semiconductor supply chains. Lawmakers questioned whether Nvidia's high-performance AI hardware poses national security risks abroad.",
+      "view": "Washington is tightening control over advanced compute exports, treating AI hardware as sensitive military technology rather than commercial silicon. Domestic hardware security firms and defense contractors win federal favor, while Nvidia faces potential revenue caps on foreign sales. Watch for new commerce department restrictions on custom chip designs meant for international markets.",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRm9LVjhvWTV5WXVKNGhJVkFfd2JrZl9IanM2MTREMmxlMmVEaDloSjJ6d1VsTVRFNlBFUGxyaHJDd0tvc0U3MXlhM0xVeXZiRnBscDc1SzZXOWpNVFVFZU5BWnJXTDVlQVBicExjRU5kS0xWOVFLWU5wTlJTY00wWEY4Q0tsMUh2cG5TZnhnTU9qZU90UUxrZUdGTFNWS3VQWGdsR25XamxQQ0pGUmRtWi01VG5JYmNHaUh0SQ?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Cyberattacks Paralyze State Benefit Systems and Payrolls",
-      "summary": "Coordinated cyber intrusions disrupted public unemployment benefit disbursements and state employee paychecks across several states.",
-      "view": "Widespread cyber intrusions disabling public benefit payouts and payrolls underscore severe structural vulnerabilities across state IT networks. Public sector agencies face immediate operational chaos, which will drive emergency budgetary shifts away from general IT toward private incident response vendors.",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5"
+      "headline": "Supply Shocks Force Central Banks to Resume Interest Rate Hikes",
+      "summary": "Persistent supply-chain disruptions and sticky inflation are pushing global central banks to hike benchmark interest rates again. Central bankers warned that structural cost pressures require tighter monetary policy despite cooling broader economic growth.",
+      "view": "Central banks are prioritizing price stability over cheap borrowing, driving up capital costs across housing and business investment. Cash-rich savers win on higher deposit yields, while leveraged corporate borrowers and real estate developers face heavy debt-refinancing pressures. Watch upcoming inflation data to see if persistent core goods prices trigger additional rate increases.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreHFnVWdHaGI1dG55VnBGNTl6eWxpQ3Q3QzZWVG5qQTVfa3JBRGx6bmh4SWhheWRHNkcyNFBrUEVWaHhC?oc=5"
+    },
+    {
+      "section": "us_news",
+      "headline": "Eisenkot Takes Power in Israel, Ending Netanyahu's Tenure",
+      "summary": "Gadi Eisenkot has assumed government leadership in Israel, officially concluding Benjamin Netanyahu's extended period as prime minister. The political transition marks a major political pivot during ongoing regional security crises.",
+      "view": "Israel's executive shift changes military strategy and reshapes diplomatic relations across the Middle East. Pragmatic security alliances and regional trade partners win a more predictable counterpart, while hardline domestic political factions lose executive influence. Watch how regional neighbors and foreign allies recalibrate aid and security agreements under the new administration.",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWHB6VnNCVmE2UGxpRHloWGhkVHFhYTJONzFsTFhDSE5HSXI2c1AxT1UtUUdLQUdER3dXNFEzV1p2ZmhlcXV5ZEk3VlNRNU1SQUNDaXhZdW0zRWRPVVluVU8ta01VSGxzOHNoQ2czdGJVdXdEUWlaYUdacnhiS3VoakxkOFY4Q29YQURRLTFLRUJubVFkekhCcThpbFBpRURfOXpTV09Sd2lqUkhTRkRj?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Parliament Selects New Vice President to Steady Government",
-      "summary": "Indonesia's parliament confirmed a new vice president in a move engineered to stabilize President Prabowo Subianto's coalition and fend off internal challenges.",
-      "view": "Parliament's confirmation of a new vice president is a calculated move by President Prabowo to consolidate his governing coalition and head off internal cabinet challenges. While legislative alignment stabilizes political risk short-term, it reinforces political patronage networks over institutional economic reforms.",
+      "headline": "Indonesian Parliament Selects New Vice President to Consolidate Power",
+      "summary": "Indonesia's parliament appointed a new vice president to strengthen President Prabowo Subianto's coalition against executive challenges. The leadership change comes as the administration seeks tight control over legislative priorities.",
+      "view": "Prabowo is locking down legislative support to ensure his high-spending economic policies clear parliament without gridlock. Ruling coalition elites win cabinet influence, while opposition political parties lose executive bargaining power. Watch whether parliament swiftly passes the administration's upcoming national infrastructure and budget bills.",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDY0RjE5b3NNQ2FrSHlzZXZyR2xyQ05jYUtIdEo3OWVGc3FycVBkMnlEd2tYaGVvSm95aFI0bDlsUjFhZkdvX0tPb1EwdTQ1V0RJeF84ZXhscXU1d2ZfZEtUTFFfQTNQY3QxNlRHaXFUVVFqT3R3SG9UODFCVDlEVjZpUnl2TkY3UzBhcXJjTHBweWNWVUVtVGltbG44LTlCY1c5OGp1dlgweFU4WnEwV9IBtgFBVV95cUxOSzR3OEhaelM5YnBBZlNLeTRFSHhfREc1dDB5QUVkdkU2RERUajF2LThCREtLYUdUblhBSmdZc2VYWXp0X3hyS2cxVzlFMkpFdzZYQ0cwRFZMdEc3WWYyeC0wOTJTZXpvakZRZjdGYTRLOWM3N1l2R3hnLTA3MThVNHoxeTR4dmhHTEd5MUhmal8yU0pnalZxV2tnWmhZN3pNR2E2TG1mOXN5RmlSZkRxcTBseVFkQQ?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Prabowo Expands Executive Powers Amid Economic Distress",
-      "summary": "President Prabowo Subianto tightened control over state agencies as the country battles slowing industrial output and currency volatility.",
-      "view": "Prabowo\u2019s centralization of power over state agencies is an executive attempt to manage domestic economic drag and foreign exchange volatility. However, suppressing agency independence increases policy unpredictability, discouraging foreign direct investment into non-resource domestic sectors.",
+      "headline": "Think Tank Predicts Indonesian Economic Growth Will Slow to 5.2%",
+      "summary": "Economic research institute INDEF projected Indonesia's growth will slow to 5.2% by 2027 due to weak household consumption and fiscal constraints. The forecast undercuts official state targets for faster economic expansion.",
+      "view": "Slowing consumer demand and limited government stimulus are putting a ceiling on Indonesia's emerging market growth trajectory. Foreign institutional investors win realistic yield forecasts, while domestic consumer goods companies face flat sales growth. Watch whether Bank Indonesia cuts interest rates to reignite private consumption.",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWRhZzZzTHlKVldBeW9GbUhINHZDNHhTVmxUVjFkVF9fWUtrWTN2cnpVVWRnMkw3NF9Da0Y2X25fTGc4LUZBVW9XQXdpZ082TFB4UnI1ZHZXazdSYUdtdm50WWhwLTlBMGwwOTBHZENXa2NuNWhsNi1PbGtMMHlnS0JvaUlrc05sZ3BYbDR0dDBodw?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Prabowo Centralizes Power as Indonesian Economy Faces Pressure",
+      "summary": "President Prabowo Subianto is tightening executive oversight over state fiscal policy to manage budget deficits and slowing revenue. Political analysts warn that centralizing control weakens regulatory checks and institutional oversight.",
+      "view": "The administration is sacrificing institutional independence to push state-directed projects through severe budget shortfalls. State-owned enterprise monopolies win priority capital allocation, while private sector investors face heightened policy unpredictability. Watch Indonesian sovereign bond spreads for signs that international capital is pricing in higher governance risks.",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1NiU2Jqcks5MlVkM2E0QlRHcHBKSGYwdGROTGNVeHpMVk80RG1yZl9sQUc5WmRncEZjQmU1Y21BOG1nLV9UTU9SMjlvZ05qYW5zd0lPTExESTl5MFdNRW1CT25TTlNITHRpWmxlT0ptWHJraDlwNUhqelQxMzJoMldVYS1zblNoaFhXZkc2QQ?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Security Forces Ordered to Contain Papua Unrest",
-      "summary": "Jakarta deployed additional security units to Papua with explicit orders to suppress spreading civil unrest and separatist clashes.",
-      "view": "Jakarta's militarized security response to civil unrest in Papua\u2014catalyzed by viral misinformation\u2014risks exacerbating regional tension and attracting international scrutiny. Heavy-handed intervention prioritizes immediate order but threatens supply chain security for critical resource operators in the area.",
+      "headline": "Indonesia Deploys Security Forces to Stem Unrest in Papua",
+      "summary": "The Indonesian government ordered additional military and police deployments to Papua to quell escalating regional violence. Officials said the forces will protect key economic projects and public transit corridors.",
+      "view": "Jakarta is prioritizing the protection of vital mining and natural resource assets against regional instability. Resource extractors and transport operators win immediate physical security, while regional commerce suffers under security checkpoints. Watch whether civil rights scrutiny impacts foreign direct investment in Papuan mining projects.",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0ItQ3Nhc01nOG1YMjJnTzNOXzFBT1MtRXctT1BoRGVlUXdVOXZCbnd4emJFUWdSZFFsUXZRQ3gtNnBwckpTV0Z0MEhPWERVck1VTWM2OEtHR3dYdTFURjZPWUliN3gzcFJYQUI1X2VWVUFpdEM0VnJDQnVOckdBX3NwZ0RkeTJnQjBDVW53aFFubW91Vm5PdjFkNWZ3SkNWNFNveHQzeVU3elo5QU5RckpOOHdJX01xZEUw?oc=5"
     },
     {
-      "section": "indonesia",
-      "headline": "Economists Project Indonesian Growth Will Slow to 5.2%",
-      "summary": "Economic research group INDEF warned that Indonesia's annual gross domestic product growth is likely to cool to 5.2 percent by 2027.",
-      "view": "INDEF's forecast of Indonesian GDP growth cooling to 5.2% reflects persistent structural drags from sluggish domestic consumption and softer global commodity demand. Official government targets above 6% are unattainable without aggressive tax reform and targeted foreign investment in high-value manufacturing.",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWRhZzZzTHlKVldBeW9GbUhINHZDNHhTVmxUVjFkVF9fWUtrWTN2cnpVVWRnMkw3NF9Da0Y2X25fTGc4LUZBVW9XQXdpZ082TFB4UnI1ZHZXazdSYUdtdm50WWhwLTlBMGwwOTBHZENXa2NuNWhsNi1PbGtMMHlnS0JvaUlrc05sZ3BYbDR0dDBodw?oc=5"
-    },
-    {
       "section": "crypto_fx",
-      "headline": "Bitcoin Breaks Below $70,000 as Dollar Surge Sparks Liquidations",
-      "summary": "Bitcoin fell under the $70,000 threshold as a rallying US dollar triggered more than $1.6 billion in automated derivatives liquidations.",
-      "view": "Bitcoin's breakdown below $70,000 demonstrates its persistent vulnerability to macro liquidity shifts as hot inflation data drives dollar strength and sparks $1.6 billion in automated leveraged liquidations. Higher US interest rate expectations trigger fast systemic de-risking across leveraged crypto derivatives.",
+      "headline": "Bitcoin Breaks Below $70,000 Spurring $1.6 Billion in Liquidations",
+      "summary": "Bitcoin fell below $70,000 as a strengthening U.S. dollar triggered automated liquidation cascades across derivatives markets. Over $1.6 billion in leveraged bullish positions were closed out in hours.",
+      "view": "Dollar strength pulled liquidity out of speculative assets, triggering a classic forced unwinding of over-leveraged long positions. Cash-funded institutional buyers win lower entry prices, while retail margin traders lose equity in the leverage crash. Watch key technical support levels to see if institutional spot buying halts the liquidations.",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbmN2SHc5R3NaLW95Rkw4bzdvbzA5NldfS0ZDTFlES0hYZjAwVlBXS2t1bk5ocDJfZjlkS0NmTWFqUjdVWFVmYThReUxyWmFueEU5RXQ4NXZoRGxXS3N1UVc4enJueVdwdlZYc2xSQmtsVnNaZTJWWExFU0s5c1N1YjhJMkpIOGtxSmlQbEpveU44OWxSWUtJVC11R09KQlB4TktFd296RE5RODdicENOemhtZU5YLWxmdWhxc0RZZmt3Y24tN1ZES05vSFM5elVsVGYyNjRkUC00cTg?oc=5"
     },
     {
       "section": "crypto_fx",
-      "headline": "Bitcoin Correlation With Japanese Yen Reaches Record Level",
-      "summary": "The inverse correlation between Bitcoin and the USD/JPY currency pair strengthened to -0.90, tying crypto directly to currency carry trades.",
-      "view": "The record -0.90 inverse correlation between Bitcoin and USD/JPY proves digital asset prices are heavily bound to global yen carry trade unwinds. As Japanese 30-year bond yields climb to record highs, global investors unwind yen-funded leverage, forcing systemic liquidation across speculative crypto positions.",
+      "headline": "Bitcoin Correlation with the Japanese Yen Hits Record Inverse Level",
+      "summary": "The statistical inverse correlation between Bitcoin and the USD/JPY currency pair reached -0.90. The tight link reveals that Japanese yen carry-trade unwinds are heavily driving global crypto prices.",
+      "view": "Global macroeconomic currency flows out of Tokyo are dominating crypto price action regardless of industry fundamentals. Macro hedge funds trading foreign exchange spreads win clearer directional signals, while crypto-native investors face sharp macro-driven volatility. Watch Bank of Japan rate signals for immediate impacts on crypto market liquidity.",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5"
     },
     {
       "section": "crypto_fx",
-      "headline": "Kraken Glitch Hands Traders 70% Discount on Major Coins",
-      "summary": "A sudden flash crash on exchange Kraken saw Bitcoin and XRP plunge over 70 percent, with the platform confirming buyers could keep their cheap coins.",
-      "view": "Kraken's policy to honor 70% discounted orders following a venue flash crash protects user sentiment but reveals serious liquidity matching flaws under extreme market volatility. Institutional market makers will penalize the venue by pulling quote depth, widening spreads across secondary order books.",
+      "headline": "Kraken Flash Crash Slashes Prices 70% Before Instant Recovery",
+      "summary": "A temporary order book imbalance on Kraken caused Bitcoin and XRP prices to plummet 70% before recovering instantly. The exchange confirmed all executed trades stand, allowing low-bid buy orders to fill.",
+      "view": "Fragmented exchange order books remain vulnerable to severe liquidity drains during sudden sell orders. High-frequency automated arbitrage traders win huge instant profits, while unhedged market makers absorb slippage losses. Watch regulators step up technical audits of crypto exchange matching engines and order book depth standards.",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5"
     },
     {
       "section": "crypto_fx",
-      "headline": "Quantum-Proof Bitcoin Transaction Costs Drop to $1",
-      "summary": "Technical improvements cut the fee for processing quantum-resistant Bitcoin payments from around $200 down to roughly $1.",
-      "view": "Reducing quantum-resistant Bitcoin transaction costs from $200 down to $1 resolves a fundamental economic barrier to post-quantum network security. Minimizing block space overhead for post-quantum signatures neutralizes a major long-term structural bear argument surrounding future cryptographic vulnerabilities.",
+      "headline": "Quantum-Resistant Bitcoin Transaction Fees Drop to One Dollar",
+      "summary": "Transaction costs for post-quantum cryptographic Bitcoin transfers fell from nearly $200 down to $1 after core software upgrades. The efficiency gain makes quantum-safe asset transfers practical for normal wallet transactions.",
+      "view": "Developer optimizations have removed the high cost of quantum defense, securing Bitcoin against future computing threats without pricing out users. Long-term holders and institutional custodians win low-cost security, while specialized quantum-focused altcoins lose their main competitive narrative. Watch how quickly major crypto wallets adopt default quantum-safe address support.",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUxGSzBYS2VURGY4TGdWZkZ0emtFcVE4N25ZdUFhb0pPMW1WOHpTbnRzcXJ2aDNES3I1YnhPTFlFbWpzTlFDa3lIbkVGb1picV9QdW1zREs3UUJmenZfZlBQZzNXWFpacE1vb3NqcFNtd2sxU0ZDVUhscVh5Rzl6OEwtcnBiYXRNQ3UtU1ZIN280cEREVVJmYVh4elcyYmhsMUhENS1PUlhoWVY0S3lyTFI1UFVKMEpxZUE?oc=5"
     }
   ]
