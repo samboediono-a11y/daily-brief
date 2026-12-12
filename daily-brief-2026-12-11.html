@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Daily Brief — December 11, 2026</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0B0E11">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0B0E11;
+    --bg-raised:#12161B;
+    --card:#161B21;
+    --card-hi:#1B2129;
+    --line:#252C35;
+    --text:#EDF0F2;
+    --text-dim:#8F98A3;
+    --text-faint:#5B6470;
+    --teal:#2DD4BF;
+    --amber:#F5A623;
+    --blue:#5FA8FF;
+    --coral:#F87171;
+    --violet:#A78BFA;
+    --green:#22C55E;
+    --red:#EF4444;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(ellipse 900px 400px at 50% -80px, rgba(45,212,191,0.10), transparent 70%),
+      var(--bg);
+    color:var(--text);
+    font-family:'Inter',system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit; text-decoration:none;}
+
+  /* ---- Ticker ---- */
+  .ticker-wrap{
+    background:#000;
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+    white-space:nowrap;
+  }
+  .ticker{
+    display:inline-block;
+    padding:7px 0;
+    font-family:'JetBrains Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:0.06em;
+    color:var(--text-faint);
+    animation:scroll 24s linear infinite;
+  }
+  .ticker span{ padding:0 26px; }
+  .ticker span:not(:last-child)::after{ content:"•"; margin-left:26px; color:var(--line); }
+  @keyframes scroll{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(-50%);}
+  }
+
+  /* ---- Day tabs: styled like real browser tabs, connected to the header below ---- */
+  .tabs-wrap{
+    background:var(--bg-raised);
+    border-bottom:1px solid var(--line);
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+  .tabs-wrap::-webkit-scrollbar{ height:0; }
+  .tabs{
+    display:flex;
+    max-width:1140px;
+    margin:0 auto;
+    padding:8px 20px 0;
+    gap:4px;
+  }
+  .tab{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    font-weight:500;
+    letter-spacing:0.05em;
+    color:var(--text-faint);
+    padding:9px 16px;
+    border-radius:8px 8px 0 0;
+    white-space:nowrap;
+    flex-shrink:0;
+    border:1px solid transparent;
+    border-bottom:none;
+    transition:color .15s ease;
+  }
+  .tab:hover{ color:var(--text-dim); background:rgba(255,255,255,0.02); }
+  .tab.active{
+    color:var(--teal);
+    background:var(--bg);
+    border-color:var(--line);
+  }
+
+  /* ---- Header ---- */
+  header{
+    max-width:1140px;
+    margin:0 auto;
+    padding:38px 20px 26px;
+  }
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--text-faint);
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:18px;
+  }
+  .eyebrow .live{
+    color:var(--teal);
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+  }
+  .eyebrow .live::before{
+    content:"";
+    width:6px; height:6px; border-radius:50%;
+    background:var(--teal);
+    box-shadow:0 0 0 3px rgba(45,212,191,0.18);
+  }
+  h1.masthead{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:40px;
+    line-height:1.05;
+    margin:0 0 12px;
+    letter-spacing:-0.01em;
+    background:linear-gradient(180deg, #FFFFFF 0%, #C9D0D6 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .dateline{
+    font-size:13.5px;
+    color:var(--text-dim);
+    margin-bottom:18px;
+  }
+
+  /* ---- Quick jump nav ---- */
+  .jumpnav{
+    max-width:1140px;
+    margin:0 auto;
+    padding:0 20px 8px;
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+  }
+  .jumpnav a{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;
+    letter-spacing:0.08em;
+    padding:6px 12px;
+    border:1px solid var(--line);
+    border-radius:20px;
+    color:var(--text-dim);
+    transition:all .15s ease;
+  }
+  .jumpnav a:hover{ border-color:var(--teal); color:var(--teal); transform:translateY(-1px); }
+
+  main{max-width:1140px; margin:0 auto; padding:10px 20px 60px;}
+
+  .layout{
+    display:grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    grid-template-areas: "news earnings";
+    gap:28px;
+    align-items:start;
+  }
+  .news-col{ grid-area:news; min-width:0; }
+  .earnings-col{
+    grid-area:earnings;
+    position:sticky;
+    top:16px;
+    min-width:0;
+  }
+  @media (max-width:900px){
+    .layout{
+      grid-template-columns:1fr;
+      grid-template-areas: "earnings" "news";
+    }
+    .earnings-col{ position:static; }
+  }
+
+  .section-label{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    margin:50px 0 18px;
+    scroll-margin-top:64px;
+  }
+  .section-label .chip{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;
+    font-weight:700;
+    letter-spacing:0.04em;
+    padding:3px 7px;
+    border-radius:5px;
+    border:1px solid;
+  }
+  .section-label h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:13.5px;
+    font-weight:600;
+    letter-spacing:0.13em;
+    text-transform:uppercase;
+    margin:0;
+    color:var(--text);
+  }
+  .section-label .line{ flex:1; height:1px; background:var(--line); }
+
+  /* ---- Story cards ---- */
+  article.story{
+    position:relative;
+    display:flex;
+    align-items:stretch;
+    background:linear-gradient(180deg, var(--card-hi), var(--card));
+    border:1px solid var(--line);
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:16px;
+    box-shadow:0 10px 28px -18px rgba(0,0,0,0.6);
+  }
+
+  .thumb{
+    position:relative;
+    flex:0 0 148px;
+    width:148px;
+    background:
+      linear-gradient(135deg, color-mix(in srgb, var(--accent) 30%, transparent), color-mix(in srgb, var(--accent) 8%, transparent));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .thumb img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+  .thumb-fallback{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:20px;
+    letter-spacing:0.02em;
+    color:var(--accent);
+  }
+
+  .story-body{
+    flex:1;
+    min-width:0;
+    padding:18px 20px;
+    border-left:3px solid var(--accent, var(--teal));
+  }
+
+  .domain-badge{
+    display:inline-block;
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    letter-spacing:0.04em;
+    color:var(--text-faint);
+    background:rgba(255,255,255,0.03);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:2px 7px;
+    margin-bottom:10px;
+  }
+
+  .headline-link{
+    display:inline-flex;
+    align-items:flex-start;
+    gap:6px;
+  }
+  .headline{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:600;
+    font-size:19px;
+    line-height:1.32;
+    margin:0 0 10px;
+    color:var(--text);
+    transition:color .15s ease;
+  }
+  .headline-link:hover .headline{ color:var(--teal); }
+  .ext-icon{
+    font-size:13px;
+    color:var(--text-faint);
+    margin-top:3px;
+  }
+
+  .summary{
+    font-size:14.5px;
+    line-height:1.65;
+    color:#C7CDD3;
+    margin:0 0 14px;
+  }
+
+  .analyst{
+    background:rgba(0,0,0,0.22);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:13px 15px;
+  }
+  .analyst .label{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    font-weight:600;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--accent, var(--teal));
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:6px 10px;
+    margin-bottom:8px;
+  }
+  .angle-src{
+    font-weight:400;
+    text-transform:none;
+    letter-spacing:0.01em;
+    font-size:9.5px;
+    color:var(--text-faint);
+  }
+  .analyst p{
+    margin:0;
+    font-size:13.5px;
+    line-height:1.62;
+    color:#B8C0C8;
+  }
+  .angle-view{ margin-bottom:10px !important; }
+  .angle-bear{
+    padding-top:10px;
+    margin-bottom:10px !important;
+    border-top:1px dashed var(--line);
+    color:#C7B8AE !important;
+  }
+  .bear-label{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:600;
+    font-size:11px;
+    letter-spacing:0.03em;
+    color:var(--coral);
+  }
+  .angle-prediction{
+    padding-top:10px;
+    border-top:1px dashed var(--line);
+    color:#D3D9DE !important;
+  }
+  .pred-label{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:600;
+    font-size:11px;
+    letter-spacing:0.03em;
+    color:var(--accent, var(--teal));
+  }
+
+  /* ---- AI stock movers (narrow sidebar layout) ---- */
+  .movers-card{
+    background:linear-gradient(180deg, var(--card-hi), var(--card));
+    border:1px solid var(--line);
+    border-left:3px solid #F472B6;
+    border-radius:8px;
+    padding:4px 16px 10px;
+    margin-bottom:16px;
+    box-shadow:0 10px 28px -18px rgba(0,0,0,0.6);
+  }
+  .movers-subhead{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    font-weight:600;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    padding:12px 0 8px;
+  }
+  .movers-card .movers-subhead:first-child{ padding-top:14px; }
+  .mover-row{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:6px 0;
+  }
+  .mover-row .tk{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:600;
+    font-size:12.5px;
+    color:var(--text);
+    min-width:44px;
+  }
+  .mname{
+    font-size:11.5px;
+    color:var(--text-dim);
+    flex:1;
+    min-width:0;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+  .mchange{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11.5px;
+    font-weight:600;
+    white-space:nowrap;
+  }
+  .mv-up{ color:var(--green); }
+  .mv-down{ color:var(--red); }
+  .movers-empty{
+    font-size:11.5px;
+    color:var(--text-faint);
+    padding:4px 0 8px;
+    margin:0;
+  }
+
+  /* ---- Trending (real Reddit upvote signal, wide layout) ---- */
+  .trending-card{
+    background:linear-gradient(180deg, var(--card-hi), var(--card));
+    border:1px solid var(--line);
+    border-left:3px solid #FDE047;
+    border-radius:8px;
+    padding:4px 20px;
+    margin-bottom:16px;
+    box-shadow:0 10px 28px -18px rgba(0,0,0,0.6);
+  }
+  .trend-row{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:13px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .trend-row:last-child{ border-bottom:none; }
+  .tr-rank{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:700;
+    font-size:13px;
+    color:var(--text-faint);
+    min-width:16px;
+  }
+  .tr-headline{
+    flex:1;
+    font-size:14.5px;
+    color:var(--text);
+    min-width:0;
+    transition:color .15s ease;
+  }
+  .tr-headline:hover{ color:#FDE047; }
+  .tr-meta{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-shrink:0;
+  }
+  .tr-source{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    color:var(--text-faint);
+    background:rgba(255,255,255,0.03);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:2px 6px;
+  }
+  .tr-score{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    font-weight:600;
+    color:#FDE047;
+    white-space:nowrap;
+  }
+  @media (max-width:600px){
+    .trend-row{ flex-wrap:wrap; }
+    .tr-headline{ flex-basis:100%; order:1; }
+    .tr-meta{ order:2; }
+  }
+
+  /* ---- Calls checked (narrow sidebar layout) ---- */
+  .calls-card{
+    background:linear-gradient(180deg, var(--card-hi), var(--card));
+    border:1px solid var(--line);
+    border-left:3px solid #34D399;
+    border-radius:8px;
+    padding:4px 16px;
+    box-shadow:0 10px 28px -18px rgba(0,0,0,0.6);
+  }
+  .call-row{
+    padding:12px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .call-row:last-child{ border-bottom:none; }
+  .call-status{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;
+    font-weight:600;
+    letter-spacing:0.04em;
+    display:block;
+    margin-bottom:6px;
+  }
+  .call-pred{
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--text-dim);
+    margin:0 0 5px;
+    line-height:1.5;
+  }
+  .call-note{
+    font-size:11.5px;
+    color:var(--text-faint);
+    margin:0;
+    line-height:1.5;
+  }
+  .calls-empty{
+    font-size:11.5px;
+    color:var(--text-faint);
+    padding:16px 0;
+    margin:0;
+  }
+  .track-badge{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    color:var(--text-dim);
+    background:var(--bg-raised);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:8px 12px;
+    margin-bottom:10px;
+  }
+  .track-badge.track-building{ color:var(--text-faint); font-style:italic; }
+
+  /* ---- Crypto prices (narrow sidebar layout) ---- */
+  .crypto-card{
+    background:linear-gradient(180deg, var(--card-hi), var(--card));
+    border:1px solid var(--line);
+    border-left:3px solid #818CF8;
+    border-radius:8px;
+    padding:4px 16px;
+    box-shadow:0 10px 28px -18px rgba(0,0,0,0.6);
+  }
+  .crypto-row{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:11px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .crypto-row:last-child{ border-bottom:none; }
+  .cp-symbol{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:600;
+    font-size:12.5px;
+    color:#818CF8;
+    min-width:36px;
+  }
+  .cp-price{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12.5px;
+    color:var(--text);
+    flex:1;
+  }
+  .cp-change{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    font-weight:600;
+    white-space:nowrap;
+  }
+  .crypto-empty{
+    font-size:11.5px;
+    color:var(--text-faint);
+    padding:16px 0;
+    margin:0;
+  }
+
+  /* ---- Earnings calendar (narrow sidebar layout) ---- */
+  .earnings-card{
+    background:linear-gradient(180deg, var(--card-hi), var(--card));
+    border:1px solid var(--line);
+    border-left:3px solid var(--violet);
+    border-radius:8px;
+    padding:4px 16px;
+    box-shadow:0 10px 28px -18px rgba(0,0,0,0.6);
+  }
+  .earnings-row{
+    padding:12px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .earnings-row:last-child{ border-bottom:none; }
+  .erow-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:8px;
+    margin-bottom:4px;
+  }
+  .tk{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:600;
+    font-size:13.5px;
+    color:var(--violet);
+  }
+  .ename{
+    font-size:12.5px;
+    color:var(--text-dim);
+    margin-bottom:7px;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+  .erow-meta{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    flex-wrap:wrap;
+  }
+  .edate{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;
+    color:var(--text-dim);
+  }
+  .esession{
+    font-family:'JetBrains Mono',monospace;
+    font-size:9.5px;
+    letter-spacing:0.04em;
+    padding:2px 7px;
+    border-radius:10px;
+    border:1px solid;
+  }
+  .sess-bmo{ color:var(--green); border-color:rgba(34,197,94,0.4); background:rgba(34,197,94,0.08); }
+  .sess-amc{ color:var(--blue); border-color:rgba(95,168,255,0.4); background:rgba(95,168,255,0.08); }
+  .sess-tbd{ color:var(--text-faint); border-color:var(--line); background:rgba(255,255,255,0.02); }
+  .eeps{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    color:var(--text-dim);
+  }
+
+  footer{
+    max-width:1140px;
+    margin:0 auto;
+    padding:34px 20px 60px;
+    border-top:1px solid var(--line);
+  }
+  footer p{
+    font-size:12.5px;
+    line-height:1.6;
+    color:var(--text-faint);
+    margin:0;
+  }
+
+  @media (max-width:600px){
+    h1.masthead{font-size:30px;}
+    .headline{font-size:17px;}
+    article.story{ flex-direction:column; }
+    .thumb{ width:100%; height:170px; flex:none; }
+    .story-body{ border-left:none; border-top:3px solid var(--accent, var(--teal)); }
+  }
+</style>
+</head>
+<body>
+
+<div class="ticker-wrap">
+  <div class="ticker">
+    <span>GENERATED AUTOMATICALLY</span>
+    <span>TECH · MARKETS · US NEWS · INDONESIA · EARNINGS</span>
+    <span>REAL SOURCES, LINKED HEADLINES</span>
+    <span>GENERATED AUTOMATICALLY</span>
+    <span>TECH · MARKETS · US NEWS · INDONESIA · EARNINGS</span>
+    <span>REAL SOURCES, LINKED HEADLINES</span>
+  </div>
+</div>
+
+<div class="tabs-wrap">
+  <!-- DAY_TABS_START -->
+  <div class="tabs">
+    <a class="tab active" href="daily-brief-2026-12-11.html">DEC 11</a>
+    <a class="tab" href="daily-brief-2026-12-10.html">DEC 10</a>
+    <a class="tab" href="daily-brief-2026-12-09.html">DEC 09</a>
+    <a class="tab" href="daily-brief-2026-12-08.html">DEC 08</a>
+    <a class="tab" href="daily-brief-2026-12-06.html">DEC 06</a>
+    <a class="tab" href="daily-brief-2026-12-05.html">DEC 05</a>
+    <a class="tab" href="daily-brief-2026-12-04.html">DEC 04</a>
+    <a class="tab" href="daily-brief-2026-12-03.html">DEC 03</a>
+    <a class="tab" href="daily-brief-2026-12-01.html">DEC 01</a>
+    <a class="tab" href="daily-brief-2026-11-30.html">NOV 30</a>
+    <a class="tab" href="daily-brief-2026-11-29.html">NOV 29</a>
+    <a class="tab" href="daily-brief-2026-11-28.html">NOV 28</a>
+    <a class="tab" href="daily-brief-2026-11-27.html">NOV 27</a>
+    <a class="tab" href="daily-brief-2026-11-26.html">NOV 26</a>
+    <a class="tab" href="daily-brief-2026-11-24.html">NOV 24</a>
+    <a class="tab" href="daily-brief-2026-11-23.html">NOV 23</a>
+    <a class="tab" href="daily-brief-2026-11-22.html">NOV 22</a>
+    <a class="tab" href="daily-brief-2026-11-21.html">NOV 21</a>
+    <a class="tab" href="daily-brief-2026-11-20.html">NOV 20</a>
+    <a class="tab" href="daily-brief-2026-11-19.html">NOV 19</a>
+    <a class="tab" href="daily-brief-2026-11-18.html">NOV 18</a>
+    <a class="tab" href="daily-brief-2026-11-17.html">NOV 17</a>
+    <a class="tab" href="daily-brief-2026-11-16.html">NOV 16</a>
+    <a class="tab" href="daily-brief-2026-11-15.html">NOV 15</a>
+    <a class="tab" href="daily-brief-2026-11-14.html">NOV 14</a>
+    <a class="tab" href="daily-brief-2026-11-13.html">NOV 13</a>
+    <a class="tab" href="daily-brief-2026-11-12.html">NOV 12</a>
+    <a class="tab" href="daily-brief-2026-11-05.html">NOV 05</a>
+    <a class="tab" href="daily-brief-2026-11-04.html">NOV 04</a>
+    <a class="tab" href="daily-brief-2026-11-03.html">NOV 03</a>
+    <a class="tab" href="daily-brief-2026-11-02.html">NOV 02</a>
+    <a class="tab" href="daily-brief-2026-11-01.html">NOV 01</a>
+    <a class="tab" href="daily-brief-2026-10-31.html">OCT 31</a>
+    <a class="tab" href="daily-brief-2026-10-30.html">OCT 30</a>
+    <a class="tab" href="daily-brief-2026-10-29.html">OCT 29</a>
+    <a class="tab" href="daily-brief-2026-10-28.html">OCT 28</a>
+    <a class="tab" href="daily-brief-2026-10-27.html">OCT 27</a>
+    <a class="tab" href="daily-brief-2026-10-26.html">OCT 26</a>
+    <a class="tab" href="daily-brief-2026-10-25.html">OCT 25</a>
+    <a class="tab" href="daily-brief-2026-10-24.html">OCT 24</a>
+    <a class="tab" href="daily-brief-2026-10-23.html">OCT 23</a>
+    <a class="tab" href="daily-brief-2026-10-21.html">OCT 21</a>
+    <a class="tab" href="daily-brief-2026-10-20.html">OCT 20</a>
+    <a class="tab" href="daily-brief-2026-10-19.html">OCT 19</a>
+    <a class="tab" href="daily-brief-2026-10-18.html">OCT 18</a>
+    <a class="tab" href="daily-brief-2026-10-17.html">OCT 17</a>
+    <a class="tab" href="daily-brief-2026-10-15.html">OCT 15</a>
+    <a class="tab" href="daily-brief-2026-10-14.html">OCT 14</a>
+    <a class="tab" href="daily-brief-2026-10-13.html">OCT 13</a>
+    <a class="tab" href="daily-brief-2026-10-12.html">OCT 12</a>
+    <a class="tab" href="daily-brief-2026-10-11.html">OCT 11</a>
+    <a class="tab" href="daily-brief-2026-10-10.html">OCT 10</a>
+    <a class="tab" href="daily-brief-2026-10-09.html">OCT 09</a>
+    <a class="tab" href="daily-brief-2026-10-08.html">OCT 08</a>
+    <a class="tab" href="daily-brief-2026-10-07.html">OCT 07</a>
+    <a class="tab" href="daily-brief-2026-10-06.html">OCT 06</a>
+    <a class="tab" href="daily-brief-2026-10-05.html">OCT 05</a>
+    <a class="tab" href="daily-brief-2026-10-04.html">OCT 04</a>
+    <a class="tab" href="daily-brief-2026-10-03.html">OCT 03</a>
+    <a class="tab" href="daily-brief-2026-10-02.html">OCT 02</a>
+    <a class="tab" href="daily-brief-2026-10-01.html">OCT 01</a>
+    <a class="tab" href="daily-brief-2026-09-30.html">SEP 30</a>
+    <a class="tab" href="daily-brief-2026-09-29.html">SEP 29</a>
+    <a class="tab" href="daily-brief-2026-09-27.html">SEP 27</a>
+    <a class="tab" href="daily-brief-2026-09-26.html">SEP 26</a>
+    <a class="tab" href="daily-brief-2026-09-21.html">SEP 21</a>
+    <a class="tab" href="daily-brief-2026-09-20.html">SEP 20</a>
+    <a class="tab" href="daily-brief-2026-09-19.html">SEP 19</a>
+    <a class="tab" href="daily-brief-2026-09-18.html">SEP 18</a>
+    <a class="tab" href="daily-brief-2026-09-17.html">SEP 17</a>
+    <a class="tab" href="daily-brief-2026-09-16.html">SEP 16</a>
+    <a class="tab" href="daily-brief-2026-09-15.html">SEP 15</a>
+    <a class="tab" href="daily-brief-2026-09-14.html">SEP 14</a>
+    <a class="tab" href="daily-brief-2026-09-13.html">SEP 13</a>
+    <a class="tab" href="daily-brief-2026-09-12.html">SEP 12</a>
+    <a class="tab" href="daily-brief-2026-09-11.html">SEP 11</a>
+    <a class="tab" href="daily-brief-2026-09-10.html">SEP 10</a>
+    <a class="tab" href="daily-brief-2026-09-09.html">SEP 09</a>
+    <a class="tab" href="daily-brief-2026-09-08.html">SEP 08</a>
+    <a class="tab" href="daily-brief-2026-09-07.html">SEP 07</a>
+    <a class="tab" href="daily-brief-2026-09-06.html">SEP 06</a>
+    <a class="tab" href="daily-brief-2026-09-05.html">SEP 05</a>
+    <a class="tab" href="daily-brief-2026-09-04.html">SEP 04</a>
+    <a class="tab" href="daily-brief-2026-09-03.html">SEP 03</a>
+    <a class="tab" href="daily-brief-2026-09-02.html">SEP 02</a>
+    <a class="tab" href="daily-brief-2026-09-01.html">SEP 01</a>
+    <a class="tab" href="daily-brief-2026-08-31.html">AUG 31</a>
+    <a class="tab" href="daily-brief-2026-08-30.html">AUG 30</a>
+    <a class="tab" href="daily-brief-2026-08-29.html">AUG 29</a>
+    <a class="tab" href="daily-brief-2026-08-28.html">AUG 28</a>
+    <a class="tab" href="daily-brief-2026-08-27.html">AUG 27</a>
+    <a class="tab" href="daily-brief-2026-08-26.html">AUG 26</a>
+    <a class="tab" href="daily-brief-2026-08-25.html">AUG 25</a>
+    <a class="tab" href="daily-brief-2026-08-24.html">AUG 24</a>
+    <a class="tab" href="daily-brief-2026-08-23.html">AUG 23</a>
+    <a class="tab" href="daily-brief-2026-08-22.html">AUG 22</a>
+    <a class="tab" href="daily-brief-2026-08-21.html">AUG 21</a>
+    <a class="tab" href="daily-brief-2026-08-20.html">AUG 20</a>
+    <a class="tab" href="daily-brief-2026-08-19.html">AUG 19</a>
+    <a class="tab" href="daily-brief-2026-08-18.html">AUG 18</a>
+    <a class="tab" href="daily-brief-2026-08-17.html">AUG 17</a>
+    <a class="tab" href="daily-brief-2026-08-16.html">AUG 16</a>
+    <a class="tab" href="daily-brief-2026-08-15.html">AUG 15</a>
+    <a class="tab" href="daily-brief-2026-08-14.html">AUG 14</a>
+    <a class="tab" href="daily-brief-2026-08-13.html">AUG 13</a>
+    <a class="tab" href="daily-brief-2026-08-12.html">AUG 12</a>
+    <a class="tab" href="daily-brief-2026-08-11.html">AUG 11</a>
+    <a class="tab" href="daily-brief-2026-08-10.html">AUG 10</a>
+    <a class="tab" href="daily-brief-2026-08-09.html">AUG 09</a>
+    <a class="tab" href="daily-brief-2026-08-08.html">AUG 08</a>
+    <a class="tab" href="daily-brief-2026-08-07.html">AUG 07</a>
+    <a class="tab" href="daily-brief-2026-08-06.html">AUG 06</a>
+    <a class="tab" href="daily-brief-2026-08-05.html">AUG 05</a>
+    <a class="tab" href="daily-brief-2026-08-04.html">AUG 04</a>
+    <a class="tab" href="daily-brief-2026-08-03.html">AUG 03</a>
+    <a class="tab" href="daily-brief-2026-08-02.html">AUG 02</a>
+    <a class="tab" href="daily-brief-2026-08-01.html">AUG 01</a>
+    <a class="tab" href="daily-brief-2026-07-31.html">JUL 31</a>
+    <a class="tab" href="daily-brief-2026-07-30.html">JUL 30</a>
+  </div>
+  <!-- DAY_TABS_END -->
+</div>
+
+<header>
+  <div class="eyebrow"><span class="live">Daily Edition</span><span>Auto-generated</span></div>
+  <h1 class="masthead">The Daily Brief</h1>
+  <div class="dateline">December 11, 2026  ·  Tech · Markets · US · Indonesia · Earnings</div>
+</header>
+
+<div class="jumpnav">
+  <a href="#trending">TRENDING</a>
+  <a href="#calls-checked">CALLS CHECKED</a>
+  <a href="#tech-movers">TECH STOCKS</a>
+  <a href="#crypto-prices">CRYPTO PRICES</a>
+  <a href="#earnings">EARNINGS</a>
+  <a href="#tech">TECH</a>
+  <a href="#markets">MARKETS</a>
+  <a href="#us_news">US NEWS</a>
+  <a href="#indonesia">INDONESIA</a>
+  <a href="#crypto_fx">CRYPTO &amp; FX</a>
+</div>
+
+<main>
+  <div class="layout">
+    <div class="news-col">
+
+  <div class="section-label" id="trending">
+    <span class="chip" style="background:#FDE04722;color:#FDE047;border-color:#FDE04755">TR</span>
+    <h2>TRENDING NOW</h2><span class="line"></span>
+  </div>
+  <div class="trending-card">
+    <div class="trend-row">
+      <span class="tr-rank">1</span>
+      <a class="tr-headline" href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">GPT-6.3 Astra</a>
+      <span class="tr-meta">
+        <span class="tr-source">Hacker News</span>
+        <span class="tr-score">&#9650; 1.3k</span>
+      </span>
+    </div>
+    <div class="trend-row">
+      <span class="tr-rank">2</span>
+      <a class="tr-headline" href="https://jank-lang.org/blog/2026-12-11-clojurenative/" target="_blank" rel="noopener">Jank is being renamed to ClojureNative</a>
+      <span class="tr-meta">
+        <span class="tr-source">Hacker News</span>
+        <span class="tr-score">&#9650; 355</span>
+      </span>
+    </div>
+    <div class="trend-row">
+      <span class="tr-rank">3</span>
+      <a class="tr-headline" href="https://portablemarkdown.com" target="_blank" rel="noopener">Portable Markdown – A PDF Alternative</a>
+      <span class="tr-meta">
+        <span class="tr-source">Hacker News</span>
+        <span class="tr-score">&#9650; 347</span>
+      </span>
+    </div>
+    <div class="trend-row">
+      <span class="tr-rank">4</span>
+      <a class="tr-headline" href="https://moreisdifferent.blog/p/detecting-random-number-generator" target="_blank" rel="noopener">Detecting unreported random number generation in scientific papers</a>
+      <span class="tr-meta">
+        <span class="tr-source">Hacker News</span>
+        <span class="tr-score">&#9650; 267</span>
+      </span>
+    </div>
+    <div class="trend-row">
+      <span class="tr-rank">5</span>
+      <a class="tr-headline" href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" target="_blank" rel="noopener">Cosmopolitan v5.0</a>
+      <span class="tr-meta">
+        <span class="tr-source">Hacker News</span>
+        <span class="tr-score">&#9650; 244</span>
+      </span>
+    </div>
+  </div>
+
+
+  <div class="section-label" id="tech"><span class="chip" style="background:#2DD4BF22;color:#2DD4BF;border-color:#2DD4BF55">TE</span><h2>TECH</h2><span class="line"></span></div>
+
+  <article class="story" style="--accent:#2DD4BF">
+    <div class="thumb" style="--accent:#2DD4BF">
+      <img src="https://picsum.photos/seed/tech-white-house-considers-letting-tech-giants-form-their-ow/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232DD4BF%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22161%22%20cy%3D%22583%22%20r%3D%22118%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.23%22/%3E%3Ccircle%20cx%3D%22310%22%20cy%3D%22552%22%20r%3D%22168%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.16%22/%3E%3Ccircle%20cx%3D%22432%22%20cy%3D%2233%22%20r%3D%22202%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.22%22/%3E%3Ccircle%20cx%3D%226%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">TE</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNbTNSZDdpRmxKOS1rM1pLV1ZuUk5PaW93OThuQW9tcWJyLTV0STVsbnlFSGZZVGt3U01xdzhDM3hqLWNoSDZjTmoxS1pXQ1FiMjc3eFJWMmpud3JScnZoRlZiV1l6THNFUEJESFFxdnNhb0FwQ0ZKNUpUekswV3JiR3BLZXE?oc=5" target="_blank" rel="noopener"><h3 class="headline">White House Considers Letting Tech Giants Form Their Own AI Watchdog</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">The Biden-Trump transition team is reviewing a plan to let leading artificial intelligence companies set up and run an industry-backed safety coalition. The group would establish voluntary guardrails for advanced models rather than facing strict federal mandates.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#129504; Independent analysis</span></span>
+      <p class="angle-view">Letting the tech giants self-regulate through a private consortium is regulatory capture disguised as bipartisan pragmatism. Incumbents like Microsoft, Google, and OpenAI win decisively by establishing high-cost safety compliance standards that entrench their market lead and suffocate open-source or underfunded competitors. Without federal statutory teeth, this group will merely institutionalize liability shields while keeping actual algorithmic scrutiny opaque.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Bipartisan backlash in Congress or state-level attorneys general could reject industry self-policing entirely, preempting voluntary frameworks with aggressive, fragmented state legislation that imposes real legal liability.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> The coalition will publish its initial voluntary governance framework within six months, explicitly sidestepping any binding restrictions on model training scale or copyright liability.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#2DD4BF">
+    <div class="thumb" style="--accent:#2DD4BF">
+      <img src="https://picsum.photos/seed/tech-nsa-and-tech-leaders-sound-the-alarm-over-aging-interne/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232DD4BF%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22421%22%20cy%3D%22118%22%20r%3D%22193%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.13%22/%3E%3Ccircle%20cx%3D%22133%22%20cy%3D%22141%22%20r%3D%22215%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.25%22/%3E%3Ccircle%20cx%3D%22219%22%20cy%3D%22216%22%20r%3D%22107%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.24%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">TE</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPd0oxZXUzOURkYjM2UFN0UVh6dzJpRzFCXzVjcEhiS0ZETTVoZVpPZWttY2s1dng4ckJac1pOSjhBWW1vRFBuS3UxZDZoRTFqWTEtV2RCcUF1NWRwZVZGb0szbDlUMkZTQi1GLVZYdEFYWUxwUVlmaTRFUERneHM0Y2t6NHFUX3lKTWNNQkQ5WVA5MkdxOFY5YU01TmgxWFBmVnVYUFNodnY4cDFtZDZkSmt6RkZaRndoSnBuT2xaSkFZSGdSaTZ1OWdkd2w?oc=5" target="_blank" rel="noopener"><h3 class="headline">NSA and Tech Leaders Sound the Alarm Over Aging Internet Encryption</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Federal intelligence officials and major tech firms warned this week that current encryption standards could unravel far faster than expected as AI-assisted codebreaking advances. They are urging financial institutions and cloud providers to fast-track upgrades to quantum-resistant security.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#129504; Independent analysis</span></span>
+      <p class="angle-view">The joint NSA-Big Tech alarm is an operational pivot to force government contractors and Tier-1 financial institutions into massive, multi-year cybersecurity upgrades. Enterprise security vendors and specialized post-quantum cryptography developers win as IT budgets get forcefully redirected toward infrastructure overhauls. The primary mechanism is regulatory mandate creep, shifting quantum protection from a theoretical R&D exercise into a strict procurement baseline.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Legacy enterprise architectures are so deeply entrenched and complex that CFOs will resist ripping out existing RSA/ECC layers until a cryptographically relevant quantum computer is demonstrably operating in the wild.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Federal procurement authorities will issue a binding operational directive before year-end mandating post-quantum encryption roadmaps for all prime defense and intelligence contractors.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#2DD4BF">
+    <div class="thumb" style="--accent:#2DD4BF">
+      <img src="https://picsum.photos/seed/tech-ibm-bets-quantum-computing-can-generate-30-billion-a-ye/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232DD4BF%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22144%22%20cy%3D%22520%22%20r%3D%22210%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.23%22/%3E%3Ccircle%20cx%3D%22204%22%20cy%3D%22404%22%20r%3D%22202%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.22%22/%3E%3Ccircle%20cx%3D%22109%22%20cy%3D%22592%22%20r%3D%22183%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.22%22/%3E%3Ccircle%20cx%3D%22152%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">TE</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0RVODFnQVJXTlU2UEZRTEZfQWZSTFF0Sl9BWkprUGRyeUZPSVZEVXk2U2pwdjlmQlotT3B3NDI3YlJaOGlHR0RRNWFZclJXS3Vnb0s0b0I5Nm82dmN3c2RpRDVTeThSUzR6dVlYNzU1ODZwZmMtcS0zTDBGSDZHWDVDWFVaOUVZOFpSQU9yTGE0b2VXSjhCNXpEckR5Y3FENHg3V2ZPdlZINll6eXMxY0NGaHg?oc=5" target="_blank" rel="noopener"><h3 class="headline">IBM Bets Quantum Computing Can Generate $30 Billion a Year</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">IBM projected that its quantum computing division will become a $30 billion annual business within the next decade. The company claims commercial breakthroughs in error reduction are finally turning experimental machines into practical enterprise tools.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#128269; Grounded in analyst coverage</span></span>
+      <p class="angle-view">IBM's $30 billion quantum revenue projection is a transparent narrative hedge aimed at distracting public markets from deteriorating legacy fundamentals. As Krishna's remarks previously rattled investors following mainframe revenue declines, pushing distant hardware targets does little to stem near-term multiple compression. IBM loses credibility with enterprise tech investors who recognize that commercial utility in error-corrected quantum computing remains speculative and economically unproven today.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> IBM could secure massive, non-dilutive federal defense and national laboratory hardware contracts that guarantee high-margin, multi-year quantum revenue ahead of private enterprise adoption.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> IBM's next quarterly earnings report will show quantum computing revenue categorized under broader consulting or cloud line items without broken-out standalone recurring software margins.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#2DD4BF">
+    <div class="thumb" style="--accent:#2DD4BF">
+      <img src="https://picsum.photos/seed/tech-tech-giants-slash-thousands-more-jobs-to-fund-massive-a/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232DD4BF%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22402%22%20cy%3D%22284%22%20r%3D%22194%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.26%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22298%22%20r%3D%22101%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22435%22%20cy%3D%22275%22%20r%3D%22165%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.28%22/%3E%3Ccircle%20cx%3D%22144%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%232DD4BF%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">TE</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUFZxWkdDTUxoMm42TlVvUnhvbWN2MUV4LUJXcEJJdU1pX0g5TFZnU3NvY21zVnF6Q0hCMTV2RXVXNEJhYm0ycHZGUmhHdmlDazNTeFJDU0xNUmo5SVpuVWtLbFRNV21CakpPY3Q3ZnZiWUhkeE1CTjN4MDRIVVVvQnBGdWRhVzZfcUZVb1BkZWYtc0l0QVUtR3NZcHh5dU1KWktqZkZYc3NrVGc1NUdWcmpOOVZnXzN0X1UzOWJSSkR1aENyZlN2MzlrcVZ2NE15clRDbVp4c1lsRFcxd2tTLUNxZllfZzN5NFNmWWE4TEdidmxqNVJiU3BR?oc=5" target="_blank" rel="noopener"><h3 class="headline">Tech Giants Slash Thousands More Jobs to Fund Massive AI Infrastructure</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">A fresh wave of layoffs hit Amazon, Apple, Meta, and Intel as companies continue trimming headcount across non-core software and media teams. Executives are diverting billions in saved payroll toward buying high-end server clusters and building new data centers.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#128269; Grounded in analyst coverage</span></span>
+      <p class="angle-view">Big Tech is running an aggressive capital reallocation playbook: cannibalizing white-collar non-core payroll to fund record server and data center capex. While headlines frame job cuts as tech weakness, it is actually an aggressive margin-defense strategy that preserves free cash flow while funneling hundreds of billions directly into Nvidia, Broadcom, and custom silicon foundries. Non-AI software developers and mid-level corporate managers are the primary losers in this capital-deepening cycle.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> If enterprise monetization and revenue growth from generative AI products fail to materialize meaningfully over the next three quarters, the ROI deficit will force severe capex rollbacks alongside the already executed headcount cuts.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> At least two hyperscalers will increase their full-year 2025 capex guidance in the upcoming earnings season despite ongoing headcount reductions in enterprise sales and media units.</p>
+    </div>
+    </div>
+  </article>
+
+  <div class="section-label" id="markets"><span class="chip" style="background:#F5A62322;color:#F5A623;border-color:#F5A62355">MA</span><h2>MARKETS</h2><span class="line"></span></div>
+
+  <article class="story" style="--accent:#F5A623">
+    <div class="thumb" style="--accent:#F5A623">
+      <img src="https://picsum.photos/seed/markets-cheaper-crude-oil-helps-stocks-rebound-from-an-ai-dr/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23F5A623%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22234%22%20cy%3D%22420%22%20r%3D%22113%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.26%22/%3E%3Ccircle%20cx%3D%22432%22%20cy%3D%22371%22%20r%3D%22122%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.16%22/%3E%3Ccircle%20cx%3D%22347%22%20cy%3D%22636%22%20r%3D%2283%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.11%22/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">MA</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU9PUjV3dUNIYlQtUTQxc1poYmtTTnY5Rl85V0d6MG16X2o1S0dzRTNFSVdHZ3pQM3BMaDQyV09sS2tfMy1QaTUzU2xaQVVQWUNLQlNuWF92QldfVzlBRkZhUXJ0TU03WUd2S0Z4M0NJTi1GTWZXeWlfMVdVWGlQclhMTDcxbnA0T3NjVTh5QUVRN0dySlBHSFBNMXdVVzhYUzhkaUtLdkFESWNwcFlXd3JKbnZFaElydEY4U2JrUkRmQmNjU1R4b2hfaGJFbFl3?oc=5" target="_blank" rel="noopener"><h3 class="headline">Cheaper Crude Oil Helps Stocks Rebound from an AI-Driven Slump</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Wall Street bounced back on Friday after crude oil prices dropped sharply, providing relief to an equity market rattled by tech volatility. The rally helped the S&P 500 and Nasdaq recover some ground, though major indexes still closed down for the week.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#128269; Grounded in analyst coverage</span></span>
+      <p class="angle-view">Crude oil's drop functions as an immediate synthetic rate cut, cooling headline inflation fears and providing relief to broad equities beaten down by tech concentration. Cyclical consumer stocks and margin-squeezed industrials win as transportation and energy input costs contract, pulling market breadth wider after a punishing tech selloff. However, treating cheaper oil as a structural fix ignores the underlying reality that equities remain fragile to tech valuation resets.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> OPEC+ could retaliate against softening prices with surprise production quotas, or Middle Eastern supply shocks could rapidly reverse the crude selloff and re-accelerate cost-push inflation.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> S&P 500 equal-weighted performance will outpace the cap-weighted index over the next four weeks as capital rotates from mega-cap tech into beaten-up consumer and transportation names.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#F5A623">
+    <div class="thumb" style="--accent:#F5A623">
+      <img src="https://picsum.photos/seed/markets-political-backlash-and-valuation-worries-push-nvidia/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23F5A623%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%22255%22%20r%3D%2291%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.30%22/%3E%3Ccircle%20cx%3D%22235%22%20cy%3D%22566%22%20r%3D%22221%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.29%22/%3E%3Ccircle%20cx%3D%22115%22%20cy%3D%22136%22%20r%3D%22149%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.19%22/%3E%3Ccircle%20cx%3D%2269%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">MA</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNa1ZkQjJjZ091bzJITjhjZGFKdzdkMy12VlozdEtySkQtWFF1V3V1RS1pLW56R0lHRjFJdDRvTC1ZMVNQWlJYbE9yeUtfcjFkRWppQmdVLUZQaFJiby1mdEc1NzN1aHhxZl9jamhyYkJnN21RZW1aRUh2U3VSZUUydTlHRzhRZw?oc=5" target="_blank" rel="noopener"><h3 class="headline">Political Backlash and Valuation Worries Push Nvidia Down Steeply</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Nvidia stock hovered near multi-year valuation lows after CEO Jensen Huang faced intense questioning during congressional hearings over chip exports and market concentration. Investors are reassessing how much regulatory friction could shave off future datacenter sales.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#129504; Independent analysis</span></span>
+      <p class="angle-view">Congressional scrutiny marks the end of Nvidia's frictionless pricing power, exposing the stock to severe multiple compression regardless of short-term GPU demand. Washington is actively signaling that advanced semiconductor exports will face escalating national security curbs, threatening high-margin overseas datacenter revenue. The winners are alternative silicon designers and hyperscalers developing proprietary ASICs, which face less geopolitical and antitrust crosshairs.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Global enterprise demand for next-generation Blackwell racks could vastly exceed current fab capacity, enabling Nvidia to sustain pricing power and volume growth that entirely outruns geopolitical headwinds.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Nvidia's forward price-to-earnings multiple will compress by at least 15% over the next two quarters as regulatory compliance costs and export limitations suppress overseas datacenter guidance.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#F5A623">
+    <div class="thumb" style="--accent:#F5A623">
+      <img src="https://picsum.photos/seed/markets-wall-street-debuts-24-hour-stock-trading-with-modest/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23F5A623%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%2299%22%20cy%3D%2230%22%20r%3D%22202%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%22360%22%20cy%3D%22278%22%20r%3D%22105%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.28%22/%3E%3Ccircle%20cx%3D%2261%22%20cy%3D%22574%22%20r%3D%22137%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.26%22/%3E%3Ccircle%20cx%3D%2223%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">MA</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVhtbzF3ZTlWUjR0QkdZdWU5UkUtcEFLYXdVdDlYVHF5QWZSdGk1eE9SWHhGWDdaYS1jUllET3RkN3kxaDN1aVVuWGJKQ3RPX2pfZXRxQWxOVjBGSjBYdEswemlkWWJaTVd1Z0R3VXg1VWhoU3dVU0EyRlFfVHlZZjVVU2Rac280aW5XYV9rZ2ZyaV9zeTNRTFFtVU1XZEl0T0diWENLc1pSalgzTzREbU13?oc=5" target="_blank" rel="noopener"><h3 class="headline">Wall Street Debuts 24-Hour Stock Trading with Modest First-Week Volume</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Brokers wrapped up their first week offering round-the-clock stock trading, aimed at capturing retail demand and reacting instantly to overnight foreign news. Early trading volumes remained thin and concentrated in a handful of mega-cap tech tickers.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#129504; Independent analysis</span></span>
+      <p class="angle-view">Round-the-clock equity trading is an aggressive retail liquidity trap engineered by market makers to capture wider overnight spreads rather than meet genuine institutional demand. Retail traders are the clear losers, exposed to adverse selection, higher slippage, and fragmented overnight price discovery on minimal volume. Institutional desks will largely ignore these overnight sessions, keeping meaningful price action anchored to regular market hours.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Rapid adoption by wealthy Asian and European retail brokerages could build critical mass, compelling institutional algorithmic market makers to narrow spreads and inject substantial overnight liquidity.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Average overnight volume across participating brokers will remain under 2% of standard daytime cash volume for S&P 500 components over the next three months.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#F5A623">
+    <div class="thumb" style="--accent:#F5A623">
+      <img src="https://picsum.photos/seed/markets-trump-clashes-with-the-federal-reserve-over-high-int/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23F5A623%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22224%22%20cy%3D%2284%22%20r%3D%2270%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.16%22/%3E%3Ccircle%20cx%3D%22202%22%20cy%3D%22498%22%20r%3D%22137%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.11%22/%3E%3Ccircle%20cx%3D%227%22%20cy%3D%22316%22%20r%3D%22100%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F5A623%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">MA</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5" target="_blank" rel="noopener"><h3 class="headline">Trump Clashes with the Federal Reserve Over High Interest Rates</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Donald Trump publicly slammed the Federal Reserve for keeping interest rates elevated, blaming central bank policy for the recent selloff in equities. Fed officials maintained that rates must remain steady until wage and service inflation cool further.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#128269; Grounded in analyst coverage</span></span>
+      <p class="angle-view">Trump's escalation against the Fed is an intentional effort to front-run monetary policy and jawbone borrowing costs lower ahead of fiscal expansion. By attacking the central bank as 'insane' for holding rates high, political pressure builds to engineer rate cuts that weaken the dollar and goose equity markets. However, the Fed loses institutional insulation, risking an unanchoring of inflation expectations if markets suspect Powell will capitulate to populist rhetoric.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Resilient labor data and persistent services inflation could give the FOMC unambiguous cover to hold rates steady or hike, entirely rebuffing executive branch political rhetoric.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Federal Reserve officials will use their upcoming FOMC communications and press conference to explicitly reaffirm central bank independence while holding the policy rate unchanged.</p>
+    </div>
+    </div>
+  </article>
+
+  <div class="section-label" id="us_news"><span class="chip" style="background:#5FA8FF22;color:#5FA8FF;border-color:#5FA8FF55">US</span><h2>US NEWS</h2><span class="line"></span></div>
+
+  <article class="story" style="--accent:#5FA8FF">
+    <div class="thumb" style="--accent:#5FA8FF">
+      <img src="https://picsum.photos/seed/us-news-senate-approves-stopgap-budget-bill-to-avert-a-gover/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235FA8FF%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%22572%22%20r%3D%22152%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.14%22/%3E%3Ccircle%20cx%3D%22237%22%20cy%3D%2284%22%20r%3D%22181%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.17%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2259%22%20r%3D%22226%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.27%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">US</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5" target="_blank" rel="noopener"><h3 class="headline">Senate Approves Stopgap Budget Bill to Avert a Government Shutdown</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">The U.S. Senate passed a bipartisan funding package just hours before a weekend deadline, sending the measure to the president's desk. The agreement keeps federal agencies operating and punts contentious debates over defense spending and foreign policy into the new year.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#128269; Grounded in analyst coverage</span></span>
+      <p class="angle-view">Passing a stopgap budget bill is standard congressional kick-the-can governance that eliminates immediate tail-risk volatility but sustains crippling fiscal uncertainty. Defense contractors and federally dependent programs lose the ability to commit to long-cycle capital investments, while political leverage merely gets rolled into next year's showdown. The broader equity market gains a brief sigh of relief, but the structural fiscal deficit problem remains completely unaddressed.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> The subsequent budget negotiations in the new year could yield a comprehensive, multi-year spending compromise that completely bypasses shutdown drama and establishes clear fiscal priorities.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Appropriators will be forced to draft yet another continuing resolution before the new stopgap expires, delaying formal omnibus appropriations well into the second quarter.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#5FA8FF">
+    <div class="thumb" style="--accent:#5FA8FF">
+      <img src="https://picsum.photos/seed/us-news-retirement-savers-sue-principal-financial-over-exten/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235FA8FF%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22194%22%20r%3D%22215%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.17%22/%3E%3Ccircle%20cx%3D%2223%22%20cy%3D%22314%22%20r%3D%2276%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.22%22/%3E%3Ccircle%20cx%3D%22286%22%20cy%3D%22437%22%20r%3D%22135%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22163%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">US</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNTWFsWUxCdlJQak9ONVNNTGlCNldCVU5sUnlwby1LcXpRaGFZbDFLZ1FuV2F3LUtteTR0UmJ6S2dmd042bXpYakt6YURaU2ZVY2NrLXpTVFVZNmJWVDVkWXFfVTJEeGZfNFdiQUZ2ay1HZ0RRaGdvbEsycGdwTklReWhEcWNUNVU?oc=5" target="_blank" rel="noopener"><h3 class="headline">Retirement Savers Sue Principal Financial Over Extended Account Freeze</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Principal Financial is facing consumer lawsuits after customers were locked out of their 401(k) accounts for nine consecutive days due to an internal system outage. Frustrated savers could not rebalance portfolios or withdraw funds during a week of turbulent market swings.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#129504; Independent analysis</span></span>
+      <p class="angle-view">Principal Financial's nine-day system failure is a disastrous operational risk event that will trigger punitive regulatory penalties and substantial client asset flight. Affected retail savers suffered direct market losses by being locked out during high volatility, creating an open-and-shut liability case under ERISA fiduciary obligations. Competing institutional record-keepers like Fidelity and Vanguard win immediate market share as corporate plan sponsors initiate vendor reviews.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Standard retirement plan terms of service typically contain sweeping technical outage waivers and arbitration clauses that could insulate Principal from catastrophic civil damages.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> The Department of Labor and SEC will launch formal enforcement inquiries into Principal Financial's operational resilience within sixty days, precipitating corporate 401(k) sponsor defections.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#5FA8FF">
+    <div class="thumb" style="--accent:#5FA8FF">
+      <img src="https://picsum.photos/seed/us-news-fda-approves-eli-lilly-s-daily-diabetes-and-weight-l/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235FA8FF%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22408%22%20cy%3D%22237%22%20r%3D%22117%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.19%22/%3E%3Ccircle%20cx%3D%22171%22%20cy%3D%22341%22%20r%3D%22136%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.25%22/%3E%3Ccircle%20cx%3D%22249%22%20cy%3D%22140%22%20r%3D%22124%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.23%22/%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">US</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU1iMFJYdTRDZC1iLWNwNlhuWVNGV0FuOEhtS2w5LVlOeW1WWEVRMVVtaWZmZUJ5a2ZsQjhOZGM2U1lsOUF4anJXNG16aUo1YTNIUlBfZzUxdngxVUdSUDVPOU15NlNJSlJHa0E2amNrWVpIU1ZIdTNpbVR3dHd5N1lLRVdkQUU1emRZbk5qRGJoR1E0aElVV295SzVoVm8?oc=5" target="_blank" rel="noopener"><h3 class="headline">FDA Approves Eli Lilly's Daily Diabetes and Weight-Loss Pill</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">The FDA cleared Eli Lilly's oral GLP-1 drug for Type 2 diabetes, bringing an easy-to-take pill into a market previously dominated by weekly injections. Clinical data shows the pill delivers glycemic control and weight loss comparable to injectables.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#128269; Grounded in analyst coverage</span></span>
+      <p class="angle-view">FDA approval of Eli Lilly's oral GLP-1 drug fundamentally disrupts the metabolic therapy landscape by eliminating cold-chain logistics and injection friction. Lilly gains an immense competitive wedge against Novo Nordisk, tapping broader patient segments and lowering manufacturing and delivery bottlenecks that have constrained injectable supply. The losers are injectable delivery system manufacturers and compounding pharmacies that thrived on GLP-1 shortages.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Oral GLP-1 formulations often suffer from higher gastrointestinal side-effect rates and lower real-world bioavailability than injectables, which could limit long-term patient adherence.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Eli Lilly will gain at least 300 basis points of total GLP-1 prescription market share from Novo Nordisk within the first two full commercial quarters following rollout.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#5FA8FF">
+    <div class="thumb" style="--accent:#5FA8FF">
+      <img src="https://picsum.photos/seed/us-news-texas-warns-ai-data-centers-could-triple-grid-power-/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235FA8FF%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22188%22%20cy%3D%22477%22%20r%3D%2289%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.12%22/%3E%3Ccircle%20cx%3D%22348%22%20cy%3D%22500%22%20r%3D%22137%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.16%22/%3E%3Ccircle%20cx%3D%22184%22%20cy%3D%22569%22%20r%3D%22108%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%2237%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%235FA8FF%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">US</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5" target="_blank" rel="noopener"><h3 class="headline">Texas Warns AI Data Centers Could Triple Grid Power Demand</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Texas grid operator ERCOT warned lawmakers that electricity demand could triple over the next six years, fueled by explosive growth in AI data centers and crypto mines. Power planners say the state will need massive investments in gas plants and transmission lines to avoid blackouts.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#129504; Independent analysis</span></span>
+      <p class="angle-view">ERCOT's warning exposes the severe physical infrastructure bottleneck threatening the AI data center buildout. Independent power producers and natural gas turbine suppliers in Texas win massive pricing leverage as retail power prices spike, while data center developers face soaring interconnection delays and power purchase agreement rates. The state's deregulated grid model will be forced to either subsidize new thermal generation or ration commercial high-load connections.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Hyperscalers could rapidly deploy on-site modular nuclear reactors, battery storage, and behind-the-meter solar assets, sharply reducing their actual net draw on ERCOT's transmission grid.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> The Texas Public Utility Commission will propose emergency rules requiring large-scale data center applicants to post substantial upfront grid-upkeep collateral before approving new interconnection queues.</p>
+    </div>
+    </div>
+  </article>
+
+  <div class="section-label" id="indonesia"><span class="chip" style="background:#F8717122;color:#F87171;border-color:#F8717155">IN</span><h2>INDONESIA</h2><span class="line"></span></div>
+
+  <article class="story" style="--accent:#F87171">
+    <div class="thumb" style="--accent:#F87171">
+      <img src="https://picsum.photos/seed/indonesia-indonesia-imposes-tough-70-domestic-processing-rul/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23F87171%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22418%22%20cy%3D%2292%22%20r%3D%22171%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.27%22/%3E%3Ccircle%20cx%3D%22312%22%20cy%3D%22188%22%20r%3D%22215%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.21%22/%3E%3Ccircle%20cx%3D%22380%22%20cy%3D%22106%22%20r%3D%22120%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.15%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">IN</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVV95VjhyM2VhbWlQNHp6UFQwYVFrVGp0ZkNES012Vzl4cmJpc1I1cGNPVnV1Zy02cTUzcXVSMEtSbXExUmpRNS1NM3hJdlBYbUowWmdRQy0xQng3V095Y1JWNDR2cll1OUZVaDV1eWFRSjdodDdtU0F1aVhPbGs4TFFQc3BnaDJLeGFTbm9oaW84UkNJbzJQVnBnZGotVXFGZkdfZUpPV055UQ?oc=5" target="_blank" rel="noopener"><h3 class="headline">Indonesia Imposes Tough 70% Domestic Processing Rule on Miners</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Indonesia's government introduced a new rule requiring mining firms to refine or process at least 70% of mineral ores inside the country before export. The policy is designed to force global mining companies to fund local smelters and industrial facilities.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#129504; Independent analysis</span></span>
+      <p class="angle-view">Indonesia's 70% domestic processing rule is an aggressive escalation of resource nationalism aimed at forcing downstream industrial value capture at gunpoint. Foreign mining majors lose export flexibility and face surging capital expenditure requirements to build domestic smelting capacity, while the state cements control over mineral supply chains. The policy will deter Western mining investment while deeply entrenching Chinese smelting conglomerates, which already dominate Indonesia's processing infrastructure.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Acute domestic electricity shortages and high financing costs could render local smelters uneconomic, forcing the energy ministry to quietly issue export quota exemptions to avert fiscal revenue shortfalls.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Global raw mineral export volumes from Indonesia will plunge by more than 25% over the next twelve months as miners wait for domestic processing infrastructure to come online.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#F87171">
+    <div class="thumb" style="--accent:#F87171">
+      <img src="https://picsum.photos/seed/indonesia-economists-warn-indonesian-growth-will-slow-as-con/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23F87171%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%22601%22%20r%3D%22148%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.22%22/%3E%3Ccircle%20cx%3D%22399%22%20cy%3D%2229%22%20r%3D%22216%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.20%22/%3E%3Ccircle%20cx%3D%22354%22%20cy%3D%22481%22%20r%3D%2271%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.26%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">IN</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWRhZzZzTHlKVldBeW9GbUhINHZDNHhTVmxUVjFkVF9fWUtrWTN2cnpVVWRnMkw3NF9Da0Y2X25fTGc4LUZBVW9XQXdpZ082TFB4UnI1ZHZXazdSYUdtdm50WWhwLTlBMGwwOTBHZENXa2NuNWhsNi1PbGtMMHlnS0JvaUlrc05sZ3BYbDR0dDBodw?oc=5" target="_blank" rel="noopener"><h3 class="headline">Economists Warn Indonesian Growth Will Slow as Consumer Spending Wanes</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Leading economic institute INDEF projected Indonesia's GDP growth will slow to 5.2% by 2027, missing government targets. Researchers cited sluggish middle-class wage growth, sticky everyday prices, and reduced household consumption across Java.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#129504; Independent analysis</span></span>
+      <p class="angle-view">INDEF's downgrade exposes the structural fragility of Indonesia's consumption-driven growth model amid eroding middle-class purchasing power. Sticky everyday food prices and stagnating formal sector wages are actively suppressing household consumption, undermining the incoming administration's high-single-digit GDP ambitions. Consumer discretionary retailers, automotive manufacturers, and real estate developers face contracting operating margins across Java as households prioritize basic staples.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Large-scale government social assistance transfers, subsidized fertilizer programs, and agricultural stimulus could stabilize household disposable incomes and reignite consumption faster than INDEF models.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Bank Indonesia will cut its benchmark policy rate by at least 25 basis points within the next two quarters to counteract slowing domestic consumer spending and support economic growth.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#F87171">
+    <div class="thumb" style="--accent:#F87171">
+      <img src="https://picsum.photos/seed/indonesia-treason-investigation-shakes-jakarta-s-senior-poli/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23F87171%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22101%22%20cy%3D%22236%22%20r%3D%22158%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.14%22/%3E%3Ccircle%20cx%3D%22383%22%20cy%3D%22291%22%20r%3D%22161%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.19%22/%3E%3Ccircle%20cx%3D%22274%22%20cy%3D%22616%22%20r%3D%22161%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%2246%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">IN</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOelI4OGhsU0VCckM1blNRTlFPNlZKS1N4NWxOdzRyeUpQbmUzM1NQZHBmemt2VHJEOTJsQUFPcExpdkg1Qjg0aGhCZmlVWDdSbFdqMkJ6cUhJT3JBSmR3dHNmZTlvZWR2V3VnRnU0QnNJUExLTHY3eEoxdUwyNGljUk12cnJQQnd5OHRWSTM2TUVRMTZfZ3YzdVdHYTRjN29q?oc=5" target="_blank" rel="noopener"><h3 class="headline">Treason Investigation Shakes Jakarta's Senior Political Establishment</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Indonesian security authorities launched a sweeping treason investigation into several high-profile figures accused of plotting against the government. The inquiry has sparked unease across Jakarta's political elite as security forces step up interrogations.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#128269; Grounded in analyst coverage</span></span>
+      <p class="angle-view">The high-profile treason investigation is a calculated political consolidation by the security apparatus to purge opposition networks and neutralize dissent. The political establishment in Jakarta loses institutional cohesion as the line between legitimate elite dissent and national security subversion is aggressively blurred. This political risk premium will chill inbound foreign direct investment, as multinational investors pause commitments amid elite power struggles.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> The investigation may prove to be a short-lived, symbolic political skirmish that concludes with quiet behind-the-scenes patronage settlements rather than high-profile trials.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Security authorities will formalize charges or detain at least two senior political or military figures within the next thirty days, triggering cabinet-level realignments.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#F87171">
+    <div class="thumb" style="--accent:#F87171">
+      <img src="https://picsum.photos/seed/indonesia-prabowo-appoints-agriculture-minister-amran-sulaim/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23F87171%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22396%22%20cy%3D%22236%22%20r%3D%22140%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.16%22/%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%22244%22%20r%3D%2295%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.20%22/%3E%3Ccircle%20cx%3D%22389%22%20cy%3D%22515%22%20r%3D%22211%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.22%22/%3E%3Ccircle%20cx%3D%2226%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%23F87171%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">IN</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOVDJIcWRfRkNYUzRVUkcxbS0yZ01qZzU4UGVsR1Z2TVdEbHN1dWNsal8zd3pRVXloajFQWF9GMEpyUDhJWkcxT1FEdlB0ZTlkS0swUmNVMG9NUHNHWWZaSDh4eDlQT0h4a1JXUTlSSXlIU0N4MXlnbFFhVzFWR3ZJWjdUN3h0MDZLS2hxN0I0Nlc5cFk4Mi1yU1JfYl96Y0VmZjEwYWdfSFNIbUg5clNKYkZoT3UyRjVlZFd0ZEhR?oc=5" target="_blank" rel="noopener"><h3 class="headline">Prabowo Appoints Agriculture Minister Amran Sulaiman as Vice President</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">President Prabowo Subianto chose Agriculture Minister Amran Sulaiman as his new vice president, filling a critical political vacancy. Amran is known as an agribusiness tycoon with deep ties to rural political networks and food security initiatives.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#128269; Grounded in analyst coverage</span></span>
+      <p class="angle-view">Amran Sulaiman's elevation to the vice presidency consolidates Prabowo's vision of state-directed agrarian nationalism and food security self-sufficiency. Amran's agribusiness empire and rural patron networks win outsized influence over state agricultural subsidies, import tariffs, and rural infrastructure procurement. The losers are foreign grain and food commodity importers, who will confront aggressive protectionist trade barriers and import quota tightening.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> Amran's deep corporate agribusiness connections could trigger public conflict-of-interest allegations and political infighting inside Prabowo's ruling coalition, stalling his policy agenda.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Indonesia will announce stricter import quotas on key agricultural staples, including corn and sugar, within the new administration's first hundred days in office.</p>
+    </div>
+    </div>
+  </article>
+
+  <div class="section-label" id="crypto_fx"><span class="chip" style="background:#22D3EE22;color:#22D3EE;border-color:#22D3EE55">CR</span><h2>CRYPTO & FX</h2><span class="line"></span></div>
+
+  <article class="story" style="--accent:#22D3EE">
+    <div class="thumb" style="--accent:#22D3EE">
+      <img src="https://picsum.photos/seed/crypto-fx-bitcoin-drops-below-46-000-as-high-interest-rates-/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2322D3EE%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22371%22%20cy%3D%22582%22%20r%3D%22162%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.31%22/%3E%3Ccircle%20cx%3D%2237%22%20cy%3D%22359%22%20r%3D%2288%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.26%22/%3E%3Ccircle%20cx%3D%22456%22%20cy%3D%22433%22%20r%3D%22202%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.27%22/%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">CR</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHk0am10LUU1dE5sWVZXbkJmR0FOYXdPWHFSeUh1SWdyNHVKeGZuWUw0dHJCSVR5M2ViYVlKVG8zSm5yblZhb2RwYUlRR3FlZnhNRVl4TENHSXREUmdsTG1Yczk3SFNONGNQeUhhVi15dVVNUXZkaEhoWFFLaDUycjNFeGdiNXNodlo5RFdmd0VpaDZ5aFRPdnRrZHBhcmJXREpaaDR5TQ?oc=5" target="_blank" rel="noopener"><h3 class="headline">Bitcoin Drops Below $46,000 as High Interest Rates Choke Crypto</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Bitcoin slid below the $46,000 mark as persistent strength in the U.S. dollar and the prospect of elevated borrowing costs pulled money out of speculative assets. The selloff triggered cascading liquidations among over-leveraged traders.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#128269; Grounded in analyst coverage</span></span>
+      <p class="angle-view">Bitcoin breaking below $46,000 confirms that crypto is trading purely as a high-beta proxy for global fiat liquidity rather than a non-correlated macro hedge. Elevated real yields and a resolute U.S. dollar are aggressively draining speculative capital from spot and derivatives markets, triggering automated liquidations across over-leveraged long positions. Derivative market makers and retail holders absorb heavy losses as liquidity evaporates across altcoins and risk-on tokens.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> A sudden dovish pivot from the Federal Reserve or sudden emergency balance-sheet expansion would rapidly reverse dollar strength, triggering an explosive short squeeze across spot crypto.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Bitcoin will test key technical support around the $40,000–$42,000 zone within the next thirty days before establishing any durable market bottom.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#22D3EE">
+    <div class="thumb" style="--accent:#22D3EE">
+      <img src="https://picsum.photos/seed/crypto-fx-early-2009-bitcoin-miner-moves-900-million-to-priv/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2322D3EE%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22227%22%20cy%3D%22444%22%20r%3D%22111%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.17%22/%3E%3Ccircle%20cx%3D%22115%22%20cy%3D%22404%22%20r%3D%2296%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.11%22/%3E%3Ccircle%20cx%3D%22445%22%20cy%3D%22157%22%20r%3D%22157%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.29%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">CR</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUEyUkxTUHBQZ1RSY1JMMzM5QVZrTEoxUHY4aGN0U3QxV1dYTnNfUy1td1laa21KbGhuS1NzVlN3ZlQyR3JqUVhjLXJxWHg3OThkWnZwVER0ZEhBdHZmWDduOGpwMV9Ic2xzV1NxRWlyYkVNTUFMR2l2cjBmMXgxZHdqeUF1UGx5czFMR3VtRGUtSHpDNGtPdTRhUV8zVjdDUGpUOHBFbGlRVWY3ekFEWG5mWWJoSkM0d1c4?oc=5" target="_blank" rel="noopener"><h3 class="headline">Early 2009 Bitcoin Miner Moves $900 Million to Private Wallets</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">A dormant cryptocurrency wallet mined during Bitcoin's first months of existence in 2009 woke up and transferred $900 million worth of coins. Blockchain records show the massive sum was routed entirely into private storage rather than being deposited on trading exchanges.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#128269; Grounded in analyst coverage</span></span>
+      <p class="angle-view">The movement of $900 million in Satoshi-era Bitcoin directly into private storage is a major custody rebalancing, not an impending exchange dump. The owner is decisively mitigating counterparty and technological vulnerability, likely upgrading ancient unhardened address schemes to modern multi-signature or quantum-resilient cold storage. While the transfer initially rattled paranoid crypto order books, the on-chain destination demonstrates pure long-term conviction rather than institutional selling.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> The wallet owner could be routing funds through OTC brokers or private escrow services for a private, off-exchange block sale that will eventually introduce significant spot market supply.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> On-chain monitoring will confirm that zero satoshis from these migrated 2009 UTXOs are deposited onto centralized trading exchange addresses over the next six months.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#22D3EE">
+    <div class="thumb" style="--accent:#22D3EE">
+      <img src="https://picsum.photos/seed/crypto-fx-bitcoin-moves-in-near-total-lockstep-with-the-japa/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2322D3EE%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22412%22%20cy%3D%2276%22%20r%3D%22123%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.16%22/%3E%3Ccircle%20cx%3D%22291%22%20cy%3D%2237%22%20r%3D%22117%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.25%22/%3E%3Ccircle%20cx%3D%22164%22%20cy%3D%22179%22%20r%3D%22172%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.30%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">CR</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5" target="_blank" rel="noopener"><h3 class="headline">Bitcoin Moves in Near-Total Lockstep with the Japanese Yen</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">The statistical correlation between Bitcoin and the USD/JPY currency pair reached negative 0.90, marking an extraordinarily tight link. Analysts say the pattern shows crypto is now heavily influenced by global currency carry trades rather than crypto-specific news.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#129504; Independent analysis</span></span>
+      <p class="angle-view">The negative 0.90 correlation between Bitcoin and USD/JPY conclusively proves that crypto prices are subservient to the global yen carry trade unwinding. Macro hedge funds using cheap yen to fund long crypto risk positions are being forced to aggressively liquidate Bitcoin whenever the yen strengthens. Traditional crypto narratives like halving cycles or digital gold are irrelevant compared to the cross-currency macro funding dynamic driving institutional risk-off behavior.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> A sustained blowout in Japanese government bond yields could prompt Bank of Japan intervention that caps the yen, uncoupling currency volatility from crypto liquidity flows.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Any abrupt strengthening of the Japanese yen toward lower USD/JPY levels will immediately trigger a synchronized multi-billion-dollar selloff in Bitcoin within the same trading session.</p>
+    </div>
+    </div>
+  </article>
+
+  <article class="story" style="--accent:#22D3EE">
+    <div class="thumb" style="--accent:#22D3EE">
+      <img src="https://picsum.photos/seed/crypto-fx-kraken-honors-fire-sale-prices-after-a-wild-70-fla/480/640" alt="" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientTransform%3D%22rotate%280%20.5%20.5%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2322D3EE%22%20stop-opacity%3D%22.32%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d1117%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230d1117%22/%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22446%22%20r%3D%2285%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%22388%22%20cy%3D%22298%22%20r%3D%22173%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.27%22/%3E%3Ccircle%20cx%3D%22165%22%20cy%3D%22142%22%20r%3D%22185%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.26%22/%3E%3Ccircle%20cx%3D%223%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.10%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2270%22%20fill%3D%22%2322D3EE%22%20fill-opacity%3D%220.10%22/%3E%3C/svg%3E'">
+      <span class="thumb-fallback">CR</span>
+    </div>
+    <div class="story-body">
+    <span class="domain-badge">news.google.com</span>
+    <a class="headline-link" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5" target="_blank" rel="noopener"><h3 class="headline">Kraken Honors Fire-Sale Prices After a Wild 70% Flash Crash</h3><span class="ext-icon">&#8599;</span></a>
+    <p class="summary">Crypto exchange Kraken confirmed it will let customers keep Bitcoin and XRP bought at discounts over 70% after an order-book glitch briefly crashed prices on its platform. The company absorbed the financial loss to avoid regulatory blowback and preserve user trust.</p>
+    <div class="analyst">
+      <span class="label">&#128202; The Angle <span class="angle-src">&#129504; Independent analysis</span></span>
+      <p class="angle-view">Kraken's decision to honor 70% flash-crash fills is an expensive but strictly necessary sacrifice to safeguard its exchange license and retail market share. Arbitrageurs and predatory retail limit orders won an immediate, massive windfall at Kraken's direct treasury expense. By internalizing the loss, Kraken smartly avoids catastrophic class-action litigation and intense regulatory discipline from regulators eager to penalize centralized crypto exchange plumbing.</p>
+      <p class="angle-bear"><span class="bear-label">&#9888; Risk to this view —</span> The balance-sheet hit could severely restrict Kraken's working capital and operational reserves, forcing it to scale back product expansion or face scrutiny over capital adequacy.</p>
+      <p class="angle-prediction"><span class="pred-label">Prediction —</span> Kraken will implement mandatory price-band trading halts and tighter order-book volatility limits within sixty days to permanently prevent similar flash-crash execution liabilities.</p>
+    </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="earnings-col">
+
+  <div class="section-label" id="calls-checked">
+    <span class="chip" style="background:#34D39922;color:#34D399;border-color:#34D39955">CC</span>
+    <h2>CALLS CHECKED &middot; 2026-12-10</h2><span class="line"></span>
+  </div>
+  <div class="track-badge">88% held up &middot; last 30d &middot; 17 resolved calls</div>
+  <div class="calls-card"><p class="calls-empty">No predictions were made in the previous edition to check.</p></div>
+
+
+  <div class="section-label" id="tech-movers">
+    <span class="chip" style="background:#F472B622;color:#F472B6;border-color:#F472B655">TC</span>
+    <h2>TECH STOCKS TODAY</h2><span class="line"></span>
+  </div>
+  <div class="movers-card">
+    <div class="movers-subhead mv-up">&#9650; Top Gainers</div>
+    
+    <div class="mover-row">
+      <span class="tk">AVGO</span>
+      <span class="mname">AVGO</span>
+      <span class="mchange mv-up">&#9650; 8.72%</span>
+    </div>
+    <div class="mover-row">
+      <span class="tk">MU</span>
+      <span class="mname">MU</span>
+      <span class="mchange mv-up">&#9650; 6.62%</span>
+    </div>
+    <div class="mover-row">
+      <span class="tk">META</span>
+      <span class="mname">META</span>
+      <span class="mchange mv-up">&#9650; 5.85%</span>
+    </div>
+    <div class="mover-row">
+      <span class="tk">ASML</span>
+      <span class="mname">ASML</span>
+      <span class="mchange mv-up">&#9650; 5.30%</span>
+    </div>
+    <div class="mover-row">
+      <span class="tk">ARM</span>
+      <span class="mname">ARM</span>
+      <span class="mchange mv-up">&#9650; 3.18%</span>
+    </div>
+    <div class="movers-subhead mv-down">&#9660; Top Losers</div>
+    
+    <div class="mover-row">
+      <span class="tk">DELL</span>
+      <span class="mname">DELL</span>
+      <span class="mchange mv-down">&#9660; 8.85%</span>
+    </div>
+    <div class="mover-row">
+      <span class="tk">NOW</span>
+      <span class="mname">NOW</span>
+      <span class="mchange mv-down">&#9660; 5.50%</span>
+    </div>
+    <div class="mover-row">
+      <span class="tk">SNOW</span>
+      <span class="mname">SNOW</span>
+      <span class="mchange mv-down">&#9660; 5.15%</span>
+    </div>
+    <div class="mover-row">
+      <span class="tk">SMCI</span>
+      <span class="mname">SMCI</span>
+      <span class="mchange mv-down">&#9660; 3.53%</span>
+    </div>
+    <div class="mover-row">
+      <span class="tk">CRM</span>
+      <span class="mname">CRM</span>
+      <span class="mchange mv-down">&#9660; 2.87%</span>
+    </div>
+  </div>
+
+
+  <div class="section-label" id="crypto-prices">
+    <span class="chip" style="background:#818CF822;color:#818CF8;border-color:#818CF855">CR</span>
+    <h2>CRYPTO PRICES</h2><span class="line"></span>
+  </div>
+  <div class="crypto-card">
+    <div class="crypto-row">
+      <span class="cp-symbol">BTC</span>
+      <span class="cp-price">$47,664</span>
+      <span class="cp-change" style="color:var(--green)">&#9650; 1.9%</span>
+    </div>
+    <div class="crypto-row">
+      <span class="cp-symbol">ETH</span>
+      <span class="cp-price">$1,464</span>
+      <span class="cp-change" style="color:var(--green)">&#9650; 1.1%</span>
+    </div>
+    <div class="crypto-row">
+      <span class="cp-symbol">SOL</span>
+      <span class="cp-price">$58.05</span>
+      <span class="cp-change" style="color:var(--green)">&#9650; 0.8%</span>
+    </div>
+  </div>
+
+
+  <div class="section-label" id="earnings">
+    <span class="chip" style="background:#A78BFA22;color:#A78BFA;border-color:#A78BFA55">ER</span>
+    <h2>EARNINGS THIS WEEK</h2><span class="line"></span>
+  </div>
+  <div class="earnings-card">
+    <div class="earnings-row">
+      <div class="erow-top">
+        <span class="tk">MU</span>
+        <span class="eeps">Est. EPS $38.01</span>
+      </div>
+      <div class="ename">Micron Technology, Inc.</div>
+      <div class="erow-meta">
+        <span class="edate">THU DEC 17</span>
+        <span class="esession sess-amc">After Close</span>
+      </div>
+    </div>
+    <div class="earnings-row">
+      <div class="erow-top">
+        <span class="tk">ORCL</span>
+        <span class="eeps">Est. EPS $1.56</span>
+      </div>
+      <div class="ename">Oracle Corporation</div>
+      <div class="erow-meta">
+        <span class="edate">MON DEC 14</span>
+        <span class="esession sess-amc">After Close</span>
+      </div>
+    </div>
+    <div class="earnings-row">
+      <div class="erow-top">
+        <span class="tk">BHP</span>
+        <span class="eeps">Estimate n/a</span>
+      </div>
+      <div class="ename">BHP Group Limited</div>
+      <div class="erow-meta">
+        <span class="edate">TUE DEC 15</span>
+        <span class="esession sess-tbd">Time TBD</span>
+      </div>
+    </div>
+    <div class="earnings-row">
+      <div class="erow-top">
+        <span class="tk">ACN</span>
+        <span class="eeps">Est. EPS $3.90</span>
+      </div>
+      <div class="ename">Accenture plc</div>
+      <div class="erow-meta">
+        <span class="edate">THU DEC 17</span>
+        <span class="esession sess-tbd">Time TBD</span>
+      </div>
+    </div>
+    <div class="earnings-row">
+      <div class="erow-top">
+        <span class="tk">CTAS</span>
+        <span class="eeps">Est. EPS $1.36</span>
+      </div>
+      <div class="ename">Cintas Corporation</div>
+      <div class="erow-meta">
+        <span class="edate">THU DEC 17</span>
+        <span class="esession sess-tbd">Time TBD</span>
+      </div>
+    </div>
+    <div class="earnings-row">
+      <div class="erow-top">
+        <span class="tk">NKE</span>
+        <span class="eeps">Est. EPS $0.36</span>
+      </div>
+      <div class="ename">Nike, Inc.</div>
+      <div class="erow-meta">
+        <span class="edate">THU DEC 17</span>
+        <span class="esession sess-amc">After Close</span>
+      </div>
+    </div>
+    <div class="earnings-row">
+      <div class="erow-top">
+        <span class="tk">HEI</span>
+        <span class="eeps">Est. EPS $1.62</span>
+      </div>
+      <div class="ename">Heico Corporation</div>
+      <div class="erow-meta">
+        <span class="edate">TUE DEC 15</span>
+        <span class="esession sess-amc">After Close</span>
+      </div>
+    </div>
+    <div class="earnings-row">
+      <div class="erow-top">
+        <span class="tk">HEI.A</span>
+        <span class="eeps">Estimate n/a</span>
+      </div>
+      <div class="ename">Heico Corporation</div>
+      <div class="erow-meta">
+        <span class="edate">TUE DEC 15</span>
+        <span class="esession sess-amc">After Close</span>
+      </div>
+    </div>
+  </div>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p><a href="weekly-latest.html" style="color:var(--teal);">&#8594; This Week's Rewind</a> — the biggest themes of the past 7 days, synthesized.</p>
+  <p style="margin-top:10px;">Generated automatically using free Google News RSS feeds, Nasdaq's public earnings calendar, and Google's Gemini free API. Headlines link to the original source — this page just summarizes and analyzes.</p>
+</footer>
+
+</body>
+</html>
