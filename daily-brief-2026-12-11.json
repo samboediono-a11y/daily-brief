@@ -8,7 +8,7 @@
       "prediction": "The coalition will publish its initial voluntary governance framework within six months, explicitly sidestepping any binding restrictions on model training scale or copyright liability.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding the formation or voluntary framework publication of the proposed AI watchdog."
+      "note": "No new headlines were found regarding the voluntary AI governance coalition or its framework."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Federal procurement authorities will issue a binding operational directive before year-end mandating post-quantum encryption roadmaps for all prime defense and intelligence contractors.",
       "grounded": false,
       "status": "too_early",
-      "note": "No new reporting was found to confirm or rule out a federal directive mandating post-quantum encryption roadmaps."
+      "note": "No new information is available on whether federal procurement authorities issued a binding operational directive on post-quantum encryption."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "IBM's next quarterly earnings report will show quantum computing revenue categorized under broader consulting or cloud line items without broken-out standalone recurring software margins.",
       "grounded": true,
       "status": "too_early",
-      "note": "There are no fresh headlines covering IBM's latest quarterly earnings or how quantum computing revenue was categorized."
+      "note": "No fresh headlines have been reported regarding IBM's earnings reporting or the line-item categorization of quantum revenue."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "At least two hyperscalers will increase their full-year 2025 capex guidance in the upcoming earnings season despite ongoing headcount reductions in enterprise sales and media units.",
       "grounded": true,
       "status": "too_early",
-      "note": "While Microsoft's 2025 annual report is mentioned, the headlines provide no details on capex guidance changes or headcount reductions across two hyperscalers."
+      "note": "There are no new headlines concerning upcoming hyperscaler earnings reports or 2025 capex guidance revisions."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "S&P 500 equal-weighted performance will outpace the cap-weighted index over the next four weeks as capital rotates from mega-cap tech into beaten-up consumer and transportation names.",
       "grounded": true,
       "status": "too_early",
-      "note": "Headlines reference narrow market leadership, but lack concrete performance data comparing the equal-weighted and cap-weighted S&P 500 over the designated window."
+      "note": "While fresh headlines touch on narrow market leadership and rotation out of mega-cap tech, they do not provide specific comparative performance data between equal-weighted and cap-weighted indices."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Nvidia's forward price-to-earnings multiple will compress by at least 15% over the next two quarters as regulatory compliance costs and export limitations suppress overseas datacenter guidance.",
       "grounded": false,
       "status": "too_early",
-      "note": "The fresh headlines provide general price targets for Nvidia but do not provide metrics on forward P/E multiple compression or datacenter guidance."
+      "note": "No new headlines were found to evaluate changes in Nvidia's forward price-to-earnings multiple or datacenter guidance."
     },
     {
       "section": "markets",
