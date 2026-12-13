@@ -6,42 +6,54 @@
       "headline": "White House Considers Letting Tech Giants Form Their Own AI Watchdog",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbTNSZDdpRmxKOS1rM1pLV1ZuUk5PaW93OThuQW9tcWJyLTV0STVsbnlFSGZZVGt3U01xdzhDM3hqLWNoSDZjTmoxS1pXQ1FiMjc3eFJWMmpud3JScnZoRlZiV1l6THNFUEJESFFxdnNhb0FwQ0ZKNUpUekswV3JiR3BLZXE?oc=5",
       "prediction": "The coalition will publish its initial voluntary governance framework within six months, explicitly sidestepping any binding restrictions on model training scale or copyright liability.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No fresh headlines were found regarding the formation or voluntary framework publication of the proposed AI watchdog."
     },
     {
       "section": "tech",
       "headline": "NSA and Tech Leaders Sound the Alarm Over Aging Internet Encryption",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd0oxZXUzOURkYjM2UFN0UVh6dzJpRzFCXzVjcEhiS0ZETTVoZVpPZWttY2s1dng4ckJac1pOSjhBWW1vRFBuS3UxZDZoRTFqWTEtV2RCcUF1NWRwZVZGb0szbDlUMkZTQi1GLVZYdEFYWUxwUVlmaTRFUERneHM0Y2t6NHFUX3lKTWNNQkQ5WVA5MkdxOFY5YU01TmgxWFBmVnVYUFNodnY4cDFtZDZkSmt6RkZaRndoSnBuT2xaSkFZSGdSaTZ1OWdkd2w?oc=5",
       "prediction": "Federal procurement authorities will issue a binding operational directive before year-end mandating post-quantum encryption roadmaps for all prime defense and intelligence contractors.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No new reporting was found to confirm or rule out a federal directive mandating post-quantum encryption roadmaps."
     },
     {
       "section": "tech",
       "headline": "IBM Bets Quantum Computing Can Generate $30 Billion a Year",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0RVODFnQVJXTlU2UEZRTEZfQWZSTFF0Sl9BWkprUGRyeUZPSVZEVXk2U2pwdjlmQlotT3B3NDI3YlJaOGlHR0RRNWFZclJXS3Vnb0s0b0I5Nm82dmN3c2RpRDVTeThSUzR6dVlYNzU1ODZwZmMtcS0zTDBGSDZHWDVDWFVaOUVZOFpSQU9yTGE0b2VXSjhCNXpEckR5Y3FENHg3V2ZPdlZINll6eXMxY0NGaHg?oc=5",
       "prediction": "IBM's next quarterly earnings report will show quantum computing revenue categorized under broader consulting or cloud line items without broken-out standalone recurring software margins.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "There are no fresh headlines covering IBM's latest quarterly earnings or how quantum computing revenue was categorized."
     },
     {
       "section": "tech",
       "headline": "Tech Giants Slash Thousands More Jobs to Fund Massive AI Infrastructure",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUFZxWkdDTUxoMm42TlVvUnhvbWN2MUV4LUJXcEJJdU1pX0g5TFZnU3NvY21zVnF6Q0hCMTV2RXVXNEJhYm0ycHZGUmhHdmlDazNTeFJDU0xNUmo5SVpuVWtLbFRNV21CakpPY3Q3ZnZiWUhkeE1CTjN4MDRIVVVvQnBGdWRhVzZfcUZVb1BkZWYtc0l0QVUtR3NZcHh5dU1KWktqZkZYc3NrVGc1NUdWcmpOOVZnXzN0X1UzOWJSSkR1aENyZlN2MzlrcVZ2NE15clRDbVp4c1lsRFcxd2tTLUNxZllfZzN5NFNmWWE4TEdidmxqNVJiU3BR?oc=5",
       "prediction": "At least two hyperscalers will increase their full-year 2025 capex guidance in the upcoming earnings season despite ongoing headcount reductions in enterprise sales and media units.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "While Microsoft's 2025 annual report is mentioned, the headlines provide no details on capex guidance changes or headcount reductions across two hyperscalers."
     },
     {
       "section": "markets",
       "headline": "Cheaper Crude Oil Helps Stocks Rebound from an AI-Driven Slump",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU9PUjV3dUNIYlQtUTQxc1poYmtTTnY5Rl85V0d6MG16X2o1S0dzRTNFSVdHZ3pQM3BMaDQyV09sS2tfMy1QaTUzU2xaQVVQWUNLQlNuWF92QldfVzlBRkZhUXJ0TU03WUd2S0Z4M0NJTi1GTWZXeWlfMVdVWGlQclhMTDcxbnA0T3NjVTh5QUVRN0dySlBHSFBNMXdVVzhYUzhkaUtLdkFESWNwcFlXd3JKbnZFaElydEY4U2JrUkRmQmNjU1R4b2hfaGJFbFl3?oc=5",
       "prediction": "S&P 500 equal-weighted performance will outpace the cap-weighted index over the next four weeks as capital rotates from mega-cap tech into beaten-up consumer and transportation names.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Headlines reference narrow market leadership, but lack concrete performance data comparing the equal-weighted and cap-weighted S&P 500 over the designated window."
     },
     {
       "section": "markets",
       "headline": "Political Backlash and Valuation Worries Push Nvidia Down Steeply",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa1ZkQjJjZ091bzJITjhjZGFKdzdkMy12VlozdEtySkQtWFF1V3V1RS1pLW56R0lHRjFJdDRvTC1ZMVNQWlJYbE9yeUtfcjFkRWppQmdVLUZQaFJiby1mdEc1NzN1aHhxZl9jamhyYkJnN21RZW1aRUh2U3VSZUUydTlHRzhRZw?oc=5",
       "prediction": "Nvidia's forward price-to-earnings multiple will compress by at least 15% over the next two quarters as regulatory compliance costs and export limitations suppress overseas datacenter guidance.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "The fresh headlines provide general price targets for Nvidia but do not provide metrics on forward P/E multiple compression or datacenter guidance."
     },
     {
       "section": "markets",
