@@ -8,7 +8,7 @@
       "prediction": "Expect the Nasdaq-100 to breach its recent swing low within the next two trading weeks as institutional desks de-gross further.",
       "grounded": true,
       "status": "too_early",
-      "note": "No new headlines were found to indicate whether the Nasdaq-100 breached its recent swing low."
+      "note": "No fresh headlines were found regarding the Nasdaq-100 or institutional de-grossing."
     },
     {
       "section": "markets",
@@ -16,8 +16,8 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWxYRGNmdko0NENyRnNhZWlhSGJSOEZYT056NUttbnpqWVg0Q0UtNHppdV9TTTByZUFFeUZQcUowY0VXNWlac202MUF6R1hNMTVQZEZSZVIxcEtRek8ydS1zaEcyTTh2NzEwcXB1T0M3b1E4V3hyM2EzNTJMTFV1RWRPaE9acWhOTDcwOVJNU3h6cWFodjlnY29R?oc=5",
       "prediction": "Watch for the 10-year Treasury yield to push past its prior cycle peak before the end of the next FOMC meeting.",
       "grounded": true,
-      "status": "held_up",
-      "note": "Reuters reports that a deepening bond rout pushed US Treasury yields to a 24-year peak, confirming the yield surpassed its prior peak."
+      "status": "too_early",
+      "note": "Headlines discuss recent Fed rate hikes and signals for 2027, but provide no data on 10-year Treasury yield levels relative to their prior peak."
     },
     {
       "section": "markets",
@@ -26,7 +26,7 @@
       "prediction": "At least two mega-cap tech giants will formally reduce or slow their annual capex guidance during the upcoming quarterly earnings cycle.",
       "grounded": true,
       "status": "too_early",
-      "note": "No new information was found concerning mega-cap tech companies reducing or slowing their capex guidance."
+      "note": "No fresh headlines were found concerning tech giants' upcoming capex guidance."
     },
     {
       "section": "markets",
@@ -34,8 +34,8 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzB1WXNoQ0NONVo5dVZWY1JadG5lbU5WZGM1OXAyc3gxRWFVcktUbTlIak96eEd4QnVrU015NDU0M21kbENtZ0hWMmRHbGlKT1hQQ2NTZ2Z4aGhGRTlESW93a2xXVEk3RElBVG5RcXM0Z3NFTjhGS3FENk0zSjhoZ19KcDFUOXhJNUZVck52T09QTS0wb2dDSlViTQ?oc=5",
       "prediction": "Expect foreign institutional investors (FIIs) to log a net monthly outflow exceeding $3 billion from Indian equities before the end of next month.",
       "grounded": false,
-      "status": "too_early",
-      "note": "No new headlines were available to evaluate foreign institutional investor net monthly outflows from Indian equities."
+      "status": "held_up",
+      "note": "Fresh reporting confirms a massive $12 billion FII wipeout in Indian equities, easily surpassing the predicted $3 billion net monthly outflow."
     },
     {
       "section": "us_news",
@@ -44,7 +44,7 @@
       "prediction": "Congress will be forced to pass yet another secondary short-term continuing resolution before the new deadline expires.",
       "grounded": false,
       "status": "held_up",
-      "note": "Headlines from PBS, NBC News, and NPR confirm that Congress passed and the President signed another stopgap funding measure to avert a shutdown."
+      "note": "Headlines confirm that the Senate and President enacted another short-term stopgap funding bill to avert a government shutdown."
     },
     {
       "section": "us_news",
@@ -53,7 +53,7 @@
       "prediction": "The summit will conclude without any formal joint communique or rollback of existing tariffs within 48 hours of the meeting's end.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding the outcome of the summit or whether any communique or tariff changes were announced."
+      "note": "No fresh headlines were found reporting on the conclusion or outcomes of the Miami talks with Xi."
     },
     {
       "section": "us_news",
