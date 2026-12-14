@@ -6,42 +6,54 @@
       "headline": "Tech Stocks Rebound on Friday but End the Week in the Red",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
       "prediction": "Expect the Nasdaq-100 to breach its recent swing low within the next two trading weeks as institutional desks de-gross further.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No new headlines were found to indicate whether the Nasdaq-100 breached its recent swing low."
     },
     {
       "section": "markets",
       "headline": "Fed Hikes Rates Again and Signals More Pain Coming Next Year",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWxYRGNmdko0NENyRnNhZWlhSGJSOEZYT056NUttbnpqWVg0Q0UtNHppdV9TTTByZUFFeUZQcUowY0VXNWlac202MUF6R1hNMTVQZEZSZVIxcEtRek8ydS1zaEcyTTh2NzEwcXB1T0M3b1E4V3hyM2EzNTJMTFV1RWRPaE9acWhOTDcwOVJNU3h6cWFodjlnY29R?oc=5",
       "prediction": "Watch for the 10-year Treasury yield to push past its prior cycle peak before the end of the next FOMC meeting.",
-      "grounded": true
+      "grounded": true,
+      "status": "held_up",
+      "note": "Reuters reports that a deepening bond rout pushed US Treasury yields to a 24-year peak, confirming the yield surpassed its prior peak."
     },
     {
       "section": "markets",
       "headline": "Massive Artificial Intelligence Spending Starts Dragging on Wall Street Returns",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0l5eExyR3lMZ0NYLXp0eUhydFF4RE9LY1YzRWVfLVA0bEJuRDFWU0x6Q1FvZ2VzX0U1a2lETk9HY3hueUhwZzhoS1dEWHRpVy1RNHBkYmF3VVEwcVlzMzlhS0JfeGdWdmV3SUN4YmNfckRVaUdpa2tGcjFfWUxEdFR5b1NDTGRNOERVNFBqRXN5N1B0el9lWDRaWjd6X3pDU0RsOTh3?oc=5",
       "prediction": "At least two mega-cap tech giants will formally reduce or slow their annual capex guidance during the upcoming quarterly earnings cycle.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No new information was found concerning mega-cap tech companies reducing or slowing their capex guidance."
     },
     {
       "section": "markets",
       "headline": "India's Huge Stock Market Rally Faces Tough Roadblocks Ahead",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzB1WXNoQ0NONVo5dVZWY1JadG5lbU5WZGM1OXAyc3gxRWFVcktUbTlIak96eEd4QnVrU015NDU0M21kbENtZ0hWMmRHbGlKT1hQQ2NTZ2Z4aGhGRTlESW93a2xXVEk3RElBVG5RcXM0Z3NFTjhGS3FENk0zSjhoZ19KcDFUOXhJNUZVck52T09QTS0wb2dDSlViTQ?oc=5",
       "prediction": "Expect foreign institutional investors (FIIs) to log a net monthly outflow exceeding $3 billion from Indian equities before the end of next month.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No new headlines were available to evaluate foreign institutional investor net monthly outflows from Indian equities."
     },
     {
       "section": "us_news",
       "headline": "President Signs Stopgap Spending Measure to Prevent Government Shutdown",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUk5aDdfMkRhUGE5cHlHaHJDbjBoZ283MkhoSnA3SUpIY1dmRF9HcGo2R01vdDhKUWhSamxVNmFUOW81ZkVDU05FMkYxOF9OSWJaOE9WYjZHc2ZXbFZqcGhPUjdVSU5iVWg1cEhvT2tRY3ZGVWd2aWxFdUR0X0owTDJ4eFhLU29lOWdVLU9oT0RNdHV4Q3ZBM0FEQUVoT21OcDVZNktIRlY?oc=5",
       "prediction": "Congress will be forced to pass yet another secondary short-term continuing resolution before the new deadline expires.",
-      "grounded": false
+      "grounded": false,
+      "status": "held_up",
+      "note": "Headlines from PBS, NBC News, and NPR confirm that Congress passed and the President signed another stopgap funding measure to avert a shutdown."
     },
     {
       "section": "us_news",
       "headline": "White House Plays Down Expectations Ahead of Miami Talks With Xi",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOE4xLTYwaGV2N0w4NUdxTlFVeExJOF9jM3pXSlg4c1FXdWxZYmhlTGRLc2JXcnlralg1QW9JRUlHczY0SHBRVmF4TF9pSVpkN1E1V1BzVFFJNDB4ZEdteGxjUGdWODFxVXBTVkZyM3lwcWtaSmR6WGoydG9RN0JwdEdR?oc=5",
       "prediction": "The summit will conclude without any formal joint communique or rollback of existing tariffs within 48 hours of the meeting's end.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No fresh headlines were found regarding the outcome of the summit or whether any communique or tariff changes were announced."
     },
     {
       "section": "us_news",
