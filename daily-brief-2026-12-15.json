@@ -8,7 +8,7 @@
       "prediction": "Look for major rating agencies to issue negative credit outlooks on non-hyperscale AI infrastructure vendors within the next two quarters.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "None of the fresh headlines mention rating agency actions or credit outlooks for non-hyperscale AI infrastructure vendors."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Expect Anthropic and open-safety advocates to lobby for mandatory enterprise algorithmic auditing standards in congressional hearings before the end of Q2.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No fresh headlines were found regarding Anthropic or congressional lobbying for algorithmic auditing standards."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Watch for hyperscaler capital expenditure guidance updates in Q1 earnings reports to show capital allocation shifting heavily toward long-lead power infrastructure contracts.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "While a headline discusses the broader AI capex cycle, there is no information yet on Q1 hyperscaler capex guidance shifts toward long-lead power infrastructure."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "Expect monthly BLS semiconductor manufacturing employment figures to show sustained month-over-month growth exceeding 1.5% for the next three reporting cycles.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No new headlines were found reporting BLS semiconductor manufacturing employment data."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "The S&P 500 equal-weighted index will outperform the market-cap-weighted index by at least 300 basis points over the next 90 days.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "The provided headlines cover S&P 500 price targets and general stock market forecasts without providing performance comparison data between the equal-weighted and market-cap-weighted indices."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Micron will revise its full-year gross margin guidance downward during its upcoming Q1 earnings release.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "Headlines indicate Micron's Q1 earnings announcement is still upcoming, meaning full-year gross margin guidance has not yet been released."
     },
     {
       "section": "markets",
