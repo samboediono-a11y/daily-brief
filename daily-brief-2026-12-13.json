@@ -8,7 +8,7 @@
       "prediction": "Anthropic will submit a formal proposal for a federal frontier AI licensing framework within the next six months.",
       "grounded": true,
       "status": "too_early",
-      "note": "While fresh headlines cover general AI regulatory developments and industry discussions, none mention Anthropic submitting a formal proposal for a federal frontier AI licensing framework."
+      "note": "Fresh headlines discuss legislative bills and regulatory scrutiny, but make no mention of Anthropic submitting a formal licensing framework proposal."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Watch for the House Oversight Committee to issue formal document requests to at least two AI startups with political family connections before the Q3 recess.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding House Oversight Committee document requests to AI startups."
+      "note": "No new information was found regarding House Oversight Committee document requests to AI startups."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Expect Stellantis to write down Maserati brand goodwill within the next two fiscal reporting cycles.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding Stellantis or Maserati financial write-downs."
+      "note": "No new headlines were found regarding Stellantis writing down Maserati brand goodwill."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "Staff turnover rates among senior engineering leads at the top five US tech firms will increase by at least 15% over the next four quarters.",
       "grounded": false,
       "status": "too_early",
-      "note": "Today's headlines discuss general workforce and AI trends but provide no specific data on senior engineering lead turnover rates at major tech firms."
+      "note": "The fresh headlines discuss broad workforce trends and AI adoption, but provide no data on engineering lead turnover at top tech firms."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "Expect credit rating agencies to downgrade Oracle's debt outlook from stable to negative before year-end.",
       "grounded": false,
       "status": "too_early",
-      "note": "While headlines highlight Oracle's rising credit risk and spending binge, they do not confirm a formal outlook downgrade by credit rating agencies."
+      "note": "While reports note scrutiny over Oracle's debt load, none confirm that credit rating agencies have formally revised its debt outlook to negative."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "The MSCI Asia Pacific Index will give back its pre-central-bank gains within three trading sessions following the US Federal Reserve's rate decision.",
       "grounded": false,
       "status": "too_early",
-      "note": "Headlines show that markets are still awaiting the Federal Reserve's rate decision, making it too early to evaluate post-decision index movements."
+      "note": "Fresh headlines show markets are still awaiting the Federal Reserve's rate announcement, meaning post-decision index performance cannot yet be assessed."
     },
     {
       "section": "markets",
