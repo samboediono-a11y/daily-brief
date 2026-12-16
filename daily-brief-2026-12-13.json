@@ -8,7 +8,7 @@
       "prediction": "Anthropic will submit a formal proposal for a federal frontier AI licensing framework within the next six months.",
       "grounded": true,
       "status": "too_early",
-      "note": "Fresh headlines discuss legislative bills and regulatory scrutiny, but make no mention of Anthropic submitting a formal licensing framework proposal."
+      "note": "None of the fresh headlines indicate that Anthropic has submitted a formal proposal for a federal frontier AI licensing framework."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Watch for the House Oversight Committee to issue formal document requests to at least two AI startups with political family connections before the Q3 recess.",
       "grounded": false,
       "status": "too_early",
-      "note": "No new information was found regarding House Oversight Committee document requests to AI startups."
+      "note": "No new headlines were found to provide information on House Oversight Committee document requests."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "Staff turnover rates among senior engineering leads at the top five US tech firms will increase by at least 15% over the next four quarters.",
       "grounded": false,
       "status": "too_early",
-      "note": "The fresh headlines discuss broad workforce trends and AI adoption, but provide no data on engineering lead turnover at top tech firms."
+      "note": "The fresh headlines discuss general AI workforce trends but provide no specific data on senior engineering lead turnover rates."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "Expect credit rating agencies to downgrade Oracle's debt outlook from stable to negative before year-end.",
       "grounded": false,
       "status": "too_early",
-      "note": "While reports note scrutiny over Oracle's debt load, none confirm that credit rating agencies have formally revised its debt outlook to negative."
+      "note": "Headlines mention scrutiny over Oracle's investment-grade rating, but none confirm an official credit rating outlook downgrade to negative."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "The MSCI Asia Pacific Index will give back its pre-central-bank gains within three trading sessions following the US Federal Reserve's rate decision.",
       "grounded": false,
       "status": "too_early",
-      "note": "Fresh headlines show markets are still awaiting the Federal Reserve's rate announcement, meaning post-decision index performance cannot yet be assessed."
+      "note": "Headlines indicate markets are still in the runup to the Fed's rate decision, making it too early to measure the three trading sessions following the announcement."
     },
     {
       "section": "markets",
