@@ -8,7 +8,7 @@
       "prediction": "At least one federal district court will issue a preliminary injunction against state enforcement attempts before Q3 2025.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "None of the fresh headlines provide information about federal district court injunctions regarding state AI lawsuits."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Anthropic will submit a formal policy framework recommending mandatory federal compute licensing within ninety days.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No new headlines were found to confirm or contradict whether Anthropic submitted a compute licensing policy framework."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Ohio utility regulators will mandate a separate, significantly higher commercial rate tariff specifically for data centers drawing over 100 megawatts before year-end.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "While headlines discuss data center utility tariffs generally, none report a specific tariff mandate enacted by Ohio regulators."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "At least two prominent defense tech startups valued above $500 million will execute structured fire sales or recapitalizations before the end of Q4.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No new headlines were found concerning fire sales or recapitalizations of defense tech startups."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "Semiconductor sector breadth will narrow again, with the Philadelphia Semiconductor Index failing to sustain a 5% gain above its 50-day moving average over the next 30 days.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "Although headlines report a 5.9% rise in the semiconductor index (SOX), there is not enough data across the 30-day window to determine whether it sustained gains above its 50-day moving average."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Heavily shorted policy-sensitive small-cap baskets will underperform the S&P 500 index by at least 400 basis points over the next three months.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No fresh headlines were found tracking the performance of heavily shorted policy-sensitive small-cap baskets against the S&P 500."
     },
     {
       "section": "markets",
