@@ -6,42 +6,54 @@
       "headline": "Four States Sue AI Giants Over Ultrahazardous Technology",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
       "prediction": "At least one federal district court will issue a preliminary injunction against state enforcement attempts before Q3 2025.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
       "headline": "Anthropic Chief Warns AI Technology Is Dangerously Unpredictable",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
       "prediction": "Anthropic will submit a formal policy framework recommending mandatory federal compute licensing within ninety days.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
       "headline": "AI Power Demands Strain Local Electric Grids in Ohio",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWkY2VklKYkc2WWh2a0xibzE3LVJZN0JQNUU2YzVDNWRaS2wwWHl1dEczX01HSVdYc2ZpSG9RN3BWa09xY3JZakNJWHBodjUxQXRPRzZqZmZOdUtLV1pLZEpiTTZkbVdfblVmU1hDTktKRXFxTWpqaW9QRC1Lc3FFRUNZUWpObUZpWnNtYm5NZmRmck5YTTk3LVFVdFF6M2J5aEpZb01mTjJaSURmbU5Cc3NMQjVIR3RGMGItd1M5UFNEdGItZmRRQ2U0VnZjS3dmNzRBTzhkXy04Y0ZTVGVZOU9WX05hWF9V?oc=5",
       "prediction": "Ohio utility regulators will mandate a separate, significantly higher commercial rate tariff specifically for data centers drawing over 100 megawatts before year-end.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
       "headline": "Defense Tech Startups Brace for Tightening Venture Funding",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOExBTXpMOGtORFRyeG4xN1Q4ZVQ0QXRsYkhwdG1oVlgtMXVjQXIwbTdBMU9jZEtkaWFYVnItZlI5cjR3S0ExeVhSYmQ2Y3RhWklFRnNRM3MtUV9mT2huYXl2X0V4N0VfZE9PN0RzeWVWSklEYk50bl9fUWhmb0JTZGo0VVJCWEI0YTFpUE5aWlpjN2J4?oc=5",
       "prediction": "At least two prominent defense tech startups valued above $500 million will execute structured fire sales or recapitalizations before the end of Q4.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
       "headline": "Tech Stock Rally Sparked by Chipmaker Gains Rescues Markets",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5",
       "prediction": "Semiconductor sector breadth will narrow again, with the Philadelphia Semiconductor Index failing to sustain a 5% gain above its 50-day moving average over the next 30 days.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
       "headline": "Political Stock Bets Suffer Heavy Losses After High Hopes",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHoyazQyUWlzUV9YbU9jNXdqOENTWkpoOEVucFhEUEo0MDloMUVCWFFhVm1weTdvaVNDc3FyUTJ6NkJwN29kdEFla3JZcnlsemZjYVc4Sk04U1RzQkNLbGlTQ21LczNCYWRieHZreGxZa3c5RzF4TXg2a3JNVThxbFVsUzdqMWI4NXYwWU1PUFRGZzZCYXdtSHgxbmhDY2R5RUE?oc=5",
       "prediction": "Heavily shorted policy-sensitive small-cap baskets will underperform the S&P 500 index by at least 400 basis points over the next three months.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
