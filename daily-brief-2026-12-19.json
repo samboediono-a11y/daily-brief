@@ -8,7 +8,7 @@
       "prediction": "At least one federal district judge will issue a preliminary injunction staying these state enforcement actions before Q3, citing federal regulatory preemption.",
       "grounded": false,
       "status": "too_early",
-      "note": "The fresh headlines cover unrelated legal matters like Clean Air Act waivers and mortgage banking, with no updates on federal injunctions regarding state AI liability laws."
+      "note": "None of the fresh headlines mention state lawsuits against AI labs or any federal preliminary injunction staying them."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Google will announce a formal restructuring of its internal AI safety review board with veto oversight over autonomous agent APIs within 60 days to stem talent attrition.",
       "grounded": false,
       "status": "too_early",
-      "note": "No new headlines were found concerning Google's internal AI safety review board or governance structure."
+      "note": "No new headlines were found to verify whether Google restructured its internal AI safety review board."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "The Commerce Department's Bureau of Industry and Security will formalize tighter wafer-level interconnect caps within 90 days despite coordinated lobbying from semiconductor CEOs.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh reporting was found regarding Bureau of Industry and Security export controls or wafer-level interconnect caps."
+      "note": "No new headlines were found regarding BIS action or tighter wafer-level interconnect caps."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "At least two hyperscalers will guide full-year 2026 infrastructure CapEx up by double digits in their upcoming quarterly earnings calls while simultaneously reducing total headcount targets.",
       "grounded": false,
       "status": "too_early",
-      "note": "Although Big Tech earnings are mentioned in the headlines, there is no specific data confirming double-digit CapEx increases alongside headcount reductions across two hyperscalers."
+      "note": "The provided earnings headlines do not contain specific details confirming double-digit CapEx guidance paired with simultaneous headcount reductions across two hyperscalers."
     },
     {
       "section": "markets",
@@ -43,8 +43,8 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkM0M1ZsQUVVanRybHpXR2ZHckMyOEtRVDVfZFBxRGFQY0pMMnVjUUh0OVZMMldhQU95QU5fXzVNMUxzdTJRcEhpaVUtbElqUjdWLTRkS3ZqUHBIWkJIbEhTSjBrV09WZFozQkkxRUNXRm9oN0RwM2t0MVZ4YTRWSU1NdHdlcm1yb2trTU1iZkZxcld1alhBY2VqTERPUk9Qdmd6YS1MV0FPWHpFa05yY0E1bjNEVGRYcWM4UzQtTUE?oc=5",
       "prediction": "Anthropic will price its public debut at a double-digit premium over its latest private valuation, driven by anchor commitments from enterprise cloud partners before mid-year.",
       "grounded": true,
-      "status": "too_early",
-      "note": "Fresh headlines discuss an upcoming Anthropic IPO and valuation debates, but do not confirm a finalized public debut pricing above its prior private valuation."
+      "status": "missed",
+      "note": "Rather than pricing at a double-digit premium over $2 trillion before mid-year, Anthropic faced pushback over a lower $1.5 trillion IPO valuation in November 2026."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "The S&P 500 will test its prior cyclical highs within the next four weeks before hitting heavy institutional resistance at technical trendline ceilings.",
       "grounded": true,
       "status": "too_early",
-      "note": "No fresh market headlines were provided to track the S&P 500's performance against its cyclical highs."
+      "note": "No new headlines were found to assess whether the S&P 500 tested its prior cyclical highs within the four-week timeframe."
     },
     {
       "section": "markets",
