@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Weekly Rewind — Week of 2026-12-20</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0B0E11">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0B0E11;
+    --bg-raised:#12161B;
+    --card:#161B21;
+    --card-hi:#1B2129;
+    --line:#252C35;
+    --text:#EDF0F2;
+    --text-dim:#8F98A3;
+    --text-faint:#5B6470;
+    --teal:#2DD4BF;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(ellipse 900px 400px at 50% -80px, rgba(45,212,191,0.10), transparent 70%),
+      var(--bg);
+    color:var(--text);
+    font-family:'Inter',system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{ color:inherit; text-decoration:none; }
+
+  .tabs-wrap{
+    background:var(--bg-raised);
+    border-bottom:1px solid var(--line);
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+  .tabs-wrap::-webkit-scrollbar{ height:0; }
+  .tabs{
+    display:flex;
+    max-width:820px;
+    margin:0 auto;
+    padding:8px 20px 0;
+    gap:4px;
+  }
+  .tab{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    font-weight:500;
+    letter-spacing:0.03em;
+    color:var(--text-faint);
+    padding:9px 14px;
+    border-radius:8px 8px 0 0;
+    white-space:nowrap;
+    flex-shrink:0;
+    border:1px solid transparent;
+    border-bottom:none;
+  }
+  .tab.active{ color:var(--teal); background:var(--bg); border-color:var(--line); }
+
+  header{
+    max-width:820px;
+    margin:0 auto;
+    padding:38px 20px 26px;
+  }
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--text-faint);
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:16px;
+  }
+  h1.masthead{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:38px;
+    line-height:1.05;
+    margin:0 0 12px;
+    letter-spacing:-0.01em;
+    background:linear-gradient(180deg, #FFFFFF 0%, #C9D0D6 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .dateline{ font-size:13.5px; color:var(--text-dim); }
+  .back-link{
+    display:inline-block;
+    margin-top:16px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    color:var(--teal);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:6px 12px;
+  }
+
+  main{ max-width:820px; margin:0 auto; padding:10px 20px 60px; }
+
+  .theme-card{
+    background:linear-gradient(180deg, var(--card-hi), var(--card));
+    border:1px solid var(--line);
+    border-left:3px solid var(--teal);
+    border-radius:10px;
+    padding:22px 24px;
+    margin-bottom:18px;
+    box-shadow:0 10px 28px -18px rgba(0,0,0,0.6);
+  }
+  .theme-title{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:600;
+    font-size:21px;
+    margin:0 0 12px;
+    color:var(--text);
+  }
+  .theme-synth{
+    font-size:14.5px;
+    line-height:1.65;
+    color:#C7CDD3;
+    margin:0 0 14px;
+  }
+  .theme-watch{
+    padding-top:12px;
+    border-top:1px dashed var(--line);
+    font-size:13.5px;
+    color:#D3D9DE;
+    margin:0;
+  }
+  .watch-label{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:600;
+    font-size:11px;
+    color:var(--teal);
+  }
+  .themes-empty{
+    font-size:13.5px;
+    color:var(--text-faint);
+    padding:20px 0;
+  }
+
+  footer{
+    max-width:820px;
+    margin:0 auto;
+    padding:30px 20px 60px;
+    border-top:1px solid var(--line);
+  }
+  footer p{ font-size:12.5px; line-height:1.6; color:var(--text-faint); margin:0; }
+
+  @media (max-width:600px){
+    h1.masthead{ font-size:29px; }
+    .theme-title{ font-size:18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="tabs-wrap">
+  <!-- WEEK_TABS_START -->
+  <div class="tabs">
+    <a class="tab active" href="weekly-2026-12-20.html">Week of 2026-12-20</a>
+    <a class="tab" href="weekly-2026-12-13.html">Week of 2026-12-13</a>
+    <a class="tab" href="weekly-2026-12-06.html">Week of 2026-12-06</a>
+    <a class="tab" href="weekly-2026-11-29.html">Week of 2026-11-29</a>
+    <a class="tab" href="weekly-2026-11-22.html">Week of 2026-11-22</a>
+    <a class="tab" href="weekly-2026-11-15.html">Week of 2026-11-15</a>
+    <a class="tab" href="weekly-2026-11-08.html">Week of 2026-11-08</a>
+    <a class="tab" href="weekly-2026-11-01.html">Week of 2026-11-01</a>
+    <a class="tab" href="weekly-2026-10-25.html">Week of 2026-10-25</a>
+    <a class="tab" href="weekly-2026-10-18.html">Week of 2026-10-18</a>
+    <a class="tab" href="weekly-2026-10-11.html">Week of 2026-10-11</a>
+    <a class="tab" href="weekly-2026-10-04.html">Week of 2026-10-04</a>
+    <a class="tab" href="weekly-2026-09-27.html">Week of 2026-09-27</a>
+    <a class="tab" href="weekly-2026-09-20.html">Week of 2026-09-20</a>
+    <a class="tab" href="weekly-2026-09-13.html">Week of 2026-09-13</a>
+    <a class="tab" href="weekly-2026-09-06.html">Week of 2026-09-06</a>
+    <a class="tab" href="weekly-2026-08-30.html">Week of 2026-08-30</a>
+    <a class="tab" href="weekly-2026-08-23.html">Week of 2026-08-23</a>
+    <a class="tab" href="weekly-2026-08-16.html">Week of 2026-08-16</a>
+    <a class="tab" href="weekly-2026-08-09.html">Week of 2026-08-09</a>
+    <a class="tab" href="weekly-2026-08-02.html">Week of 2026-08-02</a>
+  </div>
+  <!-- WEEK_TABS_END -->
+</div>
+
+<header>
+  <div class="eyebrow"><span>Weekly Edition</span><span>Auto-generated</span></div>
+  <h1 class="masthead">The Weekly Rewind</h1>
+  <div class="dateline">Week of 2026-12-20</div>
+  <a class="back-link" href="index.html">&larr; Back to today's Daily Brief</a>
+</header>
+
+<main>
+
+  <article class="theme-card">
+    <h2 class="theme-title">Yen Unwind Squeezes Speculative Risk Assets</h2>
+    <p class="theme-synth">The Bank of Japan's interest rate hike to 1.5% triggered a systematic unwinding of the global yen carry trade, exposing speculative digital assets as macro liquidity sponges rather than safe-haven hedges. With Bitcoin maintaining an extreme -0.90 inverse correlation to the USD/JPY pair, tightening monetary policy in Tokyo directly drained global leverage, causing over $1.2 billion in derivative liquidations as prices broke below $45,000. Institutional macro desks are treating crypto as a high-beta funding proxy, meaning digital assets will face sustained downward pressure as cheap yen liquidity remains permanently offline. The asset class will remain tightly bound to foreign exchange fluctuations until global interest rate differentials stabilize.</p>
+    <p class="theme-watch"><span class="watch-label">Watch next —</span> Bank of Japan policy commentary and key technical support levels for USD/JPY.</p>
+  </article>
+
+  <article class="theme-card">
+    <h2 class="theme-title">Tech Purges Labor to Fund AI Capex</h2>
+    <p class="theme-synth">Major tech hyperscalers are running an aggressive cannibalization strategy, executing deep white-collar layoffs to redirect operating capital into massive datacenter buildouts, power grids, and accelerator clusters. However, Wall Street is growing increasingly hostile to this cash burn, with major banks tightening loan terms on firms like OpenAI and demanding clear profitability timelines rather than vague capex promises. As physical grid constraints in hubs like Ohio turn power access into the primary capital differentiator, investment is rotating away from enterprise software toward physical electrical equipment providers. Tech margins will continue to contract under crushing depreciation loads until high-cost reasoning models yield measurable productivity revenue.</p>
+    <p class="theme-watch"><span class="watch-label">Watch next —</span> First-quarter hyperscaler capex guidance and debt covenant announcements from leading private AI labs.</p>
+  </article>
+
+  <article class="theme-card">
+    <h2 class="theme-title">AI Safety Pledges Mask Growing Regulatory Moats</h2>
+    <p class="theme-synth">State attorneys general are weaponizing ultrahazardous strict liability doctrines against AI developers, threatening to strip labs of traditional tort defenses and price smaller open-weight hosts out of the market. Simultaneously, frontier incumbents like Microsoft and Amazon are using White House safety pledges to engineer regulatory moats that insulate their commercial dominance. This friction is causing severe internal governance strain, evidenced by high-profile scientist resignations at Google and DeepMind over rushed commercial agentic deployments. Expect compliance overhead and surging legal insurance premiums to force consolidation among hyperscalers while squeezing mid-tier software startups.</p>
+    <p class="theme-watch"><span class="watch-label">Watch next —</span> Formal state court rulings on the classification of AI deployment under strict liability doctrines.</p>
+  </article>
+
+  <article class="theme-card">
+    <h2 class="theme-title">Semiconductor Restrictions Trigger National Security Interventions</h2>
+    <p class="theme-synth">Federal restrictions on advanced semiconductors reached a boiling point as the Senate rushed through midnight chip caps while executive officials covertly intervened in Nvidia's corporate governance. Washington's relentless drive to restrict high-performance silicon exports is backfiring by accelerating domestic supply chain substitution inside China and forcing U.S. designers into costly hardware redesigns. By treating chipmakers as quasi-nationalized strategic assets, federal policymakers have permanently prioritized geopolitical containment over corporate shareholder autonomy. U.S. fabless designers will face persistent top-line margin degradation as foreign rivals secure captive domestic markets across Asia.</p>
+    <p class="theme-watch"><span class="watch-label">Watch next —</span> The U.S. Commerce Department's formal release of updated compute density export rule thresholds.</p>
+  </article>
+
+  <article class="theme-card">
+    <h2 class="theme-title">Indonesia Leverages Critical Minerals Amid Fiscal Cuts</h2>
+    <p class="theme-synth">Jakarta is maneuvering to shield its export economy by dangling a $200 billion rare earths discovery to extract U.S. trade concessions while preserving critical processing ties with China. To defend its sovereign credit rating and stay under legal deficit caps, President Prabowo's administration is advancing a mandatory 30% domestic fuel price hike despite violent unrest in Papua. The government's pragmatic realignment extends to legal reforms that commute death sentences for foreign nationals, smoothing Western trade talks at low domestic political cost. While this multi-track strategy safeguards state fiscal solvency and foreign investment, domestic consumer discretionary spending will suffer sharp structural friction.</p>
+    <p class="theme-watch"><span class="watch-label">Watch next —</span> Official Indonesian cabinet announcements regarding the implementation timeline for the 30% domestic fuel subsidy reduction.</p>
+  </article>
+
+  <article class="theme-card">
+    <h2 class="theme-title">U.S. Demographic Contraction Shrinks Regional Labor Markets</h2>
+    <p class="theme-synth">A historic contraction in U.S. net immigration—marking the first population decline of its kind since the 1930s—is delivering an acute demographic shock across 17 states. Aggressive federal border curbs and enforcement are shrinking municipal tax bases while severely tightening labor availability in agriculture, construction, and hospitality. This structural labor deficit is driving up entry-level wage inflation while simultaneously stalling regional project starts and reducing municipal sales tax receipts. Mid-tier services and regional real estate will absorb the immediate financial damage as elevated operational costs collide with shrinking local consumer bases.</p>
+    <p class="theme-watch"><span class="watch-label">Watch next —</span> State-level tax collection reports and regional agricultural labor cost indices for Q1.</p>
+  </article>
+
+</main>
+
+<footer>
+  <p>Synthesized from the past 7 daily editions using Google's Gemini free API. Same analyst voice as the daily brief, zoomed out to the week's biggest patterns.</p>
+</footer>
+
+</body>
+</html>
