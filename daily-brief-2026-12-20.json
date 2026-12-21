@@ -6,42 +6,54 @@
       "headline": "Tech Giants Align With White House on AI Security Push",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03OTRNYnBzLV9Db0dZejR6YlhJRzB5b0hHb2dsUlNFZlFSVjBfdHhFdU1kRlJuU2RUampHUmNtdllLV1Y1ZzBWdmlnWHppc3Nad2pVWTZNOHdlUkk?oc=5",
       "prediction": "Expect Microsoft and Amazon Web Services to secure combined federal AI safety and cloud infrastructure contracts exceeding $2 billion within six months.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
       "headline": "Washington Clashes Over Stricter AI Chip Export Controls",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmpfbDkyLUJXMjdIWEVzU2pPX0JrdExkZ2JpRk41b05IN2VxZW96SFhzOTJEbmRiZ1FhQ29lQ0ZYcERYeUZleERzbFlDZmhRbEY2WjJLMm16R1A3M2htcDBXSE9ITGlpNmk5LXlZRkZ1UnlGQWNLSUpyVGpLTDhyZVJ3YTQwb3I3Z1huZ0lNYlFqUnM?oc=5",
       "prediction": "Watch for the Commerce Department to issue a revised export rule permitting downgraded foreign-spec silicon shipments within 90 days.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
       "headline": "Microsoft Pushes Industry Toward Quantum-Proof Cybersecurity Standards",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0FzQlBSTUltR1N1dXFLLTVFNVpaWnNTMmdpYi05Ung1MHA4SEtOai1LOFpOUlNWTnlQNlI0VzB6ejdCYTQ0V0hTTnRFX2RWMmdzWVVLbkR2RE1zQzJtaVJLOC1NcXJBU3RkbzdHMnpaQTVOV3gxcWU5WjZxSVdXVXNsLUQzUHVNNGJOc09jOTV3OHRzNFRfcA?oc=5",
       "prediction": "NIST will finalize its recommended post-quantum standards within three months, triggering a mandatory security audit wave across Fortune 500 IT budgets.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
       "headline": "DeepMind Researcher Resigns Over Unchecked AI Commercialization Risks",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1B5M1BKQzJVZjdPYnJwT3NqX2R6Ty0zRVM3TnRnZ2NzT1BpdTZDb29oU0JzRlJaTkxHWHpoRi1FdWpFMDYyT1hoanN0Qk9TRkVBWVdKNERnUGI5Q0hRUVg4Y2dTTFBKVnRKenlyX290NE1ucHlWc1czT0ZyTUkxVXNyRWRGNnA1VXBFbmVDRVNBRXF6QmtYOU9kcGQ0Q01XSXZUdFlyX2F5cmluY3Y5RURHTmk5S19HSVhsdA?oc=5",
       "prediction": "Google will announce its next flagship Gemini model release within 60 days, demonstrating unhampered deployment momentum despite internal staff departures.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
       "headline": "Wall Street Chinese Stock Bets Implode After Steep Selloff",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
       "prediction": "Global fund allocations to mainland Chinese equities will drop to a multi-year low in the next quarterly EPFR capital flow report.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
       "headline": "U.S. Stocks Snap Losses With Broad 600-Point Rebound",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
       "prediction": "The Dow Jones Industrial Average will retest its recent low within 15 trading days as rally volume fades.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
