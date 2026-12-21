@@ -8,7 +8,7 @@
       "prediction": "Expect Microsoft and Amazon Web Services to secure combined federal AI safety and cloud infrastructure contracts exceeding $2 billion within six months.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "While fresh headlines cover Microsoft's revenue and general AI market standing, none mention federal AI safety or cloud infrastructure contract awards."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Watch for the Commerce Department to issue a revised export rule permitting downgraded foreign-spec silicon shipments within 90 days.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No new headlines were found regarding Commerce Department export rule revisions for AI chips."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "NIST will finalize its recommended post-quantum standards within three months, triggering a mandatory security audit wave across Fortune 500 IT budgets.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No new headlines were found regarding NIST post-quantum standards or corporate IT security audits."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "Google will announce its next flagship Gemini model release within 60 days, demonstrating unhampered deployment momentum despite internal staff departures.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No fresh reports were found concerning Google's next flagship Gemini model release."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "Global fund allocations to mainland Chinese equities will drop to a multi-year low in the next quarterly EPFR capital flow report.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No fresh headlines were found regarding EPFR capital flow reports or global allocations to Chinese equities."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "The Dow Jones Industrial Average will retest its recent low within 15 trading days as rally volume fades.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "Although headlines mention a bounce in the Dow, they provide insufficient price data to confirm whether recent lows were retested."
     },
     {
       "section": "markets",
