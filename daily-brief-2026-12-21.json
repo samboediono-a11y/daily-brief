@@ -6,42 +6,54 @@
       "headline": "Top Google AI researcher quits, warning of catastrophic safety risks",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
       "prediction": "Expect at least two major enterprise AI customers to publicly pause deployment of unverified frontier models within the next six months.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The fresh headline discusses AI safety warnings broadly but provides no information regarding enterprise customers pausing frontier model deployments."
     },
     {
       "section": "tech",
       "headline": "Slowing returns spark doubts over massive US AI infrastructure spending",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHkwMVd0SlJpZlNJNmZma0xKdG53S0duaFJmbldJcXFfVWxZSWlHVGdWVElqQ09tOXR6UVl5WFdhUnN6QXBBWUlENzJwNXdRTW5Gb3M3eE5Gc3I4VHhTMWJJZ1d1YVZUa19Ja2Y1QVdmYThtWmFsVlNtMHhyT19CMS1qTURNaEdoN2t0S0xWMDN0ZVQwcTJPZGU5YXNSd1pfaTdRdThMZEw5bW9M?oc=5",
       "prediction": "Nvidia will trade down at least 15% following its next quarterly earnings report as hyperscaler capex guidance moderates.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "None of the fresh headlines report Nvidia's post-earnings stock movement or hyperscaler capex updates."
     },
     {
       "section": "tech",
       "headline": "Tech companies keep slashing jobs despite high profit margins",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVXNQT0NlVHdybUxuTURyN1puQ1NCRklrdjVfVzFZQVhNbnZaVDdGdllfZVc3N1Q1bmRuYlN6REw1ZG9ad0FnUlJQakNwQkd4Vm81RW9VdTlkODZEUFc2Yk4yRWYwQ3RsLXJxd19wZTVNdjRtMWFOR2NBYWR1Y1haclRXOWpzQWpOYXF4YXkwd1hZaXhucWdkOFRXM25XX2lLT0hUN1JsOVN0YkZHaGZBeFFiemFMemdKVTZoWl8zT21ScUJ0WV9yd01qdjFtNDBBc0ZCSFBEMFA5UjRESWFnR3Ntc1Jtbkl1cXdlNFl0TzR3dndSLXlJZWlndmtxcVU?oc=5",
       "prediction": "Microsoft's operating margin will expand by at least 150 basis points over the next two fiscal quarters despite elevated AI spending.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "While Citi adjusted Microsoft's price target amid AI spending concerns, the headlines provide no data on its operating margin trajectory over the two quarters."
     },
     {
       "section": "tech",
       "headline": "Tech industry splits over how aggressively government should regulate AI",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1eUQ2VDQ3MVptQ1ZvSkhyb2ZLajE5Ym1LSldwYVUyeXRGYmFxWTNTNUhuUW9iMTVoYkxENzRTejB4R3pTT1ZiNVRpc3VyVWNRbTl1U2RQQUxrTW8?oc=5",
       "prediction": "Congress will fail to pass comprehensive federal AI safety legislation before the midterm elections, leaving state-level mandates to fragment the regulatory landscape.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Headlines indicate the US Senate is still weighing federal AI legislation, meaning it is too early to determine whether Congress fails to pass comprehensive reform before the midterms."
     },
     {
       "section": "markets",
       "headline": "Anthropic stock drops four percent after joining the Nasdaq index",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc?oc=5",
       "prediction": "Anthropic stock will stabilize and retest its peak valuation level within 45 days as passive index inflow flows normalize.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No fresh headlines were found to evaluate whether Anthropic stock stabilized and retested its peak valuation."
     },
     {
       "section": "markets",
       "headline": "Capital One makes a billion-dollar move to remake auto sales",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVk5KWVFSd0lkZ0tmeW1scHpNUmhmbi1tXzdXZHFLNkllaE1XVmFKLXl3aFBQUVVuUEJUa09MUUo1NjhYR3hVaTlsRnlDNExjUVo1SDh6MUdDVGJTbFRoMGNZVXB2aWpGRmhaR0pXcmFkZXhZamJPeUpqem1XZktrWGxhQWI4ZGFHaV9wZS1GVGhRVmhGTktTQ0tKQTRteDIxWnR6QlRtWWo3STRDMWY1RFB5QUp0djg5aVBLNXhvRXRVdW92WjByYTc4YmtJNnpWWkE?oc=5",
       "prediction": "Capital One's auto financing market share will expand by over 200 basis points within four quarters of deal closing.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "The fresh headlines only report Capital One's announced acquisition of Cars.com, meaning four quarters have not yet elapsed to measure market share expansion."
     },
     {
       "section": "markets",
