@@ -8,7 +8,7 @@
       "prediction": "Expect at least two major enterprise AI customers to publicly pause deployment of unverified frontier models within the next six months.",
       "grounded": true,
       "status": "too_early",
-      "note": "The fresh headline discusses AI safety warnings broadly but provides no information regarding enterprise customers pausing frontier model deployments."
+      "note": "The fresh headline discusses AI takeover warnings in general, with no reported evidence of enterprise customers pausing frontier model deployments."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Nvidia will trade down at least 15% following its next quarterly earnings report as hyperscaler capex guidance moderates.",
       "grounded": true,
       "status": "too_early",
-      "note": "None of the fresh headlines report Nvidia's post-earnings stock movement or hyperscaler capex updates."
+      "note": "None of the fresh headlines report Nvidia's subsequent quarterly earnings results or a 15% stock decline."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Microsoft's operating margin will expand by at least 150 basis points over the next two fiscal quarters despite elevated AI spending.",
       "grounded": true,
       "status": "too_early",
-      "note": "While Citi adjusted Microsoft's price target amid AI spending concerns, the headlines provide no data on its operating margin trajectory over the two quarters."
+      "note": "While Citi trimmed Microsoft's price target over near-term AI concerns, no operating margin data for the next two quarters has been reported yet."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "Congress will fail to pass comprehensive federal AI safety legislation before the midterm elections, leaving state-level mandates to fragment the regulatory landscape.",
       "grounded": true,
       "status": "too_early",
-      "note": "Headlines indicate the US Senate is still weighing federal AI legislation, meaning it is too early to determine whether Congress fails to pass comprehensive reform before the midterms."
+      "note": "The Senate is reported to be actively weighing federal AI legislation, making it too early to call whether comprehensive legislation will fail before the midterms."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "Anthropic stock will stabilize and retest its peak valuation level within 45 days as passive index inflow flows normalize.",
       "grounded": true,
       "status": "too_early",
-      "note": "No fresh headlines were found to evaluate whether Anthropic stock stabilized and retested its peak valuation."
+      "note": "No fresh headlines were found to verify whether Anthropic's valuation stabilized and retested peak levels within 45 days."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Capital One's auto financing market share will expand by over 200 basis points within four quarters of deal closing.",
       "grounded": false,
       "status": "too_early",
-      "note": "The fresh headlines only report Capital One's announced acquisition of Cars.com, meaning four quarters have not yet elapsed to measure market share expansion."
+      "note": "Headlines only announce the planned acquisition of Cars.com, so four quarters have not elapsed to measure market share growth."
     },
     {
       "section": "markets",
