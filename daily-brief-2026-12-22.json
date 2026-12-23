@@ -8,7 +8,7 @@
       "prediction": "At least one Big Tech hyperscaler will announce an equity stake or direct joint venture with an independent nuclear or utility operator before the end of Q2 2026.",
       "grounded": true,
       "status": "too_early",
-      "note": "No fresh headlines were found to determine whether a Big Tech hyperscaler has announced an equity stake or joint venture with a utility operator."
+      "note": "No fresh headlines were found to evaluate Big Tech investments or joint ventures with utility or nuclear operators."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "A major enterprise software vendor will formally delay its autonomous customer-facing agent rollout citing safety compliance within the next 90 days.",
       "grounded": true,
       "status": "too_early",
-      "note": "The available headlines highlight enterprise AI use cases and adoption rather than any vendor delaying autonomous agent rollouts over safety compliance."
+      "note": "The fresh headlines discuss general enterprise AI adoption and use cases, with no mention of any vendor delaying autonomous agent rollouts due to safety compliance."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Italy's revenue agency will issue formal tax assessment demands exceeding \u20ac500 million combined against the targeted firms by Q3 2026.",
       "grounded": false,
       "status": "too_early",
-      "note": "No new headlines were found concerning formal tax assessment demands from Italy's revenue agency."
+      "note": "No new headlines were found regarding formal tax assessment demands issued by Italy's revenue agency."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "Meta and Amazon will report record operating margins in their next quarterly earnings prints despite flat-to-negative net headcount growth.",
       "grounded": true,
       "status": "too_early",
-      "note": "The fresh headlines mention general market movements but provide no quarterly operating margin or headcount figures for Meta or Amazon."
+      "note": "Fresh headlines mention general tech stock movements but do not provide earnings prints or operating margin data for Meta and Amazon."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "Nvidia's reported China-specific revenue share will drop below 5% in its next two quarterly reports.",
       "grounded": true,
       "status": "too_early",
-      "note": "While headlines report on Nvidia's Q3 revenue and China impact assessments, they do not specify Nvidia's China-specific revenue percentage."
+      "note": "While headlines reference Nvidia's quarterly revenue and China exposure, they lack specific breakdown data showing whether China-specific revenue share fell below 5%."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Nvidia's 5-year credit default swap (CDS) spreads will widen by at least 15 to 25 basis points over the coming month.",
       "grounded": true,
       "status": "held_up",
-      "note": "Headlines confirm that Nvidia's CDS spread widened following the S&P rating downgrade, showing the prediction is on track."
+      "note": "Fresh headlines explicitly report that Nvidia's CDS spread widened following the S&P rating action, putting the prediction on track."
     },
     {
       "section": "markets",
