@@ -8,7 +8,7 @@
       "prediction": "Expect Nvidia's next quarterly filing to reveal commercial commitments and multi-year supply obligations exceeding $45 billion.",
       "grounded": false,
       "status": "held_up",
-      "note": "Headlines report Nvidia raised its supply commitments to $390 billion, easily surpassing the predicted $45 billion mark."
+      "note": "Fresh reporting indicates Nvidia raised its supply commitments to $390 billion, well exceeding the predicted $45 billion threshold."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Meta and Amazon will both report operating margins expanding by at least 150 basis points year-over-year in their next quarterly earnings prints.",
       "grounded": true,
       "status": "too_early",
-      "note": "Although recent earnings for Amazon and Meta are mentioned, the headlines do not provide specific operating margin figures to verify a 150-basis-point expansion."
+      "note": "While fresh headlines cover Meta and Amazon earnings, they do not provide specific operating margin figures to confirm a 150-basis-point expansion."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Within the next two quarters, at least one top-tier AI foundation model startup will sell a direct equity stake to an electric utility or private energy operator in exchange for dedicated power capacity.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding AI startups trading equity stakes to energy operators for power capacity."
+      "note": "No fresh headlines were found regarding AI startups trading equity stakes for power capacity."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "South Korea's Ministry of Science and ICT will formalize joint fabrication consortia pairing state laboratories with domestic memory chipmakers before the end of Q3 2027.",
       "grounded": false,
       "status": "too_early",
-      "note": "No new information was found regarding South Korea's Ministry of Science and ICT formalizing quantum or memory chip consortia."
+      "note": "No new information was found concerning South Korea formalizing joint fabrication consortia with memory chipmakers."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "The 2-year US Treasury yield will break above 4.75% before the next FOMC rate decision.",
       "grounded": false,
       "status": "too_early",
-      "note": "Headlines note the 10-year Treasury yield crossing 5%, but provide no data on whether the 2-year yield broke above 4.75%."
+      "note": "Headlines report the 10-year yield crossing 5%, but offer no data on whether the 2-year Treasury yield broke above 4.75%."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Brent crude will breach and hold above $95 per barrel within the next 45 days if regional maritime transit through the Strait of Hormuz remains contested.",
       "grounded": false,
       "status": "too_early",
-      "note": "Fresh headlines show Brent crude holding above $90 amid Strait of Hormuz tensions, but do not confirm it breaching and holding above $95."
+      "note": "Tensions in the Strait of Hormuz are noted with Brent crude holding above $90, but there is no evidence yet that it breached and held above $95."
     },
     {
       "section": "markets",

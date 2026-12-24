@@ -1,287 +1,90 @@
 {
   "date": "2026-12-24",
-  "predictions": [
-    {
-      "section": "tech",
-      "headline": "Raw computing power replaces code as tech's most valuable asset",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1OTFwclhBVEdHUHNEQWpDRW8zRFBvWjFvclc1WEFTU0pUdGlCOVYzTFhzQUhHODdRUnJ4cXpNRFVDVW91NWpQWFZrcmd6Zk0zYXdoNkNtdUFLOS1OMzU1aE5jNnJ4LVZUQS1oUWduYnY?oc=5",
-      "prediction": "Expect at least two major SaaS providers to report declining gross margins due to compute infrastructure costs in the upcoming quarterly earnings season.",
-      "grounded": false
-    },
-    {
-      "section": "tech",
-      "headline": "India warns US against restricting foreign technology workers and outsourcing",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ0NGNlR1RFl2NkFTZnFGYnY1RGRKTWtadzU5RUEwbGhLTkdMc1kxVTdrMk54T2hNN2NFNXpuMEQ3RU5hT0NfaHJrdERKUC1OWDJDVjZmSEJ5ZHVIdW9tU0hyVGptWmJPV2ZFWWp4SnZnOHQyYkxpcHpGQkhzVU5mRHhhSFBtd2xtQUR4blRvTjJObE5YbmRJeS1EQ1BZazlUZVp1b1Frc016bHRsblN6S1kzNXd6N2phYnpCN1lHa1VsS25RU0Nj?oc=5",
-      "prediction": "Top Indian IT services firms will report a aggregate 15%+ expansion in domestic GCC headcount within their next two quarterly filings.",
-      "grounded": true
-    },
-    {
-      "section": "tech",
-      "headline": "Major tech firms trim headcount to fund massive hardware upgrades",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
-      "prediction": "Aggregate Big Tech hardware CapEx guidance will increase by over 20% in Q1 2026 earnings reports despite flat total headcount numbers.",
-      "grounded": false
-    },
-    {
-      "section": "tech",
-      "headline": "Tech trade group proposes energy rules to protect data center growth",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHRWamdpQVZVdHFZUXo4TE9xZmFtUkdYMmUzdFYzZlA0S2E1T0Y2bU1QU0kyQTBPcXFoQUdZZEdjT1hHS19CdkdYTkdIVFdkVjZXVUZkLWlrZG9wS1JoT0pUc1E2NTVEYlVwWDVoUzZ6TXFsd1dlV2E5WWd0VWpWNUxqMkNSek5IQVBTYmpvVDBTT1hnWi1FSlhPekY?oc=5",
-      "prediction": "FERC or at least two regional transmission organizations will issue formal new large-load interconnect rules before the end of Q2 2026.",
-      "grounded": true
-    },
-    {
-      "section": "markets",
-      "headline": "Stock markets jump as US and China extend trade ceasefire",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTJWOUt0cWhYbXVxaDhod1pUZ2ViczdEQTh1d19uaDNNeGNyckc2NnVmaUtwRFp5bHFtSUVTdlItVHI2OFRnM2xsZXR0eFVYOEFKRGdWSXN0Z2huV0hqOV9ZMHBGT194MnY4NEVTRThTODdGUXE1c0JVUUw3bzFuNHlPTWg4dkozdnN3MDlYVHF0bFRhMGxTTERmVFdzZGZieVk5YnB3?oc=5",
-      "prediction": "S&P 500 supply-chain-dependent hardware components will outperform regional equity benchmarks by at least 300 basis points over the next 60 days.",
-      "grounded": true
-    },
-    {
-      "section": "markets",
-      "headline": "Stocks hold holiday gains despite sticky November inflation numbers",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTM2Mk5RbExNc1Z2bjY4c1lPT1VQTDhEbWRBSF9HTG9xbGlfaXJKTW9WbmR1Y1VMdGR3ZG4xWnNRVzBOTS1IT2gyd3M3dTZYYm1TNWxOdkoxN251YmdmeENtVFEzZE5XLTU0Z2FmNHVDNGpJVUZxY2w0ZnBjVEhETUdGbExEdndXWUl1cFNaSTdYUlBhMEFNN2JB?oc=5",
-      "prediction": "The Federal Reserve will leave benchmark interest rates unchanged at its upcoming policy meeting, explicitly citing persistent inflation metrics.",
-      "grounded": false
-    },
-    {
-      "section": "markets",
-      "headline": "Luxury resort chains outpace stock market as high spenders splurge",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
-      "prediction": "Top luxury hotel operators will post RevPAR (Revenue Per Available Room) growth exceeding 8% year-over-year in their upcoming quarterly results.",
-      "grounded": false
-    },
-    {
-      "section": "markets",
-      "headline": "Extreme stock swings mark sharp split between market winners and losers",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbGpWQkVvNkxGSHhkT1Z6YnZCMlRHb0QwSDFMNmprQ09qRG1MZ0xGOVluU0lLc19YdWtrUHZMakF1ZDUxOEZ6a2RiZ0Q0c3hzWjc1aEFMVjk5cDF5bkhRRVRveUVhN3E4WWRCdVI1MTM1WnFWb2pwUVp4YUxRcmppU1BSNkFHUEtVUDdJM1F3SnFVRHZiWWR6WEVYWVg3MHBWZ0tzOGNBZkc2SERSQ1RmRlZKcEhCdG9XUFRWM3MtZ1JBZ2Zlb2Y3SENveXVSSEt4cTZ2akw2dVZ6TjlUR3FxcE9iLWozUFVjSk5QcXhLZUVLSkkxcmdYNFZ1dHI?oc=5",
-      "prediction": "The performance spread between the top and bottom quintile performers in the Russell 1000 index will hit a 3-year high by the end of Q1 2026.",
-      "grounded": false
-    },
-    {
-      "section": "us_news",
-      "headline": "Severe holiday storm grounds flights and snarls highway traffic",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
-      "prediction": "Major US legacy airlines will cite a 150-250 basis point drag on Q4 passenger yield during January earnings calls.",
-      "grounded": false
-    },
-    {
-      "section": "us_news",
-      "headline": "Ukraine and Russia exchange accusations over broken Christmas ceasefire",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRk5zRmcwWUMxNG9aWC10aGY3ZzVGcFFPYWhmOThhdWJPSG1uaTRNZzByMXRLQWFXNXNNcnpJUWRueW9qVFpvSHVSaU5PbUc2eEt3TkdPcjR3M1dXX1RkRHJJcFhPTnN2WG9reVZTUEhxMFBmQlJueXZ4QlRNQ1hwSmV2YTBhNGpy?oc=5",
-      "prediction": "NATO member defense procurement announcements will register a sustained uptick in multi-year artillery contracts over the next 45 days.",
-      "grounded": true
-    },
-    {
-      "section": "us_news",
-      "headline": "Dutch court halts Meta smart glass sales over user privacy violations",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
-      "prediction": "Meta will submit a formal hardware compliance plan to the Dutch privacy authority within 60 days to reinstate retail distribution.",
-      "grounded": true
-    },
-    {
-      "section": "us_news",
-      "headline": "Trump reshuffles Middle East team to address Gaza conflict strategy",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUQtWndXcG5kRjJRdnVpSy1SLS1Mcm9wVWFQcEYxb3ZDWGVhRkVZTmtGOVdIekROVWFqTnNLS3FfemFRSmV4NVNzU2NPQjc1Y0FNY2tjMWVEV3pEZm1FS3dHN3FMeFJ2M0tORWNLNlphLXhuLWkteURRdjFXWDBodDBJLXNSYjZ5NnFjN3FvMjlsUHNVYjNHRjFsRHZWNlZSdUMxcFQwTXloX2x5SDk4RThyV3JyaUFLckd6S1h0M0VsZ3E3SUHSAcsBQVVfeXFMUGJXd1VMVmxXR1BxQmVzWHY4azd6LWlTTGNNUVd1WlpnQnl2bW83a3Q2dGlIWHQzU2stUFhZeldoVVFhOWdWd2pFbGJ0elBvUzIzT09Dc1Rrc1hQZnVkdURpc1ZMNVFYbjdaNjZqQks4X0R3aVNBU044dkxWdFpmRlNFNFdTd2tkLUZxM25MeXZtQ3NQZkV5TFBNOXQ5dlFZOWxRTm9KRHVYdXVwd3Q2LWtlcFpqSGpIcjgxeUlwcnF4emd2MThIb3B6SEE?oc=5",
-      "prediction": "Brent crude futures will add a $3-$5 per barrel risk premium prior to the incoming US presidential inauguration.",
-      "grounded": false
-    },
-    {
-      "section": "indonesia",
-      "headline": "President Prabowo considers cutting consumer subsidies ahead of major holidays",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSHptTmQyZ3lGbjNSVFZGYmpvdXQ0dEJHTWdnS1BScFEza3RkS0hZT2JRWUUyREFoaGU0dWFUWGVmRU12eTl5Vy0xRUZ0QjZzNnRqcXRWdklkNlJZQXhoYjVXV09ta2p1SFJId19xa0J3cUtJY3dpZlBKdTQxakZtUFFIa1lHNi1KWnU3TzNLQURKMzc2NldiXzk3dlpEeXItdHBRSk5HTXpLb2Ytd0VIT3pLaVpmNk40eFNxdXRzRW11WTFOQ21FUURDRm1LZ9IBzgFBVV95cUxNR19lbkNWMFpCWWZaTmVsQURrRHc5WnhVcTNBMngtdjVheU5DZUZDZnF3b2ZUOEJPU2pGYTBhWDNwUWxnSHpseGFhZFdjQVRfdjEyMVRyVnRPSHg1eTRDVTZuTnV5UDh2c3BoNElHMXJFVlVERHV2YmVqeW9xN0FhVGVzMWt2TnoxQW9MeDVPbnE4bkYtdi16aEtwczlycXNON2dpMUVJTnZ4Y0N5WHF6OUFPN3pueDgxZWFIRWRrQWczeFZQTVFweW5tTVpqdw?oc=5",
-      "prediction": "Bank Indonesia will hold its key policy rate steady at the next monetary meeting to curb expected inflationary pressure from subsidy cuts.",
-      "grounded": false
-    },
-    {
-      "section": "indonesia",
-      "headline": "Indonesian government reclaims millions of forest hectares from private operators",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkdIa2t6TU0wQ1Ywb1lFZjNpVmZiZlE0Wms0LVJPWDVlYkJXUS1HNUVJc2p5MUY3aE52NE5VWlJnZWtDT0s2ZVMtS0Q3eHRYTHhscWhWVTJ2aFc4d2VweTRubjd6djA5T0NtdjhzYVB3R3B1QXl0M2dRSzVidGQ1RzdvcjRqM0o5T1IwWEVfb3ZhVzVvU2sxbHBxTGJGRE9UUm9UTGlEU2VoNGFEVDB4Wg?oc=5",
-      "prediction": "The Ministry of Environment and Forestry will issue updated concession auction guidelines prioritizing state-owned entities within 90 days.",
-      "grounded": false
-    },
-    {
-      "section": "indonesia",
-      "headline": "Indonesia reserves major project land rights strictly for state companies",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVktxZkdxeEY1SWlFbTRsVWJkZ2VXOFh5aTkzOTFNdHFoUWJPaUM4N3d2MzlDaHBsOEU0S3pBU3N5NUJjWTBNS1M3MjZELWg5UFZfaUFUa3kycllqX0dGYm1sekFQWjdBbVNzS29kSlUySUxJMnlmblJUMjRsQjdWZTNTNk5lY3F1SDI4RGNWT0tRYlFrd3RlU0ZxampVSDVL?oc=5",
-      "prediction": "Private sector capital expenditure in Indonesian strategic infrastructure will record a year-over-year decline of at least 20% in fiscal year 2026.",
-      "grounded": false
-    },
-    {
-      "section": "indonesia",
-      "headline": "Indonesia loses nearly five million middle-class citizens to rising inflation",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1lpM254ZUlXVGZNT2RYYnhSa2tpM19uVlJqNS00ZWROR0ZoT2JZWjdqZHY2U0gtYl9fNkVRVDhFMEw5R0RueTdpUUI4NnFhUU1OeTI0WVhad0JranFEQk12bDBXSTJiTGpYekVDSnVZd3F3MUR4ZFhDU3dDVGYtM1NRaWdpcUtWcjBGQ0xwaXl4Y0pqUVM4dHRwQlp6aVBobmM1ZkJxMVYxVTA?oc=5",
-      "prediction": "Indonesia's domestic retail sales growth index for Q1 2026 will print below 2.5%, underperforming consensus estimates.",
-      "grounded": false
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Bitcoin drops sharply as strong dollar triggers massive exchange sell-offs",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbmN2SHc5R3NaLW95Rkw4bzdvbzA5NldfS0ZDTFlES0hYZjAwVlBXS2t1bk5ocDJfZjlkS0NmTWFqUjdVWFVmYThReUxyWmFueEU5RXQ4NXZoRGxXS3N1UVc4enJueVdwdlZYc2xSQmtsVnNaZTJWWExFU0s5c1N1YjhJMkpIOGtxSmlQbEpveU44OWxSWUtJVC11R09KQlB4TktFd296RE5RODdicENOemhtZU5YLWxmdWhxc0RZZmt3Y24tN1ZES05vSFM5elVsVGYyNjRkUC00cTg?oc=5",
-      "prediction": "Bitcoin will test secondary support near $65,000 before leverage metrics fully stabilize across major crypto derivatives exchanges over the next 30 days.",
-      "grounded": true
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Surging real interest rates pull capital from both crypto and gold",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpseEFwZVVJNExHTzVwMTc5Sk1tRm5LUHNsRXFMUXpZelRqMHFSQTZ6SmgwbXNmTUR4bmp6VVctZFphMVl0NmdaSTlWN21odXhfQy1fZ1czeHp5RC1iak5sallNUnVXOFJCbExuZUVfZ1FhaUFzeUZzTGhnV1dXODJHdjY2Rkw0YzRwcTBycWZQX1dsbElWNmM0SFlJZnFkYzFSNkItcmV0Zw?oc=5",
-      "prediction": "Gold ETF products will log sustained net weekly outflows for at least three consecutive weeks as real yields remain elevated.",
-      "grounded": false
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Bitcoin price movements tie closely to Japanese yen currency swings",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5",
-      "prediction": "Any single-day intraday strengthening of the yen past 1% against the dollar will trigger a minimum 3% drop in Bitcoin within 12 hours over the coming quarter.",
-      "grounded": false
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Early Bitcoin wallet transfers $900 million without selling to exchanges",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUEyUkxTUHBQZ1RSY1JMMzM5QVZrTEoxUHY4aGN0U3QxV1dYTnNfUy1td1laa21KbGhuS1NzVlN3ZlQyR3JqUVhjLXJxWHg3OThkWnZwVER0ZEhBdHZmWDduOGpwMV9Ic2xzV1NxRWlyYkVNTUFMR2l2cjBmMXgxZHdqeUF1UGx5czFMR3VtRGUtSHpDNGtPdTRhUV8zVjdDUGpUOHBFbGlRVWY3ekFEWG5mWWJoSkM0d1c4?oc=5",
-      "prediction": "On-chain analytics will confirm zero net exchange inflows from these specific target addresses over the next 30 days.",
-      "grounded": false
-    }
-  ],
+  "predictions": [],
   "stories": [
     {
-      "section": "tech",
-      "headline": "Raw computing power replaces code as tech's most valuable asset",
-      "summary": "Tech companies increasingly treat raw processing capability as a scarce physical commodity rather than just software infrastructure. High demand for artificial intelligence capabilities has turned data center access into a key bottleneck.",
-      "view": "Raw compute capacity has officially superseded software code as the core economic moat in technology. Hyperscalers and data center operators win immense pricing power, while independent software vendors face margin compression as infrastructure bottlenecks dictate market delivery.",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1OTFwclhBVEdHUHNEQWpDRW8zRFBvWjFvclc1WEFTU0pUdGlCOVYzTFhzQUhHODdRUnJ4cXpNRFVDVW91NWpQWFZrcmd6Zk0zYXdoNkNtdUFLOS1OMzU1aE5jNnJ4LVZUQS1oUWduYnY?oc=5"
-    },
-    {
-      "section": "tech",
-      "headline": "India warns US against restricting foreign technology workers and outsourcing",
-      "summary": "India's primary technology trade body urged Washington to consider the cost benefits of global tech talent before enacting tighter outsourcing rules. The organization warned that restricting offshore work would hurt American corporate efficiency.",
-      "view": "US restrictions on H-1B visas and offshore tech labor will drive up software development costs for American enterprises while squeezing revenue for Indian IT exporters like TCS and Infosys. To circumvent domestic labor shortages, US firms will accelerate direct investments into Indian-based Global Capability Centers (GCCs) rather than relying on US-bound worker visas.",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ0NGNlR1RFl2NkFTZnFGYnY1RGRKTWtadzU5RUEwbGhLTkdMc1kxVTdrMk54T2hNN2NFNXpuMEQ3RU5hT0NfaHJrdERKUC1OWDJDVjZmSEJ5ZHVIdW9tU0hyVGptWmJPV2ZFWWp4SnZnOHQyYkxpcHpGQkhzVU5mRHhhSFBtd2xtQUR4blRvTjJObE5YbmRJeS1EQ1BZazlUZVp1b1Frc016bHRsblN6S1kzNXd6N2phYnpCN1lHa1VsS25RU0Nj?oc=5"
-    },
-    {
-      "section": "tech",
-      "headline": "Major tech firms trim headcount to fund massive hardware upgrades",
-      "summary": "Leading technology companies continued laying off non-core personnel throughout 2026 to free up capital for hardware investments. Companies are redirecting payroll savings directly into buying advanced processors and building infrastructure.",
-      "view": "Big Tech is aggressively reallocating capital from non-core labor to hardware, treating non-AI payroll as pure inefficiency. Semiconductor foundries and high-bandwidth memory suppliers win guaranteed structural demand, while non-technical software personnel face persistent headcount reductions.",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5"
-    },
-    {
-      "section": "tech",
-      "headline": "Tech trade group proposes energy rules to protect data center growth",
-      "summary": "A prominent tech industry council launched voluntary commitments to curb the environmental and electrical strain of massive data centers. The initiative aims to address mounting public concern over rising power bills and water usage.",
-      "view": "Tech industry self-regulation proposals are a defensive maneuver against mounting state utility interventions and FERC grid allocation mandates. Hyperscalers will secure long-term power supply by directly co-funding off-grid energy generation, isolating themselves from public political backlash over consumer electricity price spikes.",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHRWamdpQVZVdHFZUXo4TE9xZmFtUkdYMmUzdFYzZlA0S2E1T0Y2bU1QU0kyQTBPcXFoQUdZZEdjT1hHS19CdkdYTkdIVFdkVjZXVUZkLWlrZG9wS1JoT0pUc1E2NTVEYlVwWDVoUzZ6TXFsd1dlV2E5WWd0VWpWNUxqMkNSek5IQVBTYmpvVDBTT1hnWi1FSlhPekY?oc=5"
+      "section": "markets",
+      "headline": "Stocks Climb on Christmas Eve Amid U.S.-China Trade Truce",
+      "summary": "Major U.S. stock indices ended higher during a shortened Christmas Eve session, lifted by mega-cap tech stocks and optimism over an extended trade truce between Washington and Beijing.",
+      "view": "Big tech and export-reliant manufacturers get a holiday breather because a pause in tariff hikes prevents immediate supply chain chaos. However, retail investors piling in right now risk getting caught if this temporary truce proves to be political theater rather than real policy peace. Watch for whether official trade signatures actually land in January or if either side resumes tariff threats before inauguration.",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5"
     },
     {
       "section": "markets",
-      "headline": "Stock markets jump as US and China extend trade ceasefire",
-      "summary": "Major stock indices rallied after Washington and Beijing agreed to delay new tariffs for another six months. The temporary truce extends existing trade terms into the middle of next year.",
-      "view": "The six-month US-China tariff postponement provides immediate margin relief to multinational manufacturers and fuels a broad relief rally across emerging market equities. Consumer hardware importers and global logistics providers gain operational visibility, even as structural supply chain decoupling remains inevitable.",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTJWOUt0cWhYbXVxaDhod1pUZ2ViczdEQTh1d19uaDNNeGNyckc2NnVmaUtwRFp5bHFtSUVTdlItVHI2OFRnM2xsZXR0eFVYOEFKRGdWSXN0Z2huV0hqOV9ZMHBGT194MnY4NEVTRThTODdGUXE1c0JVUUw3bzFuNHlPTWg4dkozdnN3MDlYVHF0bFRhMGxTTERmVFdzZGZieVk5YnB3?oc=5"
-    },
-    {
-      "section": "markets",
-      "headline": "Stocks hold holiday gains despite sticky November inflation numbers",
-      "summary": "US equity markets maintained their upward momentum even after fresh economic data showed inflation running higher than expected. Investors brushed off the numbers to continue a holiday rally.",
-      "view": "Equity markets are prioritizing strong economic activity and corporate earnings over sticky CPI prints. While equity indices melt upward on holiday sentiment, fixed income markets will re-price for sustained higher rates, disproportionately penalizing interest-rate-sensitive commercial real estate.",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTM2Mk5RbExNc1Z2bjY4c1lPT1VQTDhEbWRBSF9HTG9xbGlfaXJKTW9WbmR1Y1VMdGR3ZG4xWnNRVzBOTS1IT2gyd3M3dTZYYm1TNWxOdkoxN251YmdmeENtVFEzZE5XLTU0Z2FmNHVDNGpJVUZxY2w0ZnBjVEhETUdGbExEdndXWUl1cFNaSTdYUlBhMEFNN2JB?oc=5"
-    },
-    {
-      "section": "markets",
-      "headline": "Luxury resort chains outpace stock market as high spenders splurge",
-      "summary": "Shares of top-end hospitality companies are outperforming the broader market as room rates top $1,000 per night. High-income travelers continue to spend heavily on luxury experiences despite broader economic cooling.",
-      "view": "Wealth concentration is powering a structural boom in top-tier hospitality that insulates high-end resort operators from broader consumer slowdowns. Chains commanding $1,000+ daily room rates enjoy pricing power, whereas mid-scale hotel brands face severe margin pressure as average household travel budgets tighten.",
+      "headline": "High-End Hotels Become Wall Street\u2019s Hottest Travel Play",
+      "summary": "Luxury hotel operators and high-end travel platforms are outperforming the broader market as wealthy travelers brush off inflation to book thousand-dollar-a-night rooms.",
+      "view": "Ultra-luxury hotel operators win big while budget and mid-tier hospitality brands lose out, proving that high earners are completely unbothered by broader economic jitters. This dynamic allows top-tier hotel chains to hike room rates far faster than inflation without denting occupancy, creating a powerful cash machine. Keep an eye on corporate travel budgets in the first quarter of 2027 to see if business bookings follow leisure luxury higher.",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5"
     },
     {
       "section": "markets",
-      "headline": "Extreme stock swings mark sharp split between market winners and losers",
-      "summary": "Stock trading in 2026 saw dramatic divergence, featuring massive surges in specialized biotechs alongside trillion-dollar swings in overvalued tech giants. Investors increasingly favored companies with proven profits over speculative growth.",
-      "view": "Investors are aggressively rotating into free-cash-flow producers while abandoning capital-hungry growth stories without clear earnings pathways. Profitable specialized biotechs and disciplined industrial software firms win capital allocations, while unprofitable tech story stocks suffer persistent valuation write-downs.",
+      "headline": "Wall Street Split Down the Middle on 2027 Market Outlook",
+      "summary": "Major investment banks are offering drastically divergent forecasts for 2027 after an unpredictable year of interest rate swings and political volatility.",
+      "view": "Financial advisors and cautious hedge funds win fees by selling defensive hedging, while standard buy-and-hold indexers face much higher volatility. The divide hinges on whether persistent central bank rate discipline finally breaks consumer spending or if corporate earnings can weather high borrowing costs. Watch whether early 2027 job numbers force Wall Street strategists to quickly abandon their rosy soft-landing consensus.",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Wild 2026 Trading Shows Giant Gap Between Market Winners and Losers",
+      "summary": "Modern market volatility hit historic extremes in 2026, highlighted by Moderna surging 700% while Nvidia shed $1.2 trillion in market valuation.",
+      "view": "Biotech stock-pickers won big while latecomers to the crowded artificial intelligence trade took a brutal beating as hype gave way to valuation reality. When massive amounts of money crowd into a single thematic bet, any tiny stumble in earnings growth can trigger an avalanche of institutional selling. Watch Nvidia's upcoming supplier delivery data to see if enterprise spending on AI hardware is truly bottoming out.",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbGpWQkVvNkxGSHhkT1Z6YnZCMlRHb0QwSDFMNmprQ09qRG1MZ0xGOVluU0lLc19YdWtrUHZMakF1ZDUxOEZ6a2RiZ0Q0c3hzWjc1aEFMVjk5cDF5bkhRRVRveUVhN3E4WWRCdVI1MTM1WnFWb2pwUVp4YUxRcmppU1BSNkFHUEtVUDdJM1F3SnFVRHZiWWR6WEVYWVg3MHBWZ0tzOGNBZkc2SERSQ1RmRlZKcEhCdG9XUFRWM3MtZ1JBZ2Zlb2Y3SENveXVSSEt4cTZ2akw2dVZ6TjlUR3FxcE9iLWozUFVjSk5QcXhLZUVLSkkxcmdYNFZ1dHI?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Severe holiday storm grounds flights and snarls highway traffic",
-      "summary": "A powerful winter storm brought widespread travel disruptions, flooding, and flight delays across major North American transit hubs right before Christmas. Severe weather forced airlines to ground thousands of flights during peak travel days.",
-      "view": "Holiday severe weather will create sharp Q4 earnings drag for North American legacy airlines while generating short-term revenue spikes for regional freight and car rental operators. Airlines with superior automated crew-repositioning software will recover operational schedules faster, taking market share from legacy peers.",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5"
+      "headline": "Trump Pledges to Sign Sweeping AI Chip Export Restrictions",
+      "summary": "President Trump announced he will sign legislation imposing broad new restrictions on exports of advanced artificial intelligence semiconductors.",
+      "view": "Domestic defense tech firms and national security hawks win stronger protections, but chipmakers like Nvidia and AMD face immediate revenue hits from losing key foreign buyers. By cutting off foreign access at the hardware layer, the bill will also accelerate efforts abroad to build domestic chip alternatives. Watch for retaliatory export controls on critical minerals used in semiconductor manufacturing once the ink is dry.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUc0enJaWU13bTFEQnlYblU4Y1pSRHFVTmJOZVliaDZtWDc3RXdQQVRaSUZZUE02VTluUXJBbl80VmVFNDRjMzQzYjVpU3lHTlk4N1NjeXJReWJHRnJQMDNEcmtBTWlraGRZcWVHLWZUY1ROb1RGcTFSNVdpbzZlM0RqRllhaTY3dU5aS3R2dVc4UDVodi1xbndSRXJQZmp3YWk2RzVMeE12cEtTckpsaTZ2QTYyMklW?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Ukraine and Russia exchange accusations over broken Christmas ceasefire",
-      "summary": "Both Russian and Ukrainian forces accused each other of violating a temporary, US-brokered Christmas truce along active frontlines. Fighting reportedly continued in key frontline sectors despite the agreement.",
-      "view": "The swift breakdown of the US-brokered Christmas truce underscores the futility of short-term ceasefire agreements lacking third-party enforcement. European defense manufacturers and US defense contractors gain as Western governments commit to sustained long-term military procurement budgets to counter ongoing war attrition.",
+      "headline": "Ukraine and Russia Trade Blame Over Broken Christmas Ceasefire",
+      "summary": "Kyiv and Moscow each accused the other of violating a U.S.-brokered Christmas ceasefire within hours of its scheduled start.",
+      "view": "Hardline military factions win leverage to keep fighting, while diplomatic negotiators and European energy markets face renewed instability. The immediate breakdown proves that temporary truce announcements without international enforcement mechanisms rarely change on-the-ground military reality. Watch whether Washington threatens to pull back critical aid or diplomatic support over the ceasefire's collapse.",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRk5zRmcwWUMxNG9aWC10aGY3ZzVGcFFPYWhmOThhdWJPSG1uaTRNZzByMXRLQWFXNXNNcnpJUWRueW9qVFpvSHVSaU5PbUc2eEt3TkdPcjR3M1dXX1RkRHJJcFhPTnN2WG9reVZTUEhxMFBmQlJueXZ4QlRNQ1hwSmV2YTBhNGpy?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Dutch court halts Meta smart glass sales over user privacy violations",
-      "summary": "A court in the Netherlands ordered a sales ban on Meta's wearable smart glasses, citing concerns over hidden cameras recording people without explicit consent. The ruling blocks distribution across Dutch retail channels pending device changes.",
-      "view": "The Dutch court injunction against Meta smart glass sales establishes a restrictive precedent for ambient computer hardware across the European Union. Traditional eyewear brands and privacy-first wearable startups gain market window advantages while Meta faces costly hardware re-certification delays.",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5"
+      "headline": "Bipartisan Coalition Gathers to Block Trump\u2019s Red Cross Agreement",
+      "summary": "Congressional Republicans are signaling they will join Democrats to defeat an executive plan overhauling federal cooperation with the Red Cross.",
+      "view": "Independent humanitarian organizations and traditional congressional appropriators win an important check on presidential authority, while White House budget hawks lose ground. This rare bipartisan resistance shows that even a dominant executive branch hits a hard wall when meddling with deeply entrenched disaster relief networks. Watch whether GOP leadership allows a formal floor vote or cuts a quiet backroom compromise to avoid an embarrassing public rebuke.",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazItQ0ZmSlBHQ2JKLW5NLTQwMVpnYXMyUTkxMVJmN1lFQWJoUnZmMWhmaTVIYTZTZlNqa3JhZ01OV2htOTNTTnFGdm85Unl4LWY2VlZGcFZXbXRBaVpyVzFnMVZ5aTFQUjdNemhRZzI3TWs5WWxnM2VWbWIwZUlzdEJWdHXSAYoBQVVfeXFMTWF3QlpEUEtBTk80X05EaVRlalQzUVVmd19EdDVtS3M4MXdHenJRbnVZUXNwSDJjQzVrNGhSRlNqSEs4V1pBaUYyaFFncE54TExLZ1V6M0NwdUhJTElHbDhWTFZTRUN0MVZRdTRPRzhmdllfd3Fyakd3TE42eTlVXy10dWFNdWREVUJn?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Trump reshuffles Middle East team to address Gaza conflict strategy",
-      "summary": "The incoming US presidential team assigned new foreign policy leads to manage Gaza negotiations while maintaining firm diplomatic pressure on Iran. The political shift signals a revised approach to regional strategy ahead of the inauguration.",
-      "view": "The diplomatic reshuffle signals a turn toward aggressive bilateral dealmaking and heightened economic containment against Iran. Global oil markets will price in a higher geopolitical supply disruption premium, directly benefiting domestic US crude producers.",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUQtWndXcG5kRjJRdnVpSy1SLS1Mcm9wVWFQcEYxb3ZDWGVhRkVZTmtGOVdIekROVWFqTnNLS3FfemFRSmV4NVNzU2NPQjc1Y0FNY2tjMWVEV3pEZm1FS3dHN3FMeFJ2M0tORWNLNlphLXhuLWkteURRdjFXWDBodDBJLXNSYjZ5NnFjN3FvMjlsUHNVYjNHRjFsRHZWNlZSdUMxcFQwTXloX2x5SDk4RThyV3JyaUFLckd6S1h0M0VsZ3E3SUHSAcsBQVVfeXFMUGJXd1VMVmxXR1BxQmVzWHY4azd6LWlTTGNNUVd1WlpnQnl2bW83a3Q2dGlIWHQzU2stUFhZeldoVVFhOWdWd2pFbGJ0elBvUzIzT09Dc1Rrc1hQZnVkdURpc1ZMNVFYbjdaNjZqQks4X0R3aVNBU044dkxWdFpmRlNFNFdTd2tkLUZxM25MeXZtQ3NQZkV5TFBNOXQ5dlFZOWxRTm9KRHVYdXVwd3Q2LWtlcFpqSGpIcjgxeUlwcnF4emd2MThIb3B6SEE?oc=5"
-    },
-    {
-      "section": "indonesia",
-      "headline": "President Prabowo considers cutting consumer subsidies ahead of major holidays",
-      "summary": "Indonesia's government is evaluating plans to reduce state subsidies on fuel and energy to shrink its growing budget deficit. The proposed timing creates political challenges right before high-spending holiday periods.",
-      "view": "Cutting energy subsidies is a necessary step to maintain Indonesia's 3% statutory budget deficit target, but executing this before major holidays will severely impair retail purchasing power. State energy company Pertamina wins fiscal relief on its balance sheet, while mass-market consumer packaged goods suppliers face near-term volume declines.",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSHptTmQyZ3lGbjNSVFZGYmpvdXQ0dEJHTWdnS1BScFEza3RkS0hZT2JRWUUyREFoaGU0dWFUWGVmRU12eTl5Vy0xRUZ0QjZzNnRqcXRWdklkNlJZQXhoYjVXV09ta2p1SFJId19xa0J3cUtJY3dpZlBKdTQxakZtUFFIa1lHNi1KWnU3TzNLQURKMzc2NldiXzk3dlpEeXItdHBRSk5HTXpLb2Ytd0VIT3pLaVpmNk40eFNxdXRzRW11WTFOQ21FUURDRm1LZ9IBzgFBVV95cUxNR19lbkNWMFpCWWZaTmVsQURrRHc5WnhVcTNBMngtdjVheU5DZUZDZnF3b2ZUOEJPU2pGYTBhWDNwUWxnSHpseGFhZFdjQVRfdjEyMVRyVnRPSHg1eTRDVTZuTnV5UDh2c3BoNElHMXJFVlVERHV2YmVqeW9xN0FhVGVzMWt2TnoxQW9MeDVPbnE4bkYtdi16aEtwczlycXNON2dpMUVJTnZ4Y0N5WHF6OUFPN3pueDgxZWFIRWRrQWczeFZQTVFweW5tTVpqdw?oc=5"
-    },
-    {
-      "section": "indonesia",
-      "headline": "Indonesian government reclaims millions of forest hectares from private operators",
-      "summary": "Indonesian authorities seized over seven million hectares of forestry land after revoking permits from companies violating environmental regulations. The move represents one of the country's largest land reclamation actions to date.",
-      "view": "Reclaiming seven million hectares of concession land asserts central state control over natural resources, punishing non-compliant private operators while benefiting ESG-compliant palm oil and forestry conglomerates. State-owned land enterprises will consolidate market share as illegal concessions are shut down.",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkdIa2t6TU0wQ1Ywb1lFZjNpVmZiZlE0Wms0LVJPWDVlYkJXUS1HNUVJc2p5MUY3aE52NE5VWlJnZWtDT0s2ZVMtS0Q3eHRYTHhscWhWVTJ2aFc4d2VweTRubjd6djA5T0NtdjhzYVB3R3B1QXl0M2dRSzVidGQ1RzdvcjRqM0o5T1IwWEVfb3ZhVzVvU2sxbHBxTGJGRE9UUm9UTGlEU2VoNGFEVDB4Wg?oc=5"
-    },
-    {
-      "section": "indonesia",
-      "headline": "Indonesia reserves major project land rights strictly for state companies",
-      "summary": "A new Indonesian legal ruling mandates that only state-owned enterprises, not private developers, can acquire land for strategic national infrastructure projects. The decision severely limits private land assembly for major developments.",
-      "view": "Reserving strategic infrastructure land rights exclusively for state-owned enterprises severely crowds out private capital and raises execution efficiency risks. State construction firms like Wijaya Karya gain project monopolies, but risk overextending their balance sheets without private equity co-investment.",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVktxZkdxeEY1SWlFbTRsVWJkZ2VXOFh5aTkzOTFNdHFoUWJPaUM4N3d2MzlDaHBsOEU0S3pBU3N5NUJjWTBNS1M3MjZELWg5UFZfaUFUa3kycllqX0dGYm1sekFQWjdBbVNzS29kSlUySUxJMnlmblJUMjRsQjdWZTNTNk5lY3F1SDI4RGNWT0tRYlFrd3RlU0ZxampVSDVL?oc=5"
-    },
-    {
-      "section": "indonesia",
-      "headline": "Indonesia loses nearly five million middle-class citizens to rising inflation",
-      "summary": "Official data reveals Indonesia's middle class shrank by 4.6 million people over the past year due to persistent food inflation and weak wage growth. Millions of citizens slipped back into lower-income classifications.",
-      "view": "The contraction of Indonesia's middle class by 4.6 million people reflects persistent real-wage erosion, shifting consumer demand aggressively toward value-tier staples. Discount retail chains and low-cost FMCG manufacturers win market share, while premium discretionary retail and automotive sales face sustained headwinds.",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1lpM254ZUlXVGZNT2RYYnhSa2tpM19uVlJqNS00ZWROR0ZoT2JZWjdqZHY2U0gtYl9fNkVRVDhFMEw5R0RueTdpUUI4NnFhUU1OeTI0WVhad0JranFEQk12bDBXSTJiTGpYekVDSnVZd3F3MUR4ZFhDU3dDVGYtM1NRaWdpcUtWcjBGQ0xwaXl4Y0pqUVM4dHRwQlp6aVBobmM1ZkJxMVYxVTA?oc=5"
+      "headline": "Sam Altman Warns AI Has Hit a Crucial Turning Point",
+      "summary": "OpenAI Chief Executive Sam Altman publicly called for stronger federal regulation, stating that recent leaps in artificial intelligence capabilities require strict government guardrails.",
+      "view": "Incumbent AI giants like OpenAI stand to win because heavy federal compliance costs create a moat that chokes out lean open-source competitors. By framing regulation as an urgent public safety emergency, Altman is trying to shape the rulebook before regulators write it for him. Watch whether Congress introduces a dedicated AI licensing agency next session or leaves enforcement to existing regulatory bodies.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5"
     },
     {
       "section": "crypto_fx",
-      "headline": "Bitcoin drops sharply as strong dollar triggers massive exchange sell-offs",
-      "summary": "Bitcoin fell rapidly below key support levels toward $70,000 as a surging US dollar triggered over $1.6 billion in forced liquidations on crypto exchanges. Highly leveraged trading bets were wiped out in hours.",
-      "view": "A rallying US Dollar Index combined with cascading long-leverage liquidations is driving violent spot price drawdowns across crypto markets. Fiat cash holders and short sellers benefit from forced exchange liquidations, while highly leveraged derivatives traders suffer catastrophic wipeouts.",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbmN2SHc5R3NaLW95Rkw4bzdvbzA5NldfS0ZDTFlES0hYZjAwVlBXS2t1bk5ocDJfZjlkS0NmTWFqUjdVWFVmYThReUxyWmFueEU5RXQ4NXZoRGxXS3N1UVc4enJueVdwdlZYc2xSQmtsVnNaZTJWWExFU0s5c1N1YjhJMkpIOGtxSmlQbEpveU44OWxSWUtJVC11R09KQlB4TktFd296RE5RODdicENOemhtZU5YLWxmdWhxc0RZZmt3Y24tN1ZES05vSFM5elVsVGYyNjRkUC00cTg?oc=5"
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Surging real interest rates pull capital from both crypto and gold",
-      "summary": "Inflation-adjusted bond yields climbed to multi-month highs, sparking simultaneous price drops in gold bullion and major cryptocurrencies. Investors shifted funds into higher-yielding traditional debt instruments.",
-      "view": "Surging inflation-adjusted yields reduce the appeal of zero-yield assets like gold and Bitcoin, driving institutional capital allocation back into short-duration fixed income. Money market funds and fixed income products win inflows, while precious metal ETFs and digital asset treasuries face structural outflows.",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpseEFwZVVJNExHTzVwMTc5Sk1tRm5LUHNsRXFMUXpZelRqMHFSQTZ6SmgwbXNmTUR4bmp6VVctZFphMVl0NmdaSTlWN21odXhfQy1fZ1czeHp5RC1iak5sallNUnVXOFJCbExuZUVfZ1FhaUFzeUZzTGhnV1dXODJHdjY2Rkw0YzRwcTBycWZQX1dsbElWNmM0SFlJZnFkYzFSNkItcmV0Zw?oc=5"
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Bitcoin price movements tie closely to Japanese yen currency swings",
-      "summary": "The mathematical correlation between Bitcoin and the US dollar-to-Japanese yen exchange rate reached historic strength. Macro traders are increasingly treating crypto as a derivative trade on Japanese monetary policy.",
-      "view": "The elevated correlation between Bitcoin and USD/JPY confirms that crypto markets are behaving as a high-beta proxy for yen carry trade positioning. Macro hedge funds trading policy divergence gain arbitrage efficiency, while retail crypto bulls expecting decorrelated store-of-value behavior lose out.",
+      "headline": "Bitcoin Ties Itself Directly to the Yen Carry Trade",
+      "summary": "Bitcoin's price correlation to the dollar-yen currency pair has reached a near-perfect negative 0.90, tying crypto directly to Japanese monetary shifts.",
+      "view": "Macro currency funds win clarity on market moves, but crypto traders hoping for digital gold independence lose as Bitcoin acts like a levered play on global liquidity. Whenever the Bank of Japan hints at interest rate hikes, the cheap yen loans funding global risk assets get paid back, triggering instant crypto sell-offs. Watch the Bank of Japan's next interest rate decision, because another rate hike will hit crypto much harder than any blockchain headline.",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9zZXV4Q1M2cDNtQjd3ZjlIUVRXN2gtdEQ1S19IMFZoSFgtUUZPNUVvSEM2c2ZxSjNUQ3FTX2RYWUdvQTQ4SmVIcjVMUWYySlBIRkpKU2Z1NTI0cHh5RW5nakhMM19XTUV0NnhYU1pYaEJGOV9hbmhKNE9vUlA1SFhicTBwREdib0J1NEpjMFAtOVRESDd4STRJMGU5MEU4T2c3YnBveGlCREdQU0E5ZEw3dGZQQXVta3R6MmR1U09XREEwaXhF?oc=5"
     },
     {
       "section": "crypto_fx",
-      "headline": "Early Bitcoin wallet transfers $900 million without selling to exchanges",
-      "summary": "A dormant crypto address created in 2009 moved nearly a billion dollars worth of Bitcoin to new private wallets. None of the funds were transferred to public crypto exchanges, avoiding market sell pressure.",
-      "view": "The movement of $900 million in Satoshi-era Bitcoin via internal private wallets indicates institutional OTC custody restructuring rather than open-market liquidations. Institutional custodians and OTC desks gain transaction fee volume, while retail traders panic over unfounded exchange-dump narratives.",
+      "headline": "Fed and Bank of Japan Tightening Squeezes Crypto and Gold",
+      "summary": "Coordinated monetary discipline from the Federal Reserve and the Bank of Japan is draining global liquidity, creating headwinds for both bitcoin and precious metals.",
+      "view": "Cash and short-term debt holders win through risk-free yields, while non-yielding assets like gold and bitcoin struggle to attract marginal investor dollars. When the real yield on safe government paper stays high, the opportunity cost of holding speculative digital tokens becomes impossible for big institutions to ignore. Watch upcoming U.S. inflation prints to see if sticky price pressures force central bankers to delay planned rate cuts.",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFBWYVpOUnI0d0phX0hkSXgwWlgwdGxjVV9VNmxmSnZZelpWNVBQTERLa2JENkI3X1ozNlhGN3c0dTVDVW9XS2FSYmRKUEdBcThGRDhuMU9pNUZtLW16UGFiT0V1V0luT2l1VDExY0pvVzVjc1FlUTkzV19RSVI5eno5X2NPcXpqS2J2RXpQVGhSTWk4TEpJN0hzWklmRGtqRFN0TWoxQ2MzUm9qcjFrNVg3WnZ5QldWQkpnbmxFS3lWOElZUnNMU2dfVUkzRHZTR3ZF?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Satoshi-Era Miner Shifts $900 Million in Bitcoin Off-Exchange",
+      "summary": "An ancient wallet dating back to Bitcoin\u2019s launch year transferred over $900 million worth of coins directly to private custodians rather than public exchanges.",
+      "view": "Bullish crypto traders dodge an immediate market crash since sending coins to private custody signals long-term institutional restructuring rather than a panic sale. However, the sudden movement of foundational supply reminds everyone that massive tranches of early tokens still sit in hands that could dump them at any time. Watch on-chain wallet addresses over the next month for secondary transfers to over-the-counter broker desks.",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUEyUkxTUHBQZ1RSY1JMMzM5QVZrTEoxUHY4aGN0U3QxV1dYTnNfUy1td1laa21KbGhuS1NzVlN3ZlQyR3JqUVhjLXJxWHg3OThkWnZwVER0ZEhBdHZmWDduOGpwMV9Ic2xzV1NxRWlyYkVNTUFMR2l2cjBmMXgxZHdqeUF1UGx5czFMR3VtRGUtSHpDNGtPdTRhUV8zVjdDUGpUOHBFbGlRVWY3ekFEWG5mWWJoSkM0d1c4?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin Defends $86,000 Level Despite Resurgent U.S. Dollar",
+      "summary": "Bitcoin held steady near the $86,000 threshold even as a stronger greenback and political instability across Europe pressured international financial markets.",
+      "view": "Long-term crypto accumulators win confidence as Bitcoin holds support despite macro headwinds, while dollar short-sellers get caught on the wrong side of currency trades. Normally, a spiking dollar crushes dollar-denominated speculative assets, so holding this line shows deep institutional dip-buying. Watch the $85,000 support level into the new year; a clean break below could trigger a cascade of automated stop-loss liquidations.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzdZVFNBczJSUmgyYXltODRac21HRE1rN2RJMDlyb3Rka1hhVzA0Ul95X1BINlBxZlVfR0hoZ3RUQ2l5aHNDQTViS29penU4UUF2Ukg2S2NPLUI4OEU3STA5VDR0dWczYTh3SnlEZVZPV3pJUXJvdVJqMEtuaF9zQzN6UmV0WXJIUnEzVnoyNGdxN3MzSWtZRm1RZ1F5X2w0dkMxU3ZFdFJLNzBfc3lpNjkxUGxsUEly?oc=5"
     }
   ]
 }
