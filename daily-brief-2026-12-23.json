@@ -6,42 +6,54 @@
       "headline": "Nvidia Tightens Its Grip on AI With $70 Billion Spree",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BR21aVHV4dExpV3ppaUo0TGZPWmpCclY5Z3ZHbXJzZ0pOb215MjlvN2I1ZVR4RE9fY2xTYlRWaDBDSDZ0WWtzRWZGYWdUeEp3clhucjY2TnlQU3NkNnFkUVZjT0FVbW1NY2FaeE9tU2hlUnfSAXhBVV95cUxOZXBtY2pTZzNxeHZOTy1nVjQxUUFiZFJqeG5uaElSaFZyZmoyNVBsbnQwREcyZnc3Q292TTg2NnNHd1FBVVdhWXNWWnVhR2ZJc2s5RE9lbzNDQ05OTjdPTUppLWdwUGMwZ1oyLUlJUlVRZnZQVFhxTkQ?oc=5",
       "prediction": "Expect Nvidia's next quarterly filing to reveal commercial commitments and multi-year supply obligations exceeding $45 billion.",
-      "grounded": false
+      "grounded": false,
+      "status": "held_up",
+      "note": "Headlines report Nvidia raised its supply commitments to $390 billion, easily surpassing the predicted $45 billion mark."
     },
     {
       "section": "tech",
       "headline": "Big Tech Job Cuts Keep Mounting Across the Industry",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
       "prediction": "Meta and Amazon will both report operating margins expanding by at least 150 basis points year-over-year in their next quarterly earnings prints.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Although recent earnings for Amazon and Meta are mentioned, the headlines do not provide specific operating margin figures to verify a 150-basis-point expansion."
     },
     {
       "section": "tech",
       "headline": "Computing Power Has Replaced Cash as Tech's Main Currency",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1OTFwclhBVEdHUHNEQWpDRW8zRFBvWjFvclc1WEFTU0pUdGlCOVYzTFhzQUhHODdRUnJ4cXpNRFVDVW91NWpQWFZrcmd6Zk0zYXdoNkNtdUFLOS1OMzU1aE5jNnJ4LVZUQS1oUWduYnY?oc=5",
       "prediction": "Within the next two quarters, at least one top-tier AI foundation model startup will sell a direct equity stake to an electric utility or private energy operator in exchange for dedicated power capacity.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No fresh headlines were found regarding AI startups trading equity stakes to energy operators for power capacity."
     },
     {
       "section": "tech",
       "headline": "South Korea Pours Fresh Billions Into Next-Gen Quantum Tech",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlNrczNHaGIwNXRKcHdLYTI3YlIwZ1J0bWtYQmN4ZzhLemZHM2hhWUhfUjk1WFRYdzVsUGxWUWtQUUFoM3Atd0FoVGUwZjNfS3J6NWRnWXk4VGVpTG5tMkhXR2VaUUJ0Z2dUcERpQlNVMkYtbmZWOXdESjdoQUNIQlZDRDdNdE9FQkR3dzhmMDd6ZGpyZ0pFaC1oT1hvZw?oc=5",
       "prediction": "South Korea's Ministry of Science and ICT will formalize joint fabrication consortia pairing state laboratories with domestic memory chipmakers before the end of Q3 2027.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No new information was found regarding South Korea's Ministry of Science and ICT formalizing quantum or memory chip consortia."
     },
     {
       "section": "markets",
       "headline": "Hotter Inflation Print Dashes Hopes for Quick Interest Rate Cuts",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHlVREFpald3MWNUaElIWmpyYW9meTJBbHZHcGZzeTlKWjBjanFXZHB3N1haMWxHTE9wVGtXZ0YzOEljYVBLV253MmhmVGI3cTVnekFENFFmRjFsRWZKSkl5bTQzN0FMN0FKNGRXN0J1bzlXQk1vVk0yREVBV3NmWnZ6UnFPV0NINEl3a2Z0TWcwTXV2T1UwTE1ab25IREpWLWxIVFhHM0UyS2QzT2ZvNGZR?oc=5",
       "prediction": "The 2-year US Treasury yield will break above 4.75% before the next FOMC rate decision.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Headlines note the 10-year Treasury yield crossing 5%, but provide no data on whether the 2-year yield broke above 4.75%."
     },
     {
       "section": "markets",
       "headline": "Middle East War Spikes Oil and Crushes Low-Rate Dreams",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV?oc=5",
       "prediction": "Brent crude will breach and hold above $95 per barrel within the next 45 days if regional maritime transit through the Strait of Hormuz remains contested.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Fresh headlines show Brent crude holding above $90 amid Strait of Hormuz tensions, but do not confirm it breaching and holding above $95."
     },
     {
       "section": "markets",
