@@ -8,7 +8,7 @@
       "prediction": "Watch for the incoming administration to draft an executive order within its first 100 days targeting federal contractors' use of foreign offshore service centers.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "While fresh headlines reference executive orders and the administration's 100-day mark, none confirm or refute an order specifically targeting federal contractors' offshore service centers."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Arm will underperform Nvidia by at least 15% over the next two quarters as enterprise spending prioritizes specialized GPU/ASIC infrastructure over CPU licensing renewals.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No new headlines were found comparing Arm and Nvidia's relative market performance over the specified time frame."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Linamar will initiate its first 1,000-worker connected-wearable pilot before Q3, triggering a formal grievance filing from automotive labor unions over automated surveillance.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No fresh information was found regarding Linamar's wearable tech pilot or associated union grievances."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "At least one top-five cloud hyperscaler will announce a direct equity investment into an advanced nuclear power or utility operator within the next six months.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No new headlines were found reporting direct equity investments by cloud hyperscalers into nuclear power or utility operators."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "The S&P 500 will see a 2% to 4% mean-reverting pullback during the first ten full trading sessions of the new year as institutional selling pressure absorbs holiday gains.",
       "grounded": true,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "No new information was found tracking the S&P 500's performance over the first ten trading sessions of the new year."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Luxury hotel operators will report Q4 average daily rate (ADR) growth exceeding 8% year-over-year, while midscale lodging RevPAR turns negative.",
       "grounded": false,
       "status": "too_early",
-      "note": "Not enough new information yet to say."
+      "note": "The available headlines cover past or irrelevant quarterly filings rather than Q4 ADR and RevPAR metrics for luxury and midscale hotels."
     },
     {
       "section": "markets",
