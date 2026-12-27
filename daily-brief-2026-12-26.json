@@ -6,42 +6,54 @@
       "headline": "SoftBank Boss Predicts AI Market Will Surge Fiftyfold by 2040",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQamtabUFyVVZkZFpFUy1HX1UyZi1lbUVoVUxNYm1oRnBqM0xlYXhWeFZOMWpsNHdnUFBYdjJtRDN6VUIxRW81WGVfaXJrckNjWnZkd0xoZkhDbmJfdUhEVzItS2U1WVl6SkxaeHlDQVhiOEx2alNuamtrbWZtTVJFWEtZVF9aZnZ3bW4yakJ1NDdFd1V5eXBqVDQ2UQ?oc=5",
       "prediction": "Expect Arm Holdings to announce at least two major hyperscaler custom-chip licensing design wins within the next two quarters.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
       "headline": "Indian Tech Sector Lobbies Washington Over U.S. Offshoring Restrictions",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaDJvT2xlaVRrOEJwUFIxZENFT1NZVUtzRG85Qzk0SGUxM1BzS0ZQc2U5T3RMSEw0V1FLOWtSNnNndmtidnJQUDljV25NUzdieEVWckstTW9xNElDeHdybWt1T0FnaGpCRmc2dDY5V2NtVmxVVVJoaGdfZThGWm1IOTRjak42cHR4Z2lrcmMtc0lDSng1aEoxelRUZmc0bWg4R05pbzZBUWNHeTQ1ZHZ5U3FKZ3lZR2sxY2RUbGlPRC1UUkFjQkZKaVlR?oc=5",
       "prediction": "Expect the US administration to issue modified offshore contracting guidance with targeted carve-outs for critical enterprise software maintenance by Q3.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
       "headline": "Micron Leads Pre-Market Drop in Semiconductor Shares",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDhoVkItSUZpLXMzMi1LTjhKeWt1TXN2Q01KdDloYWF4S2VqZTUyOFp5YmRDNmpOQ2RpZzJTc052aFdiQTVKZTc3NmxieE1fR3VybzJPQUFrVE5qNEhESXFfNkNhLXBVekhqVW1hLVh4Q3BfSi1MN19Mbzh3dXFoNzBOXzJ0c0VIY2ljU1NNd1hRSk80YnJJVnN4N2R3YlVVakQ2UGNVb0pOY2JGWVFRT0JR?oc=5",
       "prediction": "Expect Micron's gross margins to contract by 150 to 250 basis points in its next quarterly earnings report.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
       "headline": "Illinois Positions Itself as Central Hub for Quantum Computing",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT1NJMDNkWDItRi1IZldfY3FFWXdkLTRSZFpneGszQ1hyUHdiVDNLREJHWm85MGUyckpsN2VkQmlNRG10djA1R2V6YTV5YkliXzlNUXJ2VGtKNXNiOXdlelVPMC1oNnh6MmhuSHlsYjJyVjBlNGp3WVN5TnBTTHZNT3NGQzhGWmM?oc=5",
       "prediction": "Watch for Illinois to secure at least one major federal quantum grant allocation exceeding $100 million before year-end.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
       "headline": "U.S. Stocks Rally in Holiday Trading to Cap Strong Year",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
       "prediction": "Expect the S&P 500 to pull back by at least 2% in the first two weeks of January as institutional profit-taking resumes.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
       "headline": "Morgan Stanley Issues Upbeat Outlook on SpaceX Valuation",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGdWamhMbUhnRTJVRDZ0NWJwM3RjQlE1Q3U0OTFXUTNXOXFIYkZKWk0waWt5OTVhNWlRQ01MOHB5TlVhRzZrT3J1bnNxeGU0R29zUWRYVDFQYUFiZ0d5WFhkRTNDSEMxcEQtYXhHZXdHcUNlVW85SVAxRk1ySzR0cVc4UkFnVVdkbnY4elE1aWhhUGxTaHU4ekx1X08xWFdp?oc=5",
       "prediction": "Expect private secondary market trades for SpaceX to price at a target valuation exceeding $220 billion within the next six months.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
