@@ -1,146 +1,287 @@
 {
   "date": "2026-12-27",
-  "predictions": [],
-  "stories": [
+  "predictions": [
     {
       "section": "tech",
-      "headline": "Betting on AI Means Balancing Hardware Giants and Model Makers",
-      "summary": "Investors are weighing capital allocation between chipmaker Nvidia and foundation model builders like Anthropic. Hardware makers generate immediate sales, while software labs carry long-term upside alongside heavy compute expenses.",
-      "view": "Nvidia wins short-term cash flow because every AI lab relies on its chips, whereas software developers lose margin to high compute costs. However, hardware moats weaken over time as cloud providers roll out cheaper custom silicon. Watch whether major tech giants trim Nvidia orders in favor of their own internal chips.",
-      "link": ""
+      "headline": "Indian Tech Sector Braces for AI Disruptions and Higher Visa Costs",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONFpGaTVZLXMzUDJzZ2JqTEtIaHRndmp2bUllX2dfNV8zcGNBenRuQnlaX1NlTHh0X01ZeWM4VkstSEhkallFQldxU1JpdTNZQ2NTck5hSmN2YWxtNENka1ZWdHdjNzcxMzY2OHdGdU5iVVNNWTlDbFRtcVQyTUNGT1VIcUcwaG96Rk1RRVVXZDFkRXhidno2WjNaWlJKeDE0Nl9UczR2aWpTam0yYlcxZjhfWEdYYmJ0OWpoQU1OZ25QMFNqYXRXZmJzbGt4YXo2NW1OcmdXNHMzM3ZjcUJlY29GOFNXc21UakphRGVBeTc5UXFkcVZzUTVPMzNzYjIzcXdzXzk4aXFjZXFlamlaQkZ30gGXAkFVX3lxTE0tbmxqOTA0eDhRZHdpaDZLRFBuZ3lEOFVCcUVXZ0lfV0tDSjRPdVh2bGtWOUpmc2FmT3VTbllZUXlYV2t1U3FQWkJXNTNUbUI4aWNObWVVdVdJSFBRaVpGMlNtdjlOMXJocHBmdDIzcGhtNEdtQ2tWTkhMYXFjYlJwVHhnSUdkakExRUZoak9pT25QMFJTUWNBek8weE1pNlp1OWJpc1puTmNkWl9lbEpka3lwYjJPd1dZMFRDLWxrM2QzQkh5cWlIdmg0ZmlXMWhOUmIzY3NUV2Y2X2E3V3dTQ1NmSUo4ZTAxbkJZeVNvSS1sNE1hT2dMcWNXX0hEY0FZMjdLMXluRFFCRm41SFZtOEd4LW9sNA?oc=5",
+      "prediction": "Expect average constant-currency revenue growth across top-5 Indian IT firms to decelerate below 4% year-over-year in the upcoming earnings quarter.",
+      "grounded": false
     },
     {
       "section": "tech",
-      "headline": "Micron Bets Big on Chips for Robotics and Physical AI",
-      "summary": "Semiconductor maker Micron is pitching its high-bandwidth memory as essential for the next wave of industrial robotics and physical AI applications. Next-generation autonomous hardware requires significantly more bandwidth per unit.",
-      "view": "Industrial hardware makers win as real-world AI creates a new demand cycle for high-margin memory chips. Established chipmakers gain pricing power over equipment builders who cannot run advanced models without dense memory modules. Watch whether industrial robot shipments accelerate fast enough to justify Micron's capital expenditure plans.",
-      "link": ""
+      "headline": "Illinois Bets Big on Quantum Computing Infrastructure and Talent",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT1NJMDNkWDItRi1IZldfY3FFWXdkLTRSZFpneGszQ1hyUHdiVDNLREJHWm85MGUyckpsN2VkQmlNRG10djA1R2V6YTV5YkliXzlNUXJ2VGtKNXNiOXdlelVPMC1oNnh6MmhuSHlsYjJyVjBlNGp3WVN5TnBTTHZNT3NGQzhGWmM?oc=5",
+      "prediction": "Look for at least two major defense or cloud hyperscale firms to anchor permanent quantum R&D facilities in Illinois within the next nine months.",
+      "grounded": false
     },
     {
       "section": "tech",
-      "headline": "QuantumScape Doubles Down on Solid State Battery Breakthroughs",
-      "summary": "Battery developer QuantumScape is pressing forward with commercializing solid-state lithium-metal cells. The company aims to solve EV range limitations and thermal safety risks despite manufacturing hurdles.",
-      "view": "Automakers win if solid-state technology reaches mass production, giving them longer-range vehicles without thermal runaway risks. Legacy lithium-ion suppliers lose market share if QuantumScape successfully scales manufacturing yield rates. Watch for prototype validation results from major car partners to confirm commercial viability.",
-      "link": ""
+      "headline": "Taiwan Tech Sector Work Culture Holds Back Female Engineers",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhoMkZKNWlsUGRMS1RGeTgyN2c3NlZWYlcyVmtYNjNzaS1NRzZST3B0NXBUZWZuRkNpMXBSamxEc3JzdjZ2Mmt4TWxJZURsejI3VnhrZ1V6Qy1mSnNueEdzRm0zTTdqeUJlN21LbVkwbmtqdUNPRmdIOUR2TUlzN1pibkFGNEVaN0dOZTBHVlFKSUNmLXhSZnA2TE9ZdS1oQ1c3RXNUR3lvYTlX?oc=5",
+      "prediction": "TSMC and major Taiwanese semiconductor vendors will introduce formal flexible-work and corporate childcare initiatives within the next six months to reduce mid-career female attrition.",
+      "grounded": false
     },
     {
       "section": "tech",
-      "headline": "Samsung Leaks Reveal Next Smartphone Specs and Color Lineup",
-      "summary": "Details have surfaced regarding Samsung's upcoming flagship phone release, detailing cosmetic updates and hardware options. Device makers are attempting to revive consumer upgrade cycles amid slow hardware innovation.",
-      "view": "Component suppliers win when luxury phone refreshes spur high-margin trade-in activity, but consumers face marginal upgrades without killer new features. Smartphone makers struggle to expand gross margins when device replacement cycles stretch beyond three years. Watch whether native AI features actually boost trade-in conversion rates during launch quarter.",
-      "link": ""
+      "headline": "Tech Groups Push New Guidelines for Power-Hungry Data Centers",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHRWamdpQVZVdHFZUXo4TE9xZmFtUkdYMmUzdFYzZlA0S2E1T0Y2bU1QU0kyQTBPcXFoQUdZZEdjT1hHS19CdkdYTkdIVFdkVjZXVUZkLWlrZG9wS1JoT0pUc1E2NTVEYlVwWDVoUzZ6TXFsd1dlV2E5WWd0VWpWNUxqMkNSek5IQVBTYmpvVDBTT1hnWi1FSlhPekY?oc=5",
+      "prediction": "At least three US state legislatures will introduce mandatory off-grid power generation requirements for new data centers exceeding 50MW over the next 12 months.",
+      "grounded": true
     },
     {
       "section": "markets",
-      "headline": "Broad Index Funds Outperform Media and Trump Brand Assets",
-      "summary": "Broad market index funds generated steady gains while single-stock media assets linked to the Trump brand suffered severe valuation drops. Passive market exposure beat concentrated speculative bets.",
-      "view": "Passive index investors win by capturing baseline economic growth without single-company execution risks. Retail investors who chased brand-name momentum lost heavily as revenue fundamentals failed to justify speculative valuations. Watch whether retail capital continues shifting out of single stock bets and into low-cost index funds.",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVF91bnhkR2ZCdlNlUVVld0QwWGFjcmdlSG9KWnkyX1o3TEVTeUVRRW9NUzlRS3o5Ujl6Y1RqVUVpd20yY1pHNmd0TFZkdklETFdzcUoydWFuZU4yYmd3MFVaT29ONURYbmYtTkQ5bjRjRUw3dWNkQ2Y5NnlOd01NdTk2TXA1dk1ha1R5Zl9ONENYV25QZWNZY2JSc0pHRHFoQ2lrUTRiMGRFQnlDalhTYUE0TTFndVp6WHZJa2pPQ2ZfcHBGbHFKY3BTakNFbmt6WTVWUVZhUQ?oc=5"
+      "headline": "Stocks Edge Higher in Low-Volume Holiday Trading Session",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
+      "prediction": "The S&P 500 will surrender all holiday-session gains within the first three full-volume trading sessions of the new year.",
+      "grounded": true
     },
     {
       "section": "markets",
-      "headline": "Chinese Financial Groups Push for Government Stock Market Intervention",
-      "summary": "A major Chinese industry body urged Beijing to implement coordinated support measures to stabilize declining domestic share prices. Weak real estate activity and cautious household spending continue dragging down market valuations.",
-      "view": "Beijing policymakers lose credibility if state intervention fails to reignite domestic market sentiment, while international funds remain cautious. Direct equity purchases provide short-lived bounces but cannot substitute for resolving fundamental real estate debt issues. Watch for targeted rate cuts or liquidity injections from the Bank of China.",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5"
+      "headline": "Heavy Concentration in S&P 500 Masks Broader Market Weakness",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5",
+      "prediction": "The S&P 500 Equal Weight Index will outperform the standard cap-weighted S&P 500 index by at least 250 basis points over the next two quarters.",
+      "grounded": false
     },
     {
       "section": "markets",
-      "headline": "Holiday Trading Boosts Stocks in Shortened Year End Session",
-      "summary": "Major stock indices closed higher during a shortened holiday trading day, raising hopes for a year-end market rally. Light trading volume amplified modest buying across core sectors.",
-      "view": "Short-term equity traders benefit from low-volume seasonal momentum, but thin holiday liquidity can mask underlying market weakness. Fund managers are bidding up benchmark leaders to show strong year-end holdings on client statements. Watch how major indices trade on the first full-volume session in January.",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5"
+      "headline": "Chinese Market Groups Push for Coordinated Government Intervention",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5",
+      "prediction": "The Shanghai Composite will retest local support lows within 60 days unless a direct state equity-buying facility exceeding 1 trillion yuan is launched.",
+      "grounded": false
     },
     {
       "section": "markets",
       "headline": "Charles Schwab Advises Investors to Expect Lower Equity Returns",
-      "summary": "Wealth manager Charles Schwab warned clients that future stock market gains will likely trail recent historic averages. High starting equity valuations and moderate economic growth suggest single-digit annual returns ahead.",
-      "view": "Conservative savers gain an incentive to hold cash and short-term debt, while aggressive stock pickers face reduced upside. With valuation multiples elevated, corporate earnings must grow faster to push stock prices upward. Watch corporate earnings guidance over the upcoming quarterly reports for signs of margin compression.",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scV91MUF4XzFLZ0NMVFVmdGZJQzNjWVRQNHQ4cVhKQkhFbmo3eEh4Yko5bHgycUJoRWZlQUxCNkc5RVlXUGJQMWUybUh0bEJiaHRqVHB1V1dZeFRQa2dnbGhmVFVjMXg0?oc=5",
+      "prediction": "Retail capital inflows into short-duration fixed-income products will exceed equity ETF inflows by at least two-to-one over the next two quarters.",
+      "grounded": false
+    },
+    {
+      "section": "us_news",
+      "headline": "Lawmakers Warn White House Against Military Escalation in Cuba",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
+      "prediction": "The House Foreign Affairs Committee will hold formal oversight hearings on US-Cuba policy and military authorization bounds within 45 days.",
+      "grounded": true
+    },
+    {
+      "section": "us_news",
+      "headline": "East Coast Braces for Powerful Nor'easter and Severe Flooding",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
+      "prediction": "Property and casualty insurance equities with heavy mid-Atlantic exposure will trade down 2-4% relative to the broader market over the next two weeks as preliminary claim estimates emerge.",
+      "grounded": false
+    },
+    {
+      "section": "us_news",
+      "headline": "Hospitals Struggle to Manage Surge in Dementia-Related Psychiatric Crises",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSEFXX3J4WG9TVlFwcWtrNGNHZ3FqYXJ5LU9YdEdNWnQ3aTc2RG5DS1gtMnpFTzl2Q1BhZHhoeTNDVVdxYk9JS2RrZDU1aTZxaGNEQlJyS2hnNG1ZVVNCcGVvYU9YRV90U1VYVDFOaWlqUnI5TUd5OXVpUjJfRUpHVENuMERSUnFDSkRtNzdaeExBTk5WSWVtWk1QMHJLQTBlalpIdGVuSGw?oc=5",
+      "prediction": "Major national hospital associations will launch a coordinated federal lobbying push for dedicated emergency department behavioral health subsidies in the next budget cycle.",
+      "grounded": false
+    },
+    {
+      "section": "us_news",
+      "headline": "Older Americans Face Social Security Garnishment Over Student Debt",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHhMV3lYSUw1dXRXSDRmRmUwMmZqZ0JMN1JpWURqNllLaWJ6OU5jbXlGUXZEdjNqOGF0aWdvcFpIOVpIVTdhcF9VV19CN09LNFU1UnFGM2VRUGNPb3RaZ1pkOUhKMXZxTmg0Z3dxLUZLeGNuOW1scmNvcXlzeUNWeHF5LWhwUno0c3BYNU9qcG5HQjl4bFMzb0hpWENpXzY0T0ZMUUl3?oc=5",
+      "prediction": "Bipartisan legislation proposing a complete exemption of Social Security benefits from administrative debt offset will be introduced in Congress within 90 days.",
+      "grounded": true
+    },
+    {
+      "section": "indonesia",
+      "headline": "Indonesia Restricts Strategic Land Acquisitions to State-Owned Firms",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVktxZkdxeEY1SWlFbTRsVWJkZ2VXOFh5aTkzOTFNdHFoUWJPaUM4N3d2MzlDaHBsOEU0S3pBU3N5NUJjWTBNS1M3MjZELWg5UFZfaUFUa3kycllqX0dGYm1sekFQWjdBbVNzS29kSlUySUxJMnlmblJUMjRsQjdWZTNTNk5lY3F1SDI4RGNWT0tRYlFrd3RlU0ZxampVSDVL?oc=5",
+      "prediction": "Right-of-way acquisition timelines for national strategic infrastructure projects will lengthen by at least 20% over the next fiscal year due to SOE approval bottlenecks.",
+      "grounded": false
+    },
+    {
+      "section": "indonesia",
+      "headline": "Proposed Energy Subsidy Cuts Test Government Ahead of Ramadan",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSHptTmQyZ3lGbjNSVFZGYmpvdXQ0dEJHTWdnS1BScFEza3RkS0hZT2JRWUUyREFoaGU0dWFUWGVmRU12eTl5Vy0xRUZ0QjZzNnRqcXRWdklkNlJZQXhoYjVXV09ta2p1SFJId19xa0J3cUtJY3dpZlBKdTQxakZtUFFIa1lHNi1KWnU3TzNLQURKMzc2NldiXzk3dlpEeXItdHBRSk5HTXpLb2Ytd0VIT3pLaVpmNk40eFNxdXRzRW11WTFOQ21FUURDRm1LZ9IBzgFBVV95cUxNR19lbkNWMFpCWWZaTmVsQURrRHc5WnhVcTNBMngtdjVheU5DZUZDZnF3b2ZUOEJPU2pGYTBhWDNwUWxnSHpseGFhZFdjQVRfdjEyMVRyVnRPSHg1eTRDVTZuTnV5UDh2c3BoNElHMXJFVlVERHV2YmVqeW9xN0FhVGVzMWt2TnoxQW9MeDVPbnE4bkYtdi16aEtwczlycXNON2dpMUVJTnZ4Y0N5WHF6OUFPN3pueDgxZWFIRWRrQWczeFZQTVFweW5tTVpqdw?oc=5",
+      "prediction": "Indonesia's month-on-month CPI will rise by at least 40 basis points during the Ramadan period if fuel subsidy cuts are fully executed.",
+      "grounded": false
+    },
+    {
+      "section": "indonesia",
+      "headline": "Foreign Investors Demand Independent Leadership at Bank Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRiNHVFTW9PdTY2cENsU1ZLSVlSXzc0X2ExUWtiWUZHWkwyTERNN2gyRWFoVVRQV181dWNBU1g4ZUJVTGN4azNET2lxMEdIWTdDOGVEYUNVU3o0bEpPajBlTE8yQUZOR3F1R0J6ZGRQYlRsYnQ0dHNxQmJlbkh4Tko2aExIaURjc1EyX3NjZzc2RFVoX0Q5ZlJEWFRUTDM2YklR?oc=5",
+      "prediction": "Offshore net selling of Indonesian government bonds (SUN) will exceed $500 million within 30 days of any non-technocratic BI gubernatorial nomination.",
+      "grounded": true
+    },
+    {
+      "section": "indonesia",
+      "headline": "Indonesia Allocates $9.5 Billion to Signature Free Lunch Program",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWDIwdGlxakNNVUtFYVZtcHpkZ1dkaTk0RHhianB1SURnZm96ejhId1pLOHZVeWhYamNHZWYtcENQMFltbTNkNjQyby15OTJ4Vk5UWDFTM3NwUkI0R3pOTHc2VDUyLWhFc0VCRF91X2RSblJlR0hMa2NaUmhMM2xqeGFCMHg5ZnB3X0VjLURIdTk2ajVxeWpsaklrYm1Ca0dyR2l5VlFqc0lWUVh6bElfTmFtcVZDcEZmcGtrUWNBRmFCZ2M?oc=5",
+      "prediction": "Credit rating agencies (Fitch or Moody's) will revise Indonesia's sovereign fiscal outlook from stable to negative within the next 12 months due to structural budget pressure.",
+      "grounded": false
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Expectations of Higher Interest Rates Drag Down Crypto Prices",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5",
+      "prediction": "Total cryptocurrency market capitalization will contract by an additional 8-12% before rate-futures markets price in a definitive central bank easing cycle.",
+      "grounded": false
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Global Central Bank Tightening Hits Gold and Bitcoin Markets",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFBWYVpOUnI0d0phX0hkSXgwWlgwdGxjVV9VNmxmSnZZelpWNVBQTERLa2JENkI3X1ozNlhGN3c0dTVDVW9XS2FSYmRKUEdBcThGRDhuMU9pNUZtLW16UGFiT0V1V0luT2l1VDExY0pvVzVjc1FlUTkzV19RSVI5eno5X2NPcXpqS2J2RXpQVGhSTWk4TEpJN0hzWklmRGtqRFN0TWoxQ2MzUm9qcjFrNVg3WnZ5QldWQkpnbmxFS3lWOElZUnNMU2dfVUkzRHZTR3ZF?oc=5",
+      "prediction": "Spot gold prices will test technical support 4-6% below current levels within 30 days if BOJ policy tightening accelerates.",
+      "grounded": false
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Satoshi-Era Bitcoin Wallet Moves $900 Million Off Exchange",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUEyUkxTUHBQZ1RSY1JMMzM5QVZrTEoxUHY4aGN0U3QxV1dYTnNfUy1td1laa21KbGhuS1NzVlN3ZlQyR3JqUVhjLXJxWHg3OThkWnZwVER0ZEhBdHZmWDduOGpwMV9Ic2xzV1NxRWlyYkVNTUFMR2l2cjBmMXgxZHdqeUF1UGx5czFMR3VtRGUtSHpDNGtPdTRhUV8zVjdDUGpUOHBFbGlRVWY3ekFEWG5mWWJoSkM0d1c4?oc=5",
+      "prediction": "On-chain data will show zero net exchange inflows from these specific whale wallet addresses over the next 14 days.",
+      "grounded": true
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Bitcoin Drop Below Technical Support Triggers $1.2 Billion Liquidation",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLUFvUmV4NkRTR3k0bnVVUjBYQTh5Z1BNX3NsTE1YWE9YUEpRMTJ4TEF5NFJfVmxPaUZQWl9CZEJpNGQtOTRMNmtYRHV0N3NUM2FtOUp1dWNaSV9OSlVYMFRwNld4ZWI4bUV4a251VjdzeUVnTW1EbFBuUndERzNjTWg1cDZ4Y1d1aXFPbzZYUXFoT2NJcnVBcXFXdFo?oc=5",
+      "prediction": "Bitcoin spot prices will consolidate in a narrow range over the next 72 hours as perpetual futures funding rates reset to neutral or negative.",
+      "grounded": false
+    }
+  ],
+  "stories": [
+    {
+      "section": "tech",
+      "headline": "Indian Tech Sector Braces for AI Disruptions and Higher Visa Costs",
+      "summary": "India's massive IT outsourcing industry is dealing with slower revenue growth as artificial intelligence automates traditional coding and entry-level services. At the same time, tighter foreign visa rules in key export markets like the US are driving up operating expenses.",
+      "view": "Indian IT giants face a severe structural margin squeeze as generative AI automates entry-level coding and maintenance contracts while tighter US visa policies inflate onshore staffing costs. Offshore IT service providers lose pricing power to domestic US cloud and AI automation platforms that allow enterprise clients to refactor legacy code internally. This dual pressure will force Indian tech providers away from headcount-indexed contracts toward outcome-based pricing models.",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONFpGaTVZLXMzUDJzZ2JqTEtIaHRndmp2bUllX2dfNV8zcGNBenRuQnlaX1NlTHh0X01ZeWM4VkstSEhkallFQldxU1JpdTNZQ2NTck5hSmN2YWxtNENka1ZWdHdjNzcxMzY2OHdGdU5iVVNNWTlDbFRtcVQyTUNGT1VIcUcwaG96Rk1RRVVXZDFkRXhidno2WjNaWlJKeDE0Nl9UczR2aWpTam0yYlcxZjhfWEdYYmJ0OWpoQU1OZ25QMFNqYXRXZmJzbGt4YXo2NW1OcmdXNHMzM3ZjcUJlY29GOFNXc21UakphRGVBeTc5UXFkcVZzUTVPMzNzYjIzcXdzXzk4aXFjZXFlamlaQkZ30gGXAkFVX3lxTE0tbmxqOTA0eDhRZHdpaDZLRFBuZ3lEOFVCcUVXZ0lfV0tDSjRPdVh2bGtWOUpmc2FmT3VTbllZUXlYV2t1U3FQWkJXNTNUbUI4aWNObWVVdVdJSFBRaVpGMlNtdjlOMXJocHBmdDIzcGhtNEdtQ2tWTkhMYXFjYlJwVHhnSUdkakExRUZoak9pT25QMFJTUWNBek8weE1pNlp1OWJpc1puTmNkWl9lbEpka3lwYjJPd1dZMFRDLWxrM2QzQkh5cWlIdmg0ZmlXMWhOUmIzY3NUV2Y2X2E3V3dTQ1NmSUo4ZTAxbkJZeVNvSS1sNE1hT2dMcWNXX0hEY0FZMjdLMXluRFFCRm41SFZtOEd4LW9sNA?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Illinois Bets Big on Quantum Computing Infrastructure and Talent",
+      "summary": "Illinois is positioning itself as a central hub for quantum technology by offering targeted state incentives and securing research partnerships. State officials aim to attract technology firms and scientific talent away from traditional coastal hubs.",
+      "view": "Illinois is using aggressive state subsidies and university partnerships to capture federal deep-tech funding, positioning Chicago as a Midwestern quantum hardware hub. Early-stage quantum startups win through reduced real estate and lab infrastructure expenses, while coastal venture capital funds risk talent dilution as midwestern state incentives lure top academic researchers. The move shifts regional tech investment away from purely software-focused hubs.",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT1NJMDNkWDItRi1IZldfY3FFWXdkLTRSZFpneGszQ1hyUHdiVDNLREJHWm85MGUyckpsN2VkQmlNRG10djA1R2V6YTV5YkliXzlNUXJ2VGtKNXNiOXdlelVPMC1oNnh6MmhuSHlsYjJyVjBlNGp3WVN5TnBTTHZNT3NGQzhGWmM?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Taiwan Tech Sector Work Culture Holds Back Female Engineers",
+      "summary": "Despite family-friendly workplace claims, rigid career expectations and long office hours in Taiwan\u2019s technology industry continue to sideline female workers. Mothers face limited advancement options in high-pressure chipmakers and hardware firms.",
+      "view": "Rigid overtime expectations and unyielding shift schedules in Taiwan's chipmaking industry continue to restrict female engineers from rising to senior management roles. Foundries and OSAT providers lose by artificially narrowing their senior talent pool during an acute global engineering shortage, while flexible international fabless design firms benefit by picking off top female engineering talent seeking work-life balance.",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhoMkZKNWlsUGRMS1RGeTgyN2c3NlZWYlcyVmtYNjNzaS1NRzZST3B0NXBUZWZuRkNpMXBSamxEc3JzdjZ2Mmt4TWxJZURsejI3VnhrZ1V6Qy1mSnNueEdzRm0zTTdqeUJlN21LbVkwbmtqdUNPRmdIOUR2TUlzN1pibkFGNEVaN0dOZTBHVlFKSUNmLXhSZnA2TE9ZdS1oQ1c3RXNUR3lvYTlX?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Tech Groups Push New Guidelines for Power-Hungry Data Centers",
+      "summary": "The Information Technology Industry Council released voluntary environmental guidelines to address the soaring energy and water demands of AI data centers. The initiative aims to stave off aggressive local regulations by promoting self-policing sustainability standards.",
+      "view": "The IT Industry Council's voluntary environmental standards are a defensive maneuver to head off mandatory state-level regulations and public backlash against AI power usage, aligning with growing political opposition and state initiatives like Pennsylvania's off-grid mandate. Hyperscale cloud providers win short-term regulatory breathing room, but municipal power grids and local ratepayers remain exposed to unmitigated grid congestion. Voluntary guidelines will prove insufficient to prevent binding state-level energy restrictions.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHRWamdpQVZVdHFZUXo4TE9xZmFtUkdYMmUzdFYzZlA0S2E1T0Y2bU1QU0kyQTBPcXFoQUdZZEdjT1hHS19CdkdYTkdIVFdkVjZXVUZkLWlrZG9wS1JoT0pUc1E2NTVEYlVwWDVoUzZ6TXFsd1dlV2E5WWd0VWpWNUxqMkNSek5IQVBTYmpvVDBTT1hnWi1FSlhPekY?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Stocks Edge Higher in Low-Volume Holiday Trading Session",
+      "summary": "Major US stock indexes finished slightly higher during a shortened trading session ahead of the holidays. Light trading volume helped lift equities, raising hopes for a year-end stock rally.",
+      "view": "Low-volume holiday rallies are classic liquidity illusions rather than indicators of institutional accumulation, agreeing with analyst takes that the light-volume advance lacked true market follow-through. Systematic trend-following strategies gain short-term paper profits, but market makers will rapidly re-price equities lower once institutional trading desks return and test underlying order-book depth.",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Heavy Concentration in S&P 500 Masks Broader Market Weakness",
+      "summary": "Analysts warn that heavy index concentration in a few mega-cap tech stocks is disguising widespread weakness across the broader stock market. If top tech firms stall, broad index funds could experience unexpected drops.",
+      "view": "Heavy index weighting in mega-cap technology stocks is disguising broad-based weakness across cyclical and small-cap equities. Passive index fund investors are taking on unintended concentration risk, benefiting mega-cap balance sheets while starving broader equities of capital flow. If mega-cap tech earnings growth decelerates, cap-weighted index products will experience severe drawdowns despite cheap valuations across the rest of the market.",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Chinese Market Groups Push for Coordinated Government Intervention",
+      "summary": "Industry groups in China are calling for coordinated government intervention and liquidity support to prop up lagging domestic stock indexes. Deep drops in real estate values and weak consumer spending continue to suppress market confidence.",
+      "view": "Demands from Chinese industry groups for government stock market intervention underline deep market panic over persistent property sector deflation. Short-term liquidity support will briefly boost state-owned financial institutions, but foreign institutional capital will avoid mainland equities until Beijing deploys direct, consumer-focused fiscal stimulus.",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Charles Schwab Advises Investors to Expect Lower Equity Returns",
+      "summary": "Brokerage firm Charles Schwab cautioned retail investors to lower their return expectations for the coming year. Analysts cited high stock valuations, elevated interest rates, and slowing earnings growth as major headwinds.",
+      "view": "Charles Schwab's warning reflects the reality of compressed equity risk premiums in an environment of sustained 4.5%+ Treasury yields and stretched earnings multiples. Wealth managers will win by allocating client funds into high-yielding fixed income and cash equivalents, while high-multiple growth equities lose out as capital moves into risk-free yields.",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scV91MUF4XzFLZ0NMVFVmdGZJQzNjWVRQNHQ4cVhKQkhFbmo3eEh4Yko5bHgycUJoRWZlQUxCNkc5RVlXUGJQMWUybUh0bEJiaHRqVHB1V1dZeFRQa2dnbGhmVFVjMXg0?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Lawmakers Push Back Against Potential U.S. Military Action in Cuba",
-      "summary": "Congressional leaders warned the administration against taking unilateral military action toward Cuba. Lawmakers cited regional stability risks and a lack of explicit statutory authorization.",
-      "view": "Defense contractors gain market focus, but commercial shipping and trade logistics lines lose from heightened geopolitical friction and rising insurance costs. Unilateral military posturing threatens trade corridors and increases freight risk premiums across the region. Watch for Congressional committee hearings on executive war powers and defense appropriations.",
+      "headline": "Lawmakers Warn White House Against Military Escalation in Cuba",
+      "summary": "Key US lawmakers issued public warnings against pursuing direct military operations in Cuba. Congressional leaders insisted that any foreign military action requires explicit approval from Capitol Hill.",
+      "view": "Bipartisan warnings from lawmakers against military escalation in Cuba demonstrate that Capitol Hill will actively use War Powers oversight to limit unilateral executive action in Latin America, consistent with congressional pushback reported across major outlets. Defense contractors seeking operational expansion lose potential conflict revenue, while regional shipping and Caribbean commercial transport avoid sharp geopolitical insurance surcharges.",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Severe Winter Storm Hits East Coast Infrastructure and Power Grids",
-      "summary": "A powerful nor'easter brought severe winds, flooding, and heavy snow to the East Coast. State officials warned of extended utility outages and extensive transit delays.",
-      "view": "Home supply retailers and local utility contractors win immediate demand spikes, while airlines and logistics operators lose millions in canceled flights and delayed cargo. Severe weather exposes fragile grid infrastructure, driving up municipal maintenance outlays. Watch utility restoration reports and airline cancellation rates over the next several days.",
+      "headline": "East Coast Braces for Powerful Nor'easter and Severe Flooding",
+      "summary": "Meteorologists issued severe weather alerts as a powerful winter storm tracks along the East Coast, bringing heavy snow and high winds. Severe coastal flooding and power grid interruptions are expected across several states.",
+      "view": "The powerful East Coast nor'easter will inflict immediate localized economic losses by disrupting transport networks and municipal infrastructure across mid-Atlantic states. Regional property and casualty insurers will suffer short-term earnings pressure from flooding claims, while commercial utility repair operators and home-improvement retailers experience demand spikes.",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "U.S. Healthcare System Struggles with Rising Dementia Care Demands",
-      "summary": "Health experts warned that emergency departments and care facilities are unprepared for psychiatric crises caused by dementia. A lack of specialized beds is creating severe bottlenecks across hospitals.",
-      "view": "Private hospital systems lose money on uncompensated emergency visits, while specialized senior care operators see demand outstrip available beds. Taxpayers bear higher long-term costs when acute facilities act as default safety nets for elder care. Watch whether state budgets increase Medicaid reimbursement rates for specialized memory facilities.",
+      "headline": "Hospitals Struggle to Manage Surge in Dementia-Related Psychiatric Crises",
+      "summary": "A growing national shortage of specialized behavioral health facilities leaves hospital emergency rooms overwhelmed by patients suffering severe dementia episodes. Healthcare networks report mounting operational strain from managing complex cognitive care without proper resources.",
+      "view": "Emergency departments are operating as costly default safety nets for dementia care, eroding acute-care hospital margins and worsening clinical staff burnout. Specialized outpatient behavioral networks and long-term care facilities win market share, while non-profit hospital systems face rising uncompensated operational costs from prolonged emergency boardings.",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSEFXX3J4WG9TVlFwcWtrNGNHZ3FqYXJ5LU9YdEdNWnQ3aTc2RG5DS1gtMnpFTzl2Q1BhZHhoeTNDVVdxYk9JS2RrZDU1aTZxaGNEQlJyS2hnNG1ZVVNCcGVvYU9YRV90U1VYVDFOaWlqUnI5TUd5OXVpUjJfRUpHVENuMERSUnFDSkRtNzdaeExBTk5WSWVtWk1QMHJLQTBlalpIdGVuSGw?oc=5"
     },
     {
       "section": "us_news",
-      "headline": "Senior Citizens Face Financial Strain from Aging Debt and Retirement Risks",
-      "summary": "Older Americans entering retirement face six-figure student debt balances and potential offsets against Social Security benefits. High living costs are forcing many seniors to delay retirement.",
-      "view": "Consumer lenders face higher default risks, while service employers gain access to an older workforce unable to exit the labor market. Heavy debt burdens divert disposable income away from discretionary spending toward basic interest payments. Watch for federal administrative updates regarding debt garnishment rules on Social Security income.",
+      "headline": "Older Americans Face Social Security Garnishment Over Student Debt",
+      "summary": "Older workers entering retirement age are discovering that delinquent federal student loan balances can trigger automatic withholdings from their monthly Social Security checks. Many report being forced to delay retirement plans indefinitely.",
+      "view": "Automatic Social Security withholdings for delinquent student loans directly impair low-income retiree purchasing power, triggering higher default rates on consumer credit cards and medical bills. Federal loan servicers face intense public pushback, while specialized elder-law organizations and credit-counseling non-profits see surge demand for administrative appeals, as highlighted by broader reporting on student loan distress.",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHhMV3lYSUw1dXRXSDRmRmUwMmZqZ0JMN1JpWURqNllLaWJ6OU5jbXlGUXZEdjNqOGF0aWdvcFpIOVpIVTdhcF9VV19CN09LNFU1UnFGM2VRUGNPb3RaZ1pkOUhKMXZxTmg0Z3dxLUZLeGNuOW1scmNvcXlzeUNWeHF5LWhwUno0c3BYNU9qcG5HQjl4bFMzb0hpWENpXzY0T0ZMUUl3?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Indonesia Limits Land Acquisition for Key Infrastructure to State Firms",
-      "summary": "The Indonesian government declared that only state-owned enterprises may directly buy land for national strategic projects. The policy aims to streamline development but limits private developer involvement.",
-      "view": "State-owned enterprises win exclusive access to prime development corridors, while private real estate developers lose direct access to key infrastructure deals. Restricting land assembly to state firms risks slow execution and higher project outlays. Watch whether private investors require government yield guarantees before committing funding to co-projects.",
+      "headline": "Indonesia Restricts Strategic Land Acquisitions to State-Owned Firms",
+      "summary": "The Indonesian government ruled that only state-owned enterprises may acquire land for designated strategic national infrastructure projects. The policy aims to prevent private land speculation and speed up project development.",
+      "view": "Restricting strategic land acquisition exclusively to state-owned enterprises (SOEs) is intended to curb speculative land pricing, but risks severe bureaucratic delays in infrastructure execution. State-backed infrastructure contractors (e.g., Waskita, Wijaya Karya) lock in project pipelines, while private real estate developers and foreign infrastructure funds are shut out of key transportation corridors.",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVktxZkdxeEY1SWlFbTRsVWJkZ2VXOFh5aTkzOTFNdHFoUWJPaUM4N3d2MzlDaHBsOEU0S3pBU3N5NUJjWTBNS1M3MjZELWg5UFZfaUFUa3kycllqX0dGYm1sekFQWjdBbVNzS29kSlUySUxJMnlmblJUMjRsQjdWZTNTNk5lY3F1SDI4RGNWT0tRYlFrd3RlU0ZxampVSDVL?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Prabowo Balances Budget Cuts with Inflation Risks Ahead of Ramadan",
-      "summary": "President Prabowo is reviewing energy and fuel subsidies to control government spending without triggering public backlash ahead of the festive season. Lowering spending is vital for fiscal balance, but reducing aid risks inflation.",
-      "view": "State finances win by keeping the fiscal deficit under legal limits, but lower-income households lose buying power right before a peak spending period. Removing fuel subsidies threatens to curb retail sales and drive up consumer price indexes. Watch for official announcements regarding targeted cash assistance to cushion subsidy adjustments.",
+      "headline": "Proposed Energy Subsidy Cuts Test Government Ahead of Ramadan",
+      "summary": "President Prabowo is weighing reductions to energy and fuel subsidies to control growing budget deficits. Economists warn that trimming subsidies right before Ramadan could trigger public backlash over rising food and transport costs.",
+      "view": "Reducing energy and fuel subsidies ahead of Ramadan is a fiscal necessity for President Prabowo's budget targets, but creates high political risk by spiking logistics and food transport costs. Bank Indonesia will face renewed inflationary pressure, favoring state fiscal balances while hurting household consumer discretionary spending and retail sector profits.",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSHptTmQyZ3lGbjNSVFZGYmpvdXQ0dEJHTWdnS1BScFEza3RkS0hZT2JRWUUyREFoaGU0dWFUWGVmRU12eTl5Vy0xRUZ0QjZzNnRqcXRWdklkNlJZQXhoYjVXV09ta2p1SFJId19xa0J3cUtJY3dpZlBKdTQxakZtUFFIa1lHNi1KWnU3TzNLQURKMzc2NldiXzk3dlpEeXItdHBRSk5HTXpLb2Ytd0VIT3pLaVpmNk40eFNxdXRzRW11WTFOQ21FUURDRm1LZ9IBzgFBVV95cUxNR19lbkNWMFpCWWZaTmVsQURrRHc5WnhVcTNBMngtdjVheU5DZUZDZnF3b2ZUOEJPU2pGYTBhWDNwUWxnSHpseGFhZFdjQVRfdjEyMVRyVnRPSHg1eTRDVTZuTnV5UDh2c3BoNElHMXJFVlVERHV2YmVqeW9xN0FhVGVzMWt2TnoxQW9MeDVPbnE4bkYtdi16aEtwczlycXNON2dpMUVJTnZ4Y0N5WHF6OUFPN3pueDgxZWFIRWRrQWczeFZQTVFweW5tTVpqdw?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Investors Demand Central Bank Independence as Leadership Decision Looms",
-      "summary": "Global markets are closely monitoring the selection of Bank Indonesia's next leadership, prioritizing institutional independence over political influence. Investors fear political control could weaken currency stability.",
-      "view": "Foreign portfolio investors win if a technocratic central bank chief is named, maintaining confidence in the rupiah and sovereign debt markets. Appointing a political ally risks triggering capital outflows as international funds price in potential monetary easing. Watch foreign capital flows into Indonesian sovereign debt following the appointment.",
+      "headline": "Foreign Investors Demand Independent Leadership at Bank Indonesia",
+      "summary": "International financial markets are closely monitoring the selection of Bank Indonesia\u2019s next governor, warning against political appointments. Investors want assurances that monetary policy will remain focused on inflation rather than political goals.",
+      "view": "Foreign portfolio investors view the selection of Bank Indonesia's next governor as a decisive test of monetary independence under the Prabowo administration, confirming market reaction analysis around central bank leadership continuity. A political appointment will trigger capital outflows from Indonesian sovereign bonds, while a respected technocrat will stabilize the rupiah and retain foreign capital.",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRiNHVFTW9PdTY2cENsU1ZLSVlSXzc0X2ExUWtiWUZHWkwyTERNN2gyRWFoVVRQV181dWNBU1g4ZUJVTGN4azNET2lxMEdIWTdDOGVEYUNVU3o0bEpPajBlTE8yQUZOR3F1R0J6ZGRQYlRsYnQ0dHNxQmJlbkh4Tko2aExIaURjc1EyX3NjZzc2RFVoX0Q5ZlJEWFRUTDM2YklR?oc=5"
     },
     {
       "section": "indonesia",
-      "headline": "Free School Meal Program Reaches Nine Billion Dollars in Outlays",
-      "summary": "Indonesia spent $9.5 billion on its flagship free meals initiative between January and October. The nationwide program aims to reduce malnutrition but is putting heavy pressure on the fiscal budget.",
-      "view": "Domestic food producers and distribution vendors win substantial state supply contracts, but fiscal conservatives lose as budget room for capital projects contracts. Financing large social welfare spending limits government funding for long-term power grid and transport infrastructure. Watch upcoming budget revisions to see if extra borrowing will fund next year's program.",
+      "headline": "Indonesia Allocates $9.5 Billion to Signature Free Lunch Program",
+      "summary": "Official reports show Indonesia spent $9.5 billion between January and October on President Prabowo's flagship school meals policy. While aimed at improving child nutrition, the massive expenditure is putting pressure on other public investment budgets.",
+      "view": "Allocating $9.5 billion to the flagship school lunch initiative prioritizes political campaign commitments at the direct expense of long-term capital expenditure on energy and transport infrastructure. Domestic food aggregators and agricultural suppliers secure lucrative government supply contracts, but sovereign credit rating agencies will view the fiscal expansion negatively.",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWDIwdGlxakNNVUtFYVZtcHpkZ1dkaTk0RHhianB1SURnZm96ejhId1pLOHZVeWhYamNHZWYtcENQMFltbTNkNjQyby15OTJ4Vk5UWDFTM3NwUkI0R3pOTHc2VDUyLWhFc0VCRF91X2RSblJlR0hMa2NaUmhMM2xqeGFCMHg5ZnB3X0VjLURIdTk2ajVxeWpsaklrYm1Ca0dyR2l5VlFqc0lWUVh6bElfTmFtcVZDcEZmcGtrUWNBRmFCZ2M?oc=5"
     },
     {
       "section": "crypto_fx",
-      "headline": "Global Central Bank Rate Hikes Squeeze Bitcoin and Gold",
-      "summary": "Tighter monetary policy from the Federal Reserve and the Bank of Japan is reducing appetite for non-yielding assets. Higher cash and bond yields are pulling capital away from gold and cryptocurrencies.",
-      "view": "Commercial banks and yield investors win as risk-free returns rise, while speculative crypto traders lose liquidity momentum. When major central banks raise rates together, global capital shifts from speculative assets into interest-bearing paper. Watch upcoming rate decisions from the Bank of Japan and the Fed for monetary policy shifts.",
+      "headline": "Expectations of Higher Interest Rates Drag Down Crypto Prices",
+      "summary": "Cryptocurrency markets fell as investors adjusted to economic signals that central banks will keep interest rates higher for longer. Speculative digital assets faced broad selling pressure as risk appetite declined.",
+      "view": "Sustained high interest rates strip speculative crypto assets of appeal, forcing institutional capital to migrate into risk-free yield vehicles like US Treasuries. Short-duration cash proxies and yield-bearing stablecoins win capital inflows, while high-beta altcoins and non-yielding digital tokens experience sustained liquidity drain.",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Global Central Bank Tightening Hits Gold and Bitcoin Markets",
+      "summary": "Monetary tightening by the Federal Reserve and Bank of Japan is pushing real inflation-adjusted bond yields higher. Both gold and Bitcoin face downward price pressure as holding non-yielding stores of value becomes less attractive.",
+      "view": "Synchronized monetary tightening by the Fed and Bank of Japan pushes real inflation-adjusted bond yields higher, undercutting zero-yielding stores of value like gold and Bitcoin, as analysts recalibrate long-term precious metal and crypto price trajectories. Yield-bearing fiat instruments gain, while precious metals miners and crypto exchange platforms face lower trading volumes and valuation compression.",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFBWYVpOUnI0d0phX0hkSXgwWlgwdGxjVV9VNmxmSnZZelpWNVBQTERLa2JENkI3X1ozNlhGN3c0dTVDVW9XS2FSYmRKUEdBcThGRDhuMU9pNUZtLW16UGFiT0V1V0luT2l1VDExY0pvVzVjc1FlUTkzV19RSVI5eno5X2NPcXpqS2J2RXpQVGhSTWk4TEpJN0hzWklmRGtqRFN0TWoxQ2MzUm9qcjFrNVg3WnZ5QldWQkpnbmxFS3lWOElZUnNMU2dfVUkzRHZTR3ZF?oc=5"
     },
     {
       "section": "crypto_fx",
-      "headline": "Ancient Bitcoin Wallet Moves Nine Hundred Million Dollars off Exchange",
-      "summary": "A dormant Bitcoin address from 2009 moved $900 million in tokens to private wallets without transferring them to commercial exchanges. The private transfer avoided immediate selling pressure on open order books.",
-      "view": "Over-the-counter liquidity desks win by facilitating large off-market transfers without disrupting spot order books, while retail traders avoid sudden price drops. Moving massive whale holdings between private wallets suggests institutional custody shifts rather than panic selling. Watch on-chain movements to monitor if any portion migrates toward exchange deposit addresses.",
+      "headline": "Satoshi-Era Bitcoin Wallet Moves $900 Million Off Exchange",
+      "summary": "A Bitcoin wallet dating back to the cryptocurrency's founding year of 2009 transferred $900 million worth of tokens to new addresses. None of the transferred funds were deposited onto commercial trading exchanges.",
+      "view": "The off-exchange transfer of $900 million in Satoshi-era Bitcoin signals an institutional custody migration or OTC portfolio restructuring rather than an imminent market liquidation, matching analyst readings of massive whale wallet movements. Institutional custodians win asset-under-custody fees, while retail derivative traders suffer from unfounded sell-off anxiety.",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUEyUkxTUHBQZ1RSY1JMMzM5QVZrTEoxUHY4aGN0U3QxV1dYTnNfUy1td1laa21KbGhuS1NzVlN3ZlQyR3JqUVhjLXJxWHg3OThkWnZwVER0ZEhBdHZmWDduOGpwMV9Ic2xzV1NxRWlyYkVNTUFMR2l2cjBmMXgxZHdqeUF1UGx5czFMR3VtRGUtSHpDNGtPdTRhUV8zVjdDUGpUOHBFbGlRVWY3ekFEWG5mWWJoSkM0d1c4?oc=5"
     },
     {
       "section": "crypto_fx",
-      "headline": "Bitcoin Drop Below Key Levels Triggers Massive Derivative Liquidations",
-      "summary": "Bitcoin's slide below $70,000 sparked over $1.2 billion in automated margin liquidations across major derivatives platforms. Over-leveraged long positions were forcibly closed as prices breached technical support levels.",
-      "view": "Offshore crypto exchanges and market makers win by earning liquidation fees while resetting market risk, but leveraged retail traders lose their entire margin deposits. Cascading stop-loss orders amplify downside price swings during market sell-offs. Watch open interest data on major derivative exchanges to see if leverage rebuilds.",
+      "headline": "Bitcoin Drop Below Technical Support Triggers $1.2 Billion Liquidation",
+      "summary": "Bitcoin's sudden price slide below key support levels triggered automated sell orders across major trading platforms. High leverage forced over $1.2 billion in bullish futures positions to be liquidated.",
+      "view": "The breakdown below key technical support triggered a classic leverage flush, aligning with market commentary describing an extreme liquidation cascade as Fed rate expectations re-price. High-leverage retail long positions lose capital entirely, while derivative market makers and institutionally backed OTC desks profit by absorbing forced sell orders at deep discounts.",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLUFvUmV4NkRTR3k0bnVVUjBYQTh5Z1BNX3NsTE1YWE9YUEpRMTJ4TEF5NFJfVmxPaUZQWl9CZEJpNGQtOTRMNmtYRHV0N3NUM2FtOUp1dWNaSV9OSlVYMFRwNld4ZWI4bUV4a251VjdzeUVnTW1EbFBuUndERzNjTWg1cDZ4Y1d1aXFPbzZYUXFoT2NJcnVBcXFXdFo?oc=5"
-    },
-    {
-      "section": "crypto_fx",
-      "headline": "Surging Real Interest Rates Weigh Heavily on Non-Yielding Assets",
-      "summary": "Elevated inflation-adjusted real bond yields are dragging down both gold and digital currencies. As inflation moderates while nominal borrowing costs stay elevated, non-yielding holdings become less attractive.",
-      "view": "Sovereign bondholders win attractive real yields, while bullion holders and digital asset investors lose relative financial appeal. Elevated real rates increase the opportunity cost of keeping cash tied up in non-yielding speculative assets. Watch U.S. 10-year real yield benchmarks to gauge when non-yielding assets might reach a price bottom.",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpseEFwZVVJNExHTzVwMTc5Sk1tRm5LUHNsRXFMUXpZelRqMHFSQTZ6SmgwbXNmTUR4bmp6VVctZFphMVl0NmdaSTlWN21odXhfQy1fZ1czeHp5RC1iak5sallNUnVXOFJCbExuZUVfZ1FhaUFzeUZzTGhnV1dXODJHdjY2Rkw0YzRwcTBycWZQX1dsbElWNmM0SFlJZnFkYzFSNkItcmV0Zw?oc=5"
     }
   ]
 }
