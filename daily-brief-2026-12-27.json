@@ -6,42 +6,54 @@
       "headline": "Indian Tech Sector Braces for AI Disruptions and Higher Visa Costs",
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONFpGaTVZLXMzUDJzZ2JqTEtIaHRndmp2bUllX2dfNV8zcGNBenRuQnlaX1NlTHh0X01ZeWM4VkstSEhkallFQldxU1JpdTNZQ2NTck5hSmN2YWxtNENka1ZWdHdjNzcxMzY2OHdGdU5iVVNNWTlDbFRtcVQyTUNGT1VIcUcwaG96Rk1RRVVXZDFkRXhidno2WjNaWlJKeDE0Nl9UczR2aWpTam0yYlcxZjhfWEdYYmJ0OWpoQU1OZ25QMFNqYXRXZmJzbGt4YXo2NW1OcmdXNHMzM3ZjcUJlY29GOFNXc21UakphRGVBeTc5UXFkcVZzUTVPMzNzYjIzcXdzXzk4aXFjZXFlamlaQkZ30gGXAkFVX3lxTE0tbmxqOTA0eDhRZHdpaDZLRFBuZ3lEOFVCcUVXZ0lfV0tDSjRPdVh2bGtWOUpmc2FmT3VTbllZUXlYV2t1U3FQWkJXNTNUbUI4aWNObWVVdVdJSFBRaVpGMlNtdjlOMXJocHBmdDIzcGhtNEdtQ2tWTkhMYXFjYlJwVHhnSUdkakExRUZoak9pT25QMFJTUWNBek8weE1pNlp1OWJpc1puTmNkWl9lbEpka3lwYjJPd1dZMFRDLWxrM2QzQkh5cWlIdmg0ZmlXMWhOUmIzY3NUV2Y2X2E3V3dTQ1NmSUo4ZTAxbkJZeVNvSS1sNE1hT2dMcWNXX0hEY0FZMjdLMXluRFFCRm41SFZtOEd4LW9sNA?oc=5",
       "prediction": "Expect average constant-currency revenue growth across top-5 Indian IT firms to decelerate below 4% year-over-year in the upcoming earnings quarter.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "The fresh headlines discuss unrelated companies like Ralph Lauren and EPAM, providing no data on revenue growth for top Indian IT firms."
     },
     {
       "section": "tech",
       "headline": "Illinois Bets Big on Quantum Computing Infrastructure and Talent",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT1NJMDNkWDItRi1IZldfY3FFWXdkLTRSZFpneGszQ1hyUHdiVDNLREJHWm85MGUyckpsN2VkQmlNRG10djA1R2V6YTV5YkliXzlNUXJ2VGtKNXNiOXdlelVPMC1oNnh6MmhuSHlsYjJyVjBlNGp3WVN5TnBTTHZNT3NGQzhGWmM?oc=5",
       "prediction": "Look for at least two major defense or cloud hyperscale firms to anchor permanent quantum R&D facilities in Illinois within the next nine months.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No new headlines were found, and the nine-month timeline for quantum computing R&D facility announcements is still ongoing."
     },
     {
       "section": "tech",
       "headline": "Taiwan Tech Sector Work Culture Holds Back Female Engineers",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhoMkZKNWlsUGRMS1RGeTgyN2c3NlZWYlcyVmtYNjNzaS1NRzZST3B0NXBUZWZuRkNpMXBSamxEc3JzdjZ2Mmt4TWxJZURsejI3VnhrZ1V6Qy1mSnNueEdzRm0zTTdqeUJlN21LbVkwbmtqdUNPRmdIOUR2TUlzN1pibkFGNEVaN0dOZTBHVlFKSUNmLXhSZnA2TE9ZdS1oQ1c3RXNUR3lvYTlX?oc=5",
       "prediction": "TSMC and major Taiwanese semiconductor vendors will introduce formal flexible-work and corporate childcare initiatives within the next six months to reduce mid-career female attrition.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No new reporting has appeared regarding flexible-work or childcare policies at TSMC or other Taiwanese semiconductor firms."
     },
     {
       "section": "tech",
       "headline": "Tech Groups Push New Guidelines for Power-Hungry Data Centers",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHRWamdpQVZVdHFZUXo4TE9xZmFtUkdYMmUzdFYzZlA0S2E1T0Y2bU1QU0kyQTBPcXFoQUdZZEdjT1hHS19CdkdYTkdIVFdkVjZXVUZkLWlrZG9wS1JoT0pUc1E2NTVEYlVwWDVoUzZ6TXFsd1dlV2E5WWd0VWpWNUxqMkNSek5IQVBTYmpvVDBTT1hnWi1FSlhPekY?oc=5",
       "prediction": "At least three US state legislatures will introduce mandatory off-grid power generation requirements for new data centers exceeding 50MW over the next 12 months.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "While headlines show growing state-level regulation and water-use bills for data centers, none confirm the introduction of mandatory off-grid power requirements in three states."
     },
     {
       "section": "markets",
       "headline": "Stocks Edge Higher in Low-Volume Holiday Trading Session",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
       "prediction": "The S&P 500 will surrender all holiday-session gains within the first three full-volume trading sessions of the new year.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The provided headlines indicate the market is still in the late-December holiday trading period, meaning the first three full-volume sessions of the new year have not yet occurred."
     },
     {
       "section": "markets",
       "headline": "Heavy Concentration in S&P 500 Masks Broader Market Weakness",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5",
       "prediction": "The S&P 500 Equal Weight Index will outperform the standard cap-weighted S&P 500 index by at least 250 basis points over the next two quarters.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "The two-quarter evaluation window has just started, and the provided headlines do not show comparative performance data between the S&P 500 Equal Weight and cap-weighted indices."
     },
     {
       "section": "markets",
