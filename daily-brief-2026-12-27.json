@@ -8,7 +8,7 @@
       "prediction": "Expect average constant-currency revenue growth across top-5 Indian IT firms to decelerate below 4% year-over-year in the upcoming earnings quarter.",
       "grounded": false,
       "status": "too_early",
-      "note": "The fresh headlines discuss unrelated companies like Ralph Lauren and EPAM, providing no data on revenue growth for top Indian IT firms."
+      "note": "While headlines report Indian IT stocks dropping following Accenture's revenue guidance trim, actual reported earnings showing constant-currency growth below 4% for top Indian IT firms are not yet available."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Look for at least two major defense or cloud hyperscale firms to anchor permanent quantum R&D facilities in Illinois within the next nine months.",
       "grounded": false,
       "status": "too_early",
-      "note": "No new headlines were found, and the nine-month timeline for quantum computing R&D facility announcements is still ongoing."
+      "note": "No new headlines were found to confirm or contradict whether major defense or cloud hyperscale firms anchored quantum R&D facilities in Illinois."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "TSMC and major Taiwanese semiconductor vendors will introduce formal flexible-work and corporate childcare initiatives within the next six months to reduce mid-career female attrition.",
       "grounded": false,
       "status": "too_early",
-      "note": "No new reporting has appeared regarding flexible-work or childcare policies at TSMC or other Taiwanese semiconductor firms."
+      "note": "No fresh information was found regarding new flexible-work or corporate childcare initiatives by TSMC or Taiwanese semiconductor vendors."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "At least three US state legislatures will introduce mandatory off-grid power generation requirements for new data centers exceeding 50MW over the next 12 months.",
       "grounded": true,
       "status": "too_early",
-      "note": "While headlines show growing state-level regulation and water-use bills for data centers, none confirm the introduction of mandatory off-grid power requirements in three states."
+      "note": "While state-level data center legislation and bills are being introduced, current headlines do not verify mandatory off-grid power generation requirements for facilities exceeding 50MW."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "The S&P 500 will surrender all holiday-session gains within the first three full-volume trading sessions of the new year.",
       "grounded": true,
       "status": "too_early",
-      "note": "The provided headlines indicate the market is still in the late-December holiday trading period, meaning the first three full-volume sessions of the new year have not yet occurred."
+      "note": "Fresh headlines discuss ongoing holiday session trading and the Santa Claus rally, but do not yet show the market's performance over the first three full-volume trading sessions of the new year."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "The S&P 500 Equal Weight Index will outperform the standard cap-weighted S&P 500 index by at least 250 basis points over the next two quarters.",
       "grounded": false,
       "status": "too_early",
-      "note": "The two-quarter evaluation window has just started, and the provided headlines do not show comparative performance data between the S&P 500 Equal Weight and cap-weighted indices."
+      "note": "While headlines note index strategies beating big tech, there is not yet sufficient data to confirm whether the S&P 500 Equal Weight Index outperformed the market by 250 basis points over the two-quarter timeframe."
     },
     {
       "section": "markets",
