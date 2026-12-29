@@ -7,8 +7,8 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1A3RUcxOUV5VmNOdmMwbTZhZmZJWERBU05DOUpYZ190cmcyWTVMUWY4eVBMYm9qNzJ6S0NjSzd6SVZIOG9OOFZMbkdReHo2SFZ5WFdmUFAxcmg3ajhBcU5NSGNwX3ZhQk9jWjdKTl9XNVVNd2NQUHhUNDJSUmY0WnhxZHZtQ1FGVEJabERyRUNNdXJjT2tFZQ?oc=5",
       "prediction": "Expect Microsoft and Alphabet to report at least a 150 basis point acceleration in AI-driven enterprise software revenue margins in their next quarterly earnings releases.",
       "grounded": true,
-      "status": "held_up",
-      "note": "Fresh Q1 earnings headlines for Alphabet and Microsoft report surging cloud growth and accelerating AI monetization, supporting the predicted AI enterprise revenue acceleration."
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Watch for China's Ministry of Commerce to announce counter-restrictions on critical semiconductor raw materials like gallium and germanium within 30 days.",
       "grounded": true,
       "status": "too_early",
-      "note": "The available headlines mention broader tariff and rare earth negotiations between the US and China, but do not provide specific confirmation of 30-day counter-restrictions on gallium and germanium."
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "At least two major US municipalities in Arizona or Texas will pass formal moratoria on new data center water permits before Q4 2026.",
       "grounded": false,
       "status": "too_early",
-      "note": "No new headlines were found to provide updates on municipal data center water permit moratoria in Arizona or Texas."
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "At least one major Hollywood studio will report a 20%+ reduction in average post-production costs for its major film slate within the next 12 months.",
       "grounded": true,
       "status": "too_early",
-      "note": "Fresh headlines cover studio mergers, box office trends, and streaming strategy, but offer no metrics on studio post-production cost reductions."
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
@@ -43,8 +43,8 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
       "prediction": "The CBOE Volatility Index (VIX) will remain elevated above 22 for the next 10 trading sessions.",
       "grounded": true,
-      "status": "missed",
-      "note": "Headlines report that the VIX plummeted 59% to its lowest level since September, directly contradicting the prediction that it would remain elevated above 22."
+      "status": "too_early",
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "S&P 500 consensus earnings estimates for fiscal year 2027 will be revised upward by at least 2% over the next two quarter reporting cycles.",
       "grounded": false,
       "status": "too_early",
-      "note": "While headlines discuss general stock rally predictions from Goldman Sachs, they do not present specific revision data for fiscal year 2027 consensus earnings estimates."
+      "note": "Not enough new information yet to say."
     },
     {
       "section": "markets",
