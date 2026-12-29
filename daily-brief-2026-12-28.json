@@ -6,42 +6,54 @@
       "headline": "Microsoft CEO demands tech industry focus on real profits from AI",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1A3RUcxOUV5VmNOdmMwbTZhZmZJWERBU05DOUpYZ190cmcyWTVMUWY4eVBMYm9qNzJ6S0NjSzd6SVZIOG9OOFZMbkdReHo2SFZ5WFdmUFAxcmg3ajhBcU5NSGNwX3ZhQk9jWjdKTl9XNVVNd2NQUHhUNDJSUmY0WnhxZHZtQ1FGVEJabERyRUNNdXJjT2tFZQ?oc=5",
       "prediction": "Expect Microsoft and Alphabet to report at least a 150 basis point acceleration in AI-driven enterprise software revenue margins in their next quarterly earnings releases.",
-      "grounded": true
+      "grounded": true,
+      "status": "held_up",
+      "note": "Fresh Q1 earnings headlines for Alphabet and Microsoft report surging cloud growth and accelerating AI monetization, supporting the predicted AI enterprise revenue acceleration."
     },
     {
       "section": "tech",
       "headline": "US bill expands chip software and equipment export bans against China",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFlFQmhYWDcwYXFzamJ1THZZS3pOX3FQU09qUEM4bGt6R19rejJXbFF4SERxTEp2SXJYLVEyR3RUMmowT1BQbnlMQVRKd0VxUk5QVUFUYzNZa3hxMFZnVllsaFZpalZXX2p3M2NmRUpnb2NkQWgyNUx1aXJ2QmkxZzFLVG1xSk9nWEdoak1iRmttVDFPYmR4anhCQU9zdkFKQkRHQUl0T2VYRE5DUE9MTE9IcVVUbEpfXzlwT1dqQVlWQ0xlTWU4S1l1b9IBywFBVV95cUxQNHg3cVQxczU5UXlvMjN1RGNlcGhRY3VUcEhsTUotVzVrRnpFNG5xeV9zMUhrSGdRanJFVVpyTElJUXFfMmsxU19jV2NMSk0zMDN1dGFqMHRndlFaLWwteWRxN1UwUzA5VzRwbWhWcFdHcDFRRk9RVHA2ZFRsN3pYWFdsLTB6OUQ2YjhBb0Fpc1UzWFR5QVdLb1N6REZPcW1ZdjNTeHVPY1VIa3M1UWJMeFVrbFhhTWt1aUozMW5xSTIxN3NGY2lsZXVoSQ?oc=5",
       "prediction": "Watch for China's Ministry of Commerce to announce counter-restrictions on critical semiconductor raw materials like gallium and germanium within 30 days.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The available headlines mention broader tariff and rare earth negotiations between the US and China, but do not provide specific confirmation of 30-day counter-restrictions on gallium and germanium."
     },
     {
       "section": "tech",
       "headline": "Surging AI data center water use strains local US municipal supplies",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSV9nLWlfNzBqN2ZrMElKYXRJZmw5cTByMGJHaE1iMXprVTNyWFJ6QTg0ZDRDcHdHZmxjcUZxYlowTUJuQVhVZzItSDA3c0tkZFNuUFkySmtSZzRpX09Pd19iWExxbFI1Yl9hYURRSEtjallSQzR6VE1wNFBtdG9HdXdfTkFnQW9jTzluaHNUMF9mcTZSNEQyLUdmSkZYNmIyTHNubkxjMjlZLVpXYTF2NTU3WDBDUQ?oc=5",
       "prediction": "At least two major US municipalities in Arizona or Texas will pass formal moratoria on new data center water permits before Q4 2026.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No new headlines were found to provide updates on municipal data center water permit moratoria in Arizona or Texas."
     },
     {
       "section": "tech",
       "headline": "Hollywood studios accelerate AI tool adoption to cut film production costs",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdG5FQWw1bTlrRjV4cjFfcVVMMmZ2b1loc3ZXOGNXRHlFSzhpS0VHblF3Z2NJY1dXLWtGOW5vajNPQndSSWk2eVlKYjB6dU1CbUFvLWVBV1dVQkdCM0NUU283blVZalpCS1ZxM3ljWTJIMDBrTnZKSkczNTk4by16MzJTM052MXktcjRnTThsaUpQdG96MTNoaWl3RTl0WVBqTEJZUmFfUWE?oc=5",
       "prediction": "At least one major Hollywood studio will report a 20%+ reduction in average post-production costs for its major film slate within the next 12 months.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "Fresh headlines cover studio mergers, box office trends, and streaming strategy, but offer no metrics on studio post-production cost reductions."
     },
     {
       "section": "markets",
       "headline": "US strikes on Cuba and chip export bill drag down stocks",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
       "prediction": "The CBOE Volatility Index (VIX) will remain elevated above 22 for the next 10 trading sessions.",
-      "grounded": true
+      "grounded": true,
+      "status": "missed",
+      "note": "Headlines report that the VIX plummeted 59% to its lowest level since September, directly contradicting the prediction that it would remain elevated above 22."
     },
     {
       "section": "markets",
       "headline": "Goldman Sachs stays bullish on US stocks despite market friction",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU1aSG5PbzNmc1RvcEV6UGxwcmN0MnBCeGkxYk50Rzk0ejRBNFJaRUwyUzM5elNpQU10SF84c3Z4YmxfY2tWdTRfaVQ4endqOG1ScE01TVhoZVFuZm5KMUxZMlRRTUhqYkxqbTRvdjhKeGJCRVFkeEhfeFItdVd5Y1RiQ29aQXY3YXpNLWlLU3hWcm03V1UxYnZOZ3NGUWJfRHFKb1lQMA?oc=5",
       "prediction": "S&P 500 consensus earnings estimates for fiscal year 2027 will be revised upward by at least 2% over the next two quarter reporting cycles.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "While headlines discuss general stock rally predictions from Goldman Sachs, they do not present specific revision data for fiscal year 2027 consensus earnings estimates."
     },
     {
       "section": "markets",
