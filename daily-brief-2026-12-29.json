@@ -8,7 +8,7 @@
       "prediction": "At least two major US suburban counties will pass binding multi-year data center construction moratoriums before Q3 2026.",
       "grounded": true,
       "status": "too_early",
-      "note": "No fresh headlines were found to evaluate whether any US suburban counties passed data center construction moratoriums."
+      "note": "No fresh headlines were found regarding local data center construction moratoriums."
     },
     {
       "section": "tech",
@@ -17,7 +17,7 @@
       "prediction": "Apple will formally sign a supply agreement with CXMT for memory components in its non-flagship devices within the next two quarters.",
       "grounded": true,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding a supply agreement between Apple and CXMT."
+      "note": "No fresh headlines were found concerning a formal supply agreement between Apple and CXMT."
     },
     {
       "section": "tech",
@@ -26,7 +26,7 @@
       "prediction": "Aggregate headcount across the enterprise software sector will contract by an additional 3% before year-end 2026.",
       "grounded": false,
       "status": "too_early",
-      "note": "While tech layoff trackers confirm ongoing job cuts across major firms, aggregate headcount contraction data for the enterprise software sector is not yet available."
+      "note": "While tech layoff trackers indicate ongoing job cuts, the headlines lack specific metrics to confirm or refute a 3% aggregate headcount contraction in enterprise software."
     },
     {
       "section": "tech",
@@ -35,7 +35,7 @@
       "prediction": "The first major studio feature film with over 50% AI-generated visual effects background assets will hit theatrical release by Q4 2026.",
       "grounded": false,
       "status": "too_early",
-      "note": "No fresh headlines were found regarding major studio feature film releases utilizing AI-generated visual effects background assets."
+      "note": "No fresh headlines were found regarding major studio feature film releases using AI-generated visual effects."
     },
     {
       "section": "markets",
@@ -44,7 +44,7 @@
       "prediction": "The S&P 500 will decline by an additional 4% to 6% to retest key support levels within the next 30 days.",
       "grounded": false,
       "status": "too_early",
-      "note": "Headlines indicate stock market steadying and rally hopes, but lack explicit performance metrics to confirm whether the S&P 500 declined 4% to 6% within the 30-day window."
+      "note": "Market headlines discuss pullbacks and the end of a correction, but do not state whether the S&P 500 specifically declined by 4% to 6%."
     },
     {
       "section": "markets",
@@ -53,7 +53,7 @@
       "prediction": "Coinbase derivative trading volume growth targets for the upcoming quarter will be revised down by at least 15%.",
       "grounded": true,
       "status": "too_early",
-      "note": "The reporting indicates Coinbase achieved a record trading share, but provides no specific information regarding revisions to its derivative trading volume growth targets."
+      "note": "Headlines note Coinbase hitting a record trading share, but provide no specific information on derivative trading volume growth target revisions."
     },
     {
       "section": "markets",
