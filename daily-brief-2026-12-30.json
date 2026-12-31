@@ -6,42 +6,54 @@
       "headline": "Big Tech Keeps Cutting Jobs as Companies Pivot Toward AI",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb29sLTdIdHBpTlpEU095blRnYkt4V0N5YzBsSlFrdnRjME5FWEQwY3dOaVpQU19jWFdDaUJMeXo4VFlRaG9od0hxbEdyQnR6N1NITmVQNVBrM0tOdTRxYWp2V0J1UkRWeWhJcnFQSU96M1lIYUFZanNDeWVoRVR5dHFRRmEwQ1Nlbk9NN2pqcTZlRHNYYnUzbFo0VzVGYUZUSU03TEk1UGE2QjU0SmhrS3VQNjZTWjR2dnBjSldORnpNOHBjcU4zUDkyTXQzcGZUeGd0Q1dQRDdfelY2LUNsZ3NRTE42d2NZQTZSdzhMUHRxMFRGWEJjZzJSZnQ?oc=5",
       "prediction": "Expect median operating margins for mega-cap tech software firms to expand by at least 150 basis points in the upcoming quarterly earnings cycle.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The fresh headlines provided do not contain data on mega-cap tech software operating margins or quarterly earnings."
     },
     {
       "section": "tech",
       "headline": "Smuggled Nvidia Chips Keep Powering China\u2019s Growing AI Ambitions",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5",
       "prediction": "Watch for the US Department of Commerce to issue expanded secondary export bans targeting logistics hubs in Southeast Asia within the next 90 days.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No fresh headlines were found to indicate whether the Department of Commerce issued expanded secondary export bans in Southeast Asia."
     },
     {
       "section": "tech",
       "headline": "Next AI Wave Will Focus on Sovereign Power and Autonomous Agents",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR29HMzRHVGIwOWczMVBEWTQtRHdNbVJXS3h0VndsdXdSeFZNMnlCblFJX2gyYkJFM0tZd2ZQdkloRWJqUlN5MEVTcGM1OW15dGZKMVVPNkRRTk8ybTJEMEdtVGtUUl9pZWNuVWxHUWhhZlVmOUN6WEw4cTFhLV9SM3pGRnBNdlpjUk5zMGF3Zk9zMjg0eXMzNGV5UlIxLTlDVl9fV0Vmcm5XY2IxNnh4dHk0TnVjbnJ6NU5lNklCczl1dWhudkhPcllVTzltRHgtY3F5Yg?oc=5",
       "prediction": "At least two G7 governments will announce state-backed sovereign AI infrastructure programs exceeding $2 billion before the end of Q2.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No fresh headlines were found regarding G7 government sovereign AI infrastructure program announcements."
     },
     {
       "section": "tech",
       "headline": "Tech Trade Group Sets New Standards to Curb Data Center Power Usage",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHRWamdpQVZVdHFZUXo4TE9xZmFtUkdYMmUzdFYzZlA0S2E1T0Y2bU1QU0kyQTBPcXFoQUdZZEdjT1hHS19CdkdYTkdIVFdkVjZXVUZkLWlrZG9wS1JoT0pUc1E2NTVEYlVwWDVoUzZ6TXFsd1dlV2E5WWd0VWpWNUxqMkNSek5IQVBTYmpvVDBTT1hnWi1FSlhPekY?oc=5",
       "prediction": "Expect municipal utility boards in key US data center clusters to enact mandatory peak-load surcharges on facilities exceeding 50MW within six months.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No fresh headlines were found concerning municipal utility peak-load surcharges on data centers."
     },
     {
       "section": "markets",
       "headline": "Stocks Drop as Fed Signals Interest Rates May Stay High",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
       "prediction": "The yield on the 10-year US Treasury bond will push past 4.80% prior to the next FOMC policy decision.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The fresh headlines mention rate hikes and bond yield swings but do not state whether the 10-year Treasury yield crossed 4.80%."
     },
     {
       "section": "markets",
       "headline": "Wall Street Falls as US Airstrikes in Cuba Trigger Geopolitical Panic",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
       "prediction": "Defense sector benchmark ETFs will beat the broad S&P 500 index by at least 300 basis points over the next ten trading sessions.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "No fresh headlines were found to assess defense sector ETF performance relative to the S&P 500."
     },
     {
       "section": "markets",
