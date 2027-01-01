@@ -6,42 +6,54 @@
       "headline": "Tech job cuts surge past voluntary resignations in market shift",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3duZXhyQXdTZXJEWi16YmwtR2EtSkZEVXItZDNTdHoyYThqaEZBVGc4M2tsYWR0VlhUc2szTEdQWjh5dDlYRkZxVTVhd29nNU9HLVRwSTk1RmtTYnNSeTdfZGJCY1dIWEZDTjY2LXNiNHBSRU5oNV93OTJPYXNhUEhzb2o4MnlaLUU3MUJncmNGQndpalpIeHRpYk83bVNncnc?oc=5",
       "prediction": "Expect median tech sector stock-based compensation expense as a percentage of revenue to decline by at least 150 basis points across Q1 2027 earnings reports.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "None of the fresh headlines provide data on tech sector stock-based compensation expense changes for Q1 2027 earnings reports."
     },
     {
       "section": "tech",
       "headline": "Sovereign and autonomous AI agents expected to dominate tech in 2027",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR29HMzRHVGIwOWczMVBEWTQtRHdNbVJXS3h0VndsdXdSeFZNMnlCblFJX2gyYkJFM0tZd2ZQdkloRWJqUlN5MEVTcGM1OW15dGZKMVVPNkRRTk8ybTJEMEdtVGtUUl9pZWNuVWxHUWhhZlVmOUN6WEw4cTFhLV9SM3pGRnBNdlpjUk5zMGF3Zk9zMjg0eXMzNGV5UlIxLTlDVl9fV0Vmcm5XY2IxNnh4dHk0TnVjbnJ6NU5lNklCczl1dWhudkhPcllVTzltRHgtY3F5Yg?oc=5",
       "prediction": "At least three G20 nations will issue binding procurement rules requiring public-sector AI models to run on domestically sited, air-gapped infrastructure before the end of Q3 2027.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No fresh headlines were found regarding G20 government procurement mandates for domestically sited or air-gapped AI models."
     },
     {
       "section": "tech",
       "headline": "Holiday cyberattacks spotlight growing corporate espionage targeting AI firms",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOandpTV8zZmUzNXF3X3huMWRkcWQzcTlKMkNYUW9HejR1MlJGTWtyN0MtclJYck9RVnhIdVhfU18xWi1URzg0M2dvb280UmJ2LV84VXVBSS04c2ZxMlZQc09XcFFsU1NFNkJJS05XNmVlSGp5cmFTdUFLaXlxTnBTc3lnX1A3R2pRRnFKLUZCeV9KSU1kbTJJWWwyWDZyeTdSM1Zxbzl0ZHV4czhMMk14bXp3bVFqd1pNdUpWc2RwZ3RBcllVOUVXc3Q1RUFiX1dUY2twQ1JBMUFraldiNzVuTEdNTXN3UEs3?oc=5",
       "prediction": "Watch for the SEC or federal regulators to mandate explicit disclosure of model weight breach incidents in 10-K filings before mid-year 2027.",
-      "grounded": false
+      "grounded": false,
+      "status": "too_early",
+      "note": "No fresh headlines were found concerning SEC or regulatory disclosure mandates for AI model weight breaches."
     },
     {
       "section": "tech",
       "headline": "Wall Street searches for AI profits outside the traditional tech sector",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0d5dVNLYWl5My1uNGlaWUZhaEp0eUdFZzZfZE8wUGFwMjdPZms2VFhjamdrbVpCSEh6YTVIakYzZFlkU09aQmRiY1ZVeWNFdGotdnZoWF9ERHpXbURWSXFGaDM5akZfdGJxdGtkYU1jWEpzbG1TYUp0SkJsODhtMlYyZlpaWVY1Umc4bEMtU2xvS1RDNVlBY0lMNXRPQ0s1QlJDMlZEZVlsaEZqRGJpMnZQZDFVUEJPREc1cjNIanc?oc=5",
       "prediction": "Industrial and healthcare sector earnings conference calls will show a 40% year-over-year increase in quantified AI-driven cost savings metrics by the close of the Q2 2027 reporting cycle.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The provided outlooks and transcripts do not offer quantified metrics on AI-driven cost savings from industrial or healthcare earnings calls."
     },
     {
       "section": "markets",
       "headline": "US stock indexes end 2026 with modest single-digit gains",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOFFncjJ5U2JfaGlOaFYtcGhXZzNfRmdWWHVacm9WMU9mVVo3eXA1SW1sNHd1NWo3c0prRnlGN3NmbS10YTJ1c1J3cThzMG9MOHhpUWpXM3RxVnVCemxZQWhDNm9FVGF4NDRUUmVhTTdYUVhMaXROVjlvZWJxM0RaUU5KVjZ3UHo0VmJ4T2Nhb3ZiSUxlRUJqN2JvZFlIM0stNE9jWmE5TjExS3pYRmNGOC1JUlVtb0NtQk15RkQ2NXdESlUtNXZqcWdQcGR6cFNXX3E5dVdzcXBMeGl0bTZGQQ?oc=5",
       "prediction": "The S&P 500 forward price-to-earnings multiple will compress below 19x before the end of the second quarter of 2027.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The 2027 outlook articles do not report the S&P 500 forward price-to-earnings multiple compressing below 19x."
     },
     {
       "section": "markets",
       "headline": "Indian stock market suffers first annual loss in eleven years",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeF9pdHRsVEVKLTJxdFEtWU1KVlFqWk8yOThNV1hXQVNZbXRvYzJiMGZsMnA0UllUTGtUV2JZNmkwa1FjamVWNXVMejRXRzhBRnhLbzQxOGhxUmM4UWNfOWFpN0U3dXFoMDRjc0FWVUZVR19lZHFTUHBld2JFaTJDZkwxcThjOEZtaGc4VklpUk9OSW9BS2Faal9hOW9hR0lPalM3a2JQdnFKZw?oc=5",
       "prediction": "Foreign institutional investors (FIIs) will remain net sellers of Indian equities for at least two of the next three calendar months.",
-      "grounded": true
+      "grounded": true,
+      "status": "too_early",
+      "note": "The headlines reflect on record 2026 outflows and speculate on 2027 prospects, but do not yet establish net monthly flow figures for early 2027."
     },
     {
       "section": "markets",

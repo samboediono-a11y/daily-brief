@@ -1,0 +1,231 @@
+{
+  "date": "2027-01-01",
+  "predictions": [
+    {
+      "section": "tech",
+      "headline": "AI Surge Fails to Stop Tech Worker Layoffs",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHF3ZFFDT1U5dko0N001Z2NjM1ZJNmdyV0N3eDBvODR2dWh1Z2VpRGZaak9KYlNWYm9vVGhfX2htejdVTDlSdzFDUG9tUkxEbFp3MnRpZVA2N3pqYjNQRW5ENmJFUXdsOGxZQURYRnFlOG1wYkxNUFRqRlJrdXdkdkw2bkJLQ053YVNrdmhuRU9mVkFDRy0tdVMzN19tTGtab2FpWHRRVllEUUdKaHpDbnJ5RHpmVWY3VS14dDRxSQ?oc=5",
+      "prediction": "At least three mega-cap tech companies will announce further workforce reductions of 5% or more alongside raised CapEx guidance during the Q1 2026 earnings season.",
+      "grounded": true
+    },
+    {
+      "section": "tech",
+      "headline": "Holiday Cyberattacks Expose Growing Spy Threats Against AI Labs",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOandpTV8zZmUzNXF3X3huMWRkcWQzcTlKMkNYUW9HejR1MlJGTWtyN0MtclJYck9RVnhIdVhfU18xWi1URzg0M2dvb280UmJ2LV84VXVBSS04c2ZxMlZQc09XcFFsU1NFNkJJS05XNmVlSGp5cmFTdUFLaXlxTnBTc3lnX1A3R2pRRnFKLUZCeV9KSU1kbTJJWWwyWDZyeTdSM1Zxbzl0ZHV4czhMMk14bXp3bVFqd1pNdUpWc2RwZ3RBcllVOUVXc3Q1RUFiX1dUY2twQ1JBMUFraldiNzVuTEdNTXN3UEs3?oc=5",
+      "prediction": "At least one leading frontier AI lab will mandate strict physical air-gapping or specialized zero-trust hardware enclaves for model weight storage before Q3 2026.",
+      "grounded": false
+    },
+    {
+      "section": "tech",
+      "headline": "Companies Lag Behind on Quantum Computing Encryption Threats",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXhaZnVJeC1rZEstY2E0UmptV1J6aWEzNG5idzRwV2h3RnZia0Nza3RrRmVDdFBqQ2NKdkJtajAwV0ttdjdFNXJRN1VRZ0NPQjFYNzNwUEt0TXVtOXUxYzRzcm1NSUhtZC1YWWJ5cU5WNmYzWGFKVjhGMDJWa29UNGM1WWV0Nnh4RVN2VmlObUc3aGZENmtRQg?oc=5",
+      "prediction": "Major enterprise software vendors, including SAP and Oracle, will release mandatory post-quantum cryptographic upgrade roadmaps for core enterprise databases before year-end 2026.",
+      "grounded": true
+    },
+    {
+      "section": "tech",
+      "headline": "Investors Demand Real Earnings From AI Beyond Pure Tech",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0d5dVNLYWl5My1uNGlaWUZhaEp0eUdFZzZfZE8wUGFwMjdPZms2VFhjamdrbVpCSEh6YTVIakYzZFlkU09aQmRiY1ZVeWNFdGotdnZoWF9ERHpXbURWSXFGaDM5akZfdGJxdGtkYU1jWEpzbG1TYUp0SkJsODhtMlYyZlpaWVY1Umc4bEMtU2xvS1RDNVlBY0lMNXRPQ0s1QlJDMlZEZVlsaEZqRGJpMnZQZDFVUEJPREc1cjNIanc?oc=5",
+      "prediction": "Non-tech S&P 500 companies reporting verifiable AI-driven operating margin expansion will outperform the tech-heavy Nasdaq 100 over the next two fiscal quarters.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "Stocks Slump Into Year-End, Trimming 2026 Gains to Six Percent",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
+      "prediction": "The S&P 500 equity risk premium will widen by at least 35 basis points during January trading as Wall Street analysts revise first-half earnings estimates downward.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "Middle East Tensions Drive Oil and Bond Yields Higher",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
+      "prediction": "Brent crude will hold above $90 per barrel through the coming month, keeping the US 10-year Treasury yield anchored above 4.80%.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "Diversified Portfolios Fall Behind Big Stocks for Another Year",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdDk4bGR1X01QaXVfc2NSbS1JVHB1TGFwSzAyZGN3c0ZjUzlwZGVZSC1ZYlJqbmd4dkVXSzctNGFXeU1ndzY0VFZ6UWFybEVSLTkwYWVxdVJmM2p5a2g1emFPdFJsLUZHcXFZcmd6ZmhraEM1Zko2ODVvd3daM08zQ3k0bGVTMEUxUXl6ckpIdk1sMjJnb0Vua2RidnBtMVZsaVZLYld3RmJSMHJCYWptZGRDOHg?oc=5",
+      "prediction": "Actively managed multi-asset funds will suffer a third consecutive quarter of net retail redemptions in favor of cap-weighted US index funds through Q2 2027.",
+      "grounded": true
+    },
+    {
+      "section": "markets",
+      "headline": "Higher Borrowing Costs Force Investors to Rewrite Their Playbook",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa2JwVnl3SWFKYUowUnFRUUEyYmc2VXJBNE9YWFNTaG5VSVNTb1g4UlhxOEFDTnRfa0Y1NG4zbXpGZ19rS2ZZWE1IbTNtQXh3NnZTVW93TlZqNlJaZEliV1o2YnJFLVpuT3V1c1J4aTVaMHdnYVBEQ29NOGw0b0JIVmNqUGZlYkhOS0I4VHpzQm9XM3hPYUdNR1N5Z1ZUeUZYN2hWNDE3eXRpVGR3Q09fQ0pNUGpKQWVpZDZ6RWpQUDU0bXdndmUxWnpZd05BRUw1VkFBVWZ2T0Q?oc=5",
+      "prediction": "US high-yield corporate credit spreads will widen by at least 75 basis points over benchmark Treasuries before mid-2026 as refinancing deadlines force restructurings.",
+      "grounded": true
+    },
+    {
+      "section": "indonesia",
+      "headline": "Central Government Spending Squeezes Indonesian Regional Budgets",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaUttWFNVZXNFZEdCOERSTzNxbE5lRnRxNGtXeDdVcUJaSFlCU1E1Yzk3WW50MWtCRXY1alNxV0hiWks1S0U0YnM2cjRIY1p6dVVhVWdQX1lJazJUSG1WLVpjQzZRczJiTm1ySTBONFc4S0RVZEdCTkh3cFBxb0R2Zm92ZTRtMk9KczF6SDhxcm5xWGxUaGhYeFo0elYwZTVuSEM1QlRrU0VFc0dQZzFiVDNRTmFkdHJtbDkteVI1alhvbjhETUEweQ?oc=5",
+      "prediction": "Capital expenditure allocations across provincial budgets in Java and Sumatra will decline by at least 12% year-over-year in upcoming regional budget revisions.",
+      "grounded": false
+    },
+    {
+      "section": "indonesia",
+      "headline": "High Voting Threshold Leaves Millions of Indonesians Without Representation",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeTV5bHIweGstaVNfMnFfNXZ6WHExNGZJOXJueUtFaWpBVWtGNkVZY3A0R1ZLNlZEZWZuOU9XY0ZsUy1mb3QzUWJTUUdzNkpKUVpVSHduM2Y0TUdqbDM1MjhPMTZvU3RrdWM2U29Pb1lhcWY2b0tDYW1WeFU3cUtrWExLUDRUVVpMOVBGQnMtM2tHZFRNWllXd1FsaUlyZUF3Y1ZfM2Y2Z2FEVnZwTm1pOXk4X2ZSOFBLNnlMS2ZIY9IBvwFBVV95cUxPZE1xRlNjdlVWNHRYSlZ6NHhlRDExdV94WkpwR1ZsaFUyM0Mtc19ma3ZfVkhiVTd1OVZKX19waXJkMlZPUXdCNUpscXdCSWVZVlBlT2x2VWFkSzJZS2YtZTU1eGl6YklMTlhhcEVDWi1raWpROXV4dTBMOVV6T0ZDNUlvOEhBSDlkSU0tWGlzTDNDT29qVUVHYWNWVjBoU0xpU1VrbDVpYVp2ZFNqYUNQQ1BDcVc2REZ0emFNRDAtOA?oc=5",
+      "prediction": "The Indonesian Constitutional Court will accept a judicial review challenging the 5% legislative threshold and mandate a lower barrier within the next eight months.",
+      "grounded": false
+    },
+    {
+      "section": "indonesia",
+      "headline": "Indonesia Rebuffs Claims of Bypassing U.S. Semiconductor Sanctions",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVJmclpJSklVVUhkTTRobzlXOUE1TkVreXJuQ1BlQnVNaW90ZjNWb2MtRVFBSUdNbDBBQ3h5RlFhTkplOTZPRW54TkRzVjBWa3dpbnJNMlhpdG1YSmE0YUhLSG5mMVFrTXM2bmlCRGlGZFhUUm01eTlaVFZxQ3MtcHdXMlNUdXkzS1piMHBJOHF6eWg1eUdQYkZfTTFkb2VVUVE?oc=5",
+      "prediction": "The US Department of Commerce will impose mandatory end-user verification audits on all advanced computing accelerator shipments arriving at Indonesian ports before Q4 2026.",
+      "grounded": false
+    },
+    {
+      "section": "indonesia",
+      "headline": "Economists Defend Findings Following Public Criticism From Prabowo",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjE1TWtOVEdCTHA2aURCN1B4N0VtQk5wWE8tODFoYmVRaUZ6dGE2TWhielZPSFlvYlRmTk4tUmFsZEdMQmhROUtDdVFQR1Z4ZFZJdkRjZTFLYlZHMGN6ZTN3MC1STldzRU14YjMzVGhuN3pNdUZ5QzI1ZEZReGpHYnlIc0k3Z2UyVGQ2SnVoZ3ZPRnVqLV95T0g5Qmk0ZTJMNEUtbWx6TW4wLXJHbTQ1Z2dmbw?oc=5",
+      "prediction": "At least one major international credit rating agency will explicitly cite policy predictability and fiscal governance risks in its next sovereign debt outlook review for Indonesia.",
+      "grounded": false
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Central Bank Rate Hikes Threaten Crypto and Gold",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFBWYVpOUnI0d0phX0hkSXgwWlgwdGxjVV9VNmxmSnZZelpWNVBQTERLa2JENkI3X1ozNlhGN3c0dTVDVW9XS2FSYmRKUEdBcThGRDhuMU9pNUZtLW16UGFiT0V1V0luT2l1VDExY0pvVzVjc1FlUTkzV19RSVI5eno5X2NPcXpqS2J2RXpQVGhSTWk4TEpJN0hzWklmRGtqRFN0TWoxQ2MzUm9qcjFrNVg3WnZ5QldWQkpnbmxFS3lWOElZUnNMU2dfVUkzRHZTR3ZF?oc=5",
+      "prediction": "Spot gold will retest key technical support below $2,300/oz while Bitcoin remains capped below $70,000 through the end of the current quarter.",
+      "grounded": true
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Satoshi-Era Miner Shifts Nine Hundred Million Dollars in Bitcoin",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUEyUkxTUHBQZ1RSY1JMMzM5QVZrTEoxUHY4aGN0U3QxV1dYTnNfUy1td1laa21KbGhuS1NzVlN3ZlQyR3JqUVhjLXJxWHg3OThkWnZwVER0ZEhBdHZmWDduOGpwMV9Ic2xzV1NxRWlyYkVNTUFMR2l2cjBmMXgxZHdqeUF1UGx5czFMR3VtRGUtSHpDNGtPdTRhUV8zVjdDUGpUOHBFbGlRVWY3ekFEWG5mWWJoSkM0d1c4?oc=5",
+      "prediction": "On-chain forensic firms will publicly confirm the target addresses belong to a qualified institutional custodian within 14 days, preventing a broader spot-market liquidation.",
+      "grounded": false
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Quantum-Safe Bitcoin Payment Costs Fall Dramatically",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUxGSzBYS2VURGY4TGdWZkZ0emtFcVE4N25ZdUFhb0pPMW1WOHpTbnRzcXJ2aDNES3I1YnhPTFlFbWpzTlFDa3lIbkVGb1picV9QdW1zREs3UUJmenZfZlBQZzNXWFpacE1vb3NqcFNtd2sxU0ZDVUhscVh5Rzl6OEwtcnBiYXRNQ3UtU1ZIN280cEREVVJmYVh4elcyYmhsMUhENS1PUlhoWVY0S3lyTFI1UFVKMEpxZUE?oc=5",
+      "prediction": "A formalized Bitcoin Improvement Proposal incorporating these low-cost post-quantum signatures will be submitted to the Core developer repository within six months.",
+      "grounded": false
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Kraken Flash Crash Hands Massive Bargains to Lucky Buyers",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5",
+      "prediction": "Kraken will implement mandatory price-band execution collars on all major USD trading pairs within 30 days to halt matching engine fills during extreme illiquidity.",
+      "grounded": false
+    }
+  ],
+  "stories": [
+    {
+      "section": "tech",
+      "headline": "AI Surge Fails to Stop Tech Worker Layoffs",
+      "summary": "Tech companies continued cutting staff through 2026 even as capital spending on artificial intelligence reached record levels. Executives are reallocating corporate cash away from broad payrolls to pay for specialized chips and server infrastructure.",
+      "view": "Markets are explicitly rewarding management teams that trade white-collar headcount for GPU infrastructure, as evidenced by equity jumps following AI-restructuring announcements like Block's. Software engineers and corporate support staff are the clear losers, while hardware vendors and hyperscalers capture the reallocated payroll budget. This reallocation of OpEx into server CapEx artificially supports operating margins in the short term while concentrating corporate spending into hardware buildouts.",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHF3ZFFDT1U5dko0N001Z2NjM1ZJNmdyV0N3eDBvODR2dWh1Z2VpRGZaak9KYlNWYm9vVGhfX2htejdVTDlSdzFDUG9tUkxEbFp3MnRpZVA2N3pqYjNQRW5ENmJFUXdsOGxZQURYRnFlOG1wYkxNUFRqRlJrdXdkdkw2bkJLQ053YVNrdmhuRU9mVkFDRy0tdVMzN19tTGtab2FpWHRRVllEUUdKaHpDbnJ5RHpmVWY3VS14dDRxSQ?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Holiday Cyberattacks Expose Growing Spy Threats Against AI Labs",
+      "summary": "A wave of sophisticated holiday intrusions targeted artificial intelligence firms, sparking fresh fears over state-sponsored corporate espionage. Attackers are increasingly focused on stealing proprietary algorithmic weights and confidential training datasets.",
+      "view": "The primary objective of state-sponsored cyber espionage has shifted decisively from operational user data to proprietary model weights, which represent billions of dollars in compute spend. Foundational AI labs lose their core commercial moat if weights are exfiltrated, while adversarial state-backed rivals win by bypassing frontier training costs entirely. This threat will force AI developers to retreat into costly, air-gapped training environments that slow down rapid deployment cycles.",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOandpTV8zZmUzNXF3X3huMWRkcWQzcTlKMkNYUW9HejR1MlJGTWtyN0MtclJYck9RVnhIdVhfU18xWi1URzg0M2dvb280UmJ2LV84VXVBSS04c2ZxMlZQc09XcFFsU1NFNkJJS05XNmVlSGp5cmFTdUFLaXlxTnBTc3lnX1A3R2pRRnFKLUZCeV9KSU1kbTJJWWwyWDZyeTdSM1Zxbzl0ZHV4czhMMk14bXp3bVFqd1pNdUpWc2RwZ3RBcllVOUVXc3Q1RUFiX1dUY2twQ1JBMUFraldiNzVuTEdNTXN3UEs3?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Companies Lag Behind on Quantum Computing Encryption Threats",
+      "summary": "Industry experts warn that global business systems remain unprepared for quantum computers capable of shattering current encryption standards. Re-engineering legacy corporate software to handle post-quantum security will require years of complex rewrites.",
+      "view": "As federal audits like the GAO report confirm systemic lag in post-quantum migration, enterprise IT is heading toward an unavoidable multi-year compliance crunch. Legacy financial institutions and healthcare networks lose heavily as they absorb massive re-engineering costs to overhaul public-key infrastructure, while specialized cybersecurity consultancies and post-quantum encryption vendors win direct budget carve-outs. The immediate threat is 'harvest now, decrypt later' state espionage, turning delayed migration into an active balance-sheet liability.",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXhaZnVJeC1rZEstY2E0UmptV1J6aWEzNG5idzRwV2h3RnZia0Nza3RrRmVDdFBqQ2NKdkJtajAwV0ttdjdFNXJRN1VRZ0NPQjFYNzNwUEt0TXVtOXUxYzRzcm1NSUhtZC1YWWJ5cU5WNmYzWGFKVjhGMDJWa29UNGM1WWV0Nnh4RVN2VmlObUc3aGZENmtRQg?oc=5"
+    },
+    {
+      "section": "tech",
+      "headline": "Investors Demand Real Earnings From AI Beyond Pure Tech",
+      "summary": "Financial markets are looking past initial tech euphoria and demanding tangible revenue gains from commercial AI adoption across the wider economy. Capital is beginning to shift toward traditional sectors that show concrete bottom-line productivity improvements.",
+      "view": "Deutsche Bank's warning that AI stocks have entered a critical phase is playing out as markets punish pure-play infrastructure plays like Alphabet and Meta for unsustainable CapEx without immediate revenue offsets. Non-tech enterprises in logistics, financial underwriting, and healthcare that quietly capture margin expansion through off-the-shelf automation are emerging as the true winners. The valuation compression across pure-tech names will accelerate capital rotation into traditional, cash-flow-positive adopters that show measurable SG&A cost reductions.",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0d5dVNLYWl5My1uNGlaWUZhaEp0eUdFZzZfZE8wUGFwMjdPZms2VFhjamdrbVpCSEh6YTVIakYzZFlkU09aQmRiY1ZVeWNFdGotdnZoWF9ERHpXbURWSXFGaDM5akZfdGJxdGtkYU1jWEpzbG1TYUp0SkJsODhtMlYyZlpaWVY1Umc4bEMtU2xvS1RDNVlBY0lMNXRPQ0s1QlJDMlZEZVlsaEZqRGJpMnZQZDFVUEJPREc1cjNIanc?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Stocks Slump Into Year-End, Trimming 2026 Gains to Six Percent",
+      "summary": "A four-day sell-off in late December pushed the S&P 500 lower, leaving the index up just 6% for the year. The weak finish reflected investor fatigue and caution about persistent inflation and sluggish economic momentum.",
+      "view": "The late-December sell-off validates warnings from Goldman Sachs that the AI-led unwind has evolved into a broader de-risking event across technology and hardware supply chains. High-multiple growth equities lose out as portfolio managers lock in marginal 2026 gains against persistent inflation and high discount rates. Capital is retreating toward defensive cash-flow compounders, resetting terminal growth multiples across the S&P 500 heading into the new year.",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Middle East Tensions Drive Oil and Bond Yields Higher",
+      "summary": "Crude prices rallied and government bond yields climbed sharply on fears of impending military strikes involving Iran. The geopolitical flare-up triggered immediate worries over disrupted energy shipments and sticky consumer prices.",
+      "view": "Escalating Persian Gulf tensions have injected an unhedged inflation shock into global bond markets, pushing benchmark 10-year Treasury yields past key resistance and punishing long-duration assets. Upstream oil producers and physical commodity trading desks win on spiking crack and crude margins, while rate-sensitive equities and sovereign bond portfolios absorb heavy mark-to-market losses. The resurgence of energy-driven inflation effectively paralyzes central banks, eliminating any near-term window for monetary easing.",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Diversified Portfolios Fall Behind Big Stocks for Another Year",
+      "summary": "Classic investment strategies that spread risk across international equities, commodities, and bonds trailed broad market indexes in 2026. Heavy concentration in the largest corporate names continued to beat out diversified risk-management strategies.",
+      "view": "Extreme index concentration has broken classic multi-asset diversification models for another straight year, punishing risk-parity and international allocators. Passive index vehicles and mega-cap tech leaders win by capturing the lion's share of automatic 401(k) inflows, while diversified global equities and debt suffer persistent capital starvation. As breadth warning indicators suggest, overall market stability has become entirely dependent on the earnings durability of a tiny cohort of mega-cap balance sheets.",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdDk4bGR1X01QaXVfc2NSbS1JVHB1TGFwSzAyZGN3c0ZjUzlwZGVZSC1ZYlJqbmd4dkVXSzctNGFXeU1ndzY0VFZ6UWFybEVSLTkwYWVxdVJmM2p5a2g1emFPdFJsLUZHcXFZcmd6ZmhraEM1Zko2ODVvd3daM08zQ3k0bGVTMEUxUXl6ckpIdk1sMjJnb0Vua2RidnBtMVZsaVZLYld3RmJSMHJCYWptZGRDOHg?oc=5"
+    },
+    {
+      "section": "markets",
+      "headline": "Higher Borrowing Costs Force Investors to Rewrite Their Playbook",
+      "summary": "Market strategists warn that the long-standing era of ultra-cheap money is over, requiring investors to navigate structurally higher borrowing costs. Portfolios are pivoting toward companies that generate immediate cash flow rather than distant growth promises.",
+      "view": "With policy hawks signaling an unpredictable monetary environment and structurally higher hurdle rates, the playbook that rewarded long-duration growth on cheap leverage is dead. Companies with positive free cash flow yields and clean balance sheets win, while debt-dependent zombie companies and private-equity-backed rollups face severe refinancing penalties. Higher borrowing costs are permanently resetting capital allocation away from speculative ventures and toward immediate yield.",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa2JwVnl3SWFKYUowUnFRUUEyYmc2VXJBNE9YWFNTaG5VSVNTb1g4UlhxOEFDTnRfa0Y1NG4zbXpGZ19rS2ZZWE1IbTNtQXh3NnZTVW93TlZqNlJaZEliV1o2YnJFLVpuT3V1c1J4aTVaMHdnYVBEQ29NOGw0b0JIVmNqUGZlYkhOS0I4VHpzQm9XM3hPYUdNR1N5Z1ZUeUZYN2hWNDE3eXRpVGR3Q09fQ0pNUGpKQWVpZDZ6RWpQUDU0bXdndmUxWnpZd05BRUw1VkFBVWZ2T0Q?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Central Government Spending Squeezes Indonesian Regional Budgets",
+      "summary": "President Prabowo Subianto's costly national initiatives are straining state finances, leaving municipal and provincial leaders short on funding. Regional authorities are postponing basic community projects to accommodate top-down fiscal requirements.",
+      "view": "Prabowo Subianto's ambitious centralized initiatives, including the signature free school meals program and defense expansion, are actively starving regional balance sheets of statutory transfer funds. State-linked contractors tied to national megaprojects capture national budget allocations, while regional municipalities and local subcontractors lose vital infrastructure funding for secondary roads and public utilities. This fiscal centralization risks suffocating grassroots economic activity in outer-island provinces.",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaUttWFNVZXNFZEdCOERSTzNxbE5lRnRxNGtXeDdVcUJaSFlCU1E1Yzk3WW50MWtCRXY1alNxV0hiWks1S0U0YnM2cjRIY1p6dVVhVWdQX1lJazJUSG1WLVpjQzZRczJiTm1ySTBONFc4S0RVZEdCTkh3cFBxb0R2Zm92ZTRtMk9KczF6SDhxcm5xWGxUaGhYeFo0elYwZTVuSEM1QlRrU0VFc0dQZzFiVDNRTmFkdHJtbDkteVI1alhvbjhETUEweQ?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "High Voting Threshold Leaves Millions of Indonesians Without Representation",
+      "summary": "Indonesia's 5% legislative barrier blocked parties representing around 17 million citizens from gaining any seats in parliament. The result has sparked heated debate over democratic fairness and legal challenges to electoral laws.",
+      "view": "The 5% parliamentary threshold acts as a structural barrier that entrenches large legacy coalitions while effectively silencing 17 million voters. Dominant establishment parties like Gerindra, PDI-P, and Golkar win by absorbing leftover legislative seats under the Sainte-Lagu\u00eb allocation formula, while emerging reformist and youth parties are shut out of governance. This institutional barrier will push political opposition away from parliament and into direct street protests and court battles.",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeTV5bHIweGstaVNfMnFfNXZ6WHExNGZJOXJueUtFaWpBVWtGNkVZY3A0R1ZLNlZEZWZuOU9XY0ZsUy1mb3QzUWJTUUdzNkpKUVpVSHduM2Y0TUdqbDM1MjhPMTZvU3RrdWM2U29Pb1lhcWY2b0tDYW1WeFU3cUtrWExLUDRUVVpMOVBGQnMtM2tHZFRNWllXd1FsaUlyZUF3Y1ZfM2Y2Z2FEVnZwTm1pOXk4X2ZSOFBLNnlMS2ZIY9IBvwFBVV95cUxPZE1xRlNjdlVWNHRYSlZ6NHhlRDExdV94WkpwR1ZsaFUyM0Mtc19ma3ZfVkhiVTd1OVZKX19waXJkMlZPUXdCNUpscXdCSWVZVlBlT2x2VWFkSzJZS2YtZTU1eGl6YklMTlhhcEVDWi1raWpROXV4dTBMOVV6T0ZDNUlvOEhBSDlkSU0tWGlzTDNDT29qVUVHYWNWVjBoU0xpU1VrbDVpYVp2ZFNqYUNQQ1BDcVc2REZ0emFNRDAtOA?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Indonesia Rebuffs Claims of Bypassing U.S. Semiconductor Sanctions",
+      "summary": "Indonesian authorities denied reports that the country is being used to secretly re-export restricted Nvidia microchips to foreign destinations. The government insisted it strictly respects international trade controls and export compliance laws.",
+      "view": "Jakarta is trapped in an increasingly fragile balancing act, eager to build out domestic AI data centers while serving as a prime transshipment geography for gray-market chip diversion. Illicit intermediaries win lucrative arbitrage margins smuggling restricted GPUs to overseas buyers, while Indonesia's legitimate domestic tech ecosystem risks punitive secondary sanctions from Washington. If the US Bureau of Industry and Security detects significant compliance leaks, Indonesia could lose access to advanced computing imports.",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVJmclpJSklVVUhkTTRobzlXOUE1TkVreXJuQ1BlQnVNaW90ZjNWb2MtRVFBSUdNbDBBQ3h5RlFhTkplOTZPRW54TkRzVjBWa3dpbnJNMlhpdG1YSmE0YUhLSG5mMVFrTXM2bmlCRGlGZFhUUm01eTlaVFZxQ3MtcHdXMlNUdXkzS1piMHBJOHF6eWg1eUdQYkZfTTFkb2VVUVE?oc=5"
+    },
+    {
+      "section": "indonesia",
+      "headline": "Economists Defend Findings Following Public Criticism From Prabowo",
+      "summary": "Faculty researchers at Universitas Indonesia publicly stood behind their critical economic projections after receiving public criticism from President Prabowo. The dispute underscores tension between independent academic institutions and the administration's aggressive growth targets.",
+      "view": "Prabowo's public targeting of Universitas Indonesia economists demonstrates a dangerous intolerance for analytical dissent that clashes with his aggressive 8% GDP growth targets. Political loyalists and state planners win narrative control in domestic media, while foreign direct investors and institutional lenders lose confidence in the reliability of Indonesian macroeconomic reporting. Suppressing independent economic analysis increases the probability that the administration will pursue reckless fiscal stimulus to meet arbitrary growth metrics.",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjE1TWtOVEdCTHA2aURCN1B4N0VtQk5wWE8tODFoYmVRaUZ6dGE2TWhielZPSFlvYlRmTk4tUmFsZEdMQmhROUtDdVFQR1Z4ZFZJdkRjZTFLYlZHMGN6ZTN3MC1STldzRU14YjMzVGhuN3pNdUZ5QzI1ZEZReGpHYnlIc0k3Z2UyVGQ2SnVoZ3ZPRnVqLV95T0g5Qmk0ZTJMNEUtbWx6TW4wLXJHbTQ1Z2dmbw?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Central Bank Rate Hikes Threaten Crypto and Gold",
+      "summary": "Tighter monetary conditions driven by the Federal Reserve and the Bank of Japan are pulling cash out of the global financial system. The shrinking pool of easy money is weighing heavily on zero-yield assets, including digital tokens and gold bullion.",
+      "view": "Synchronized monetary tightening from the Federal Reserve and the Bank of Japan is systematically draining excess liquidity, prompting Standard Chartered to slash long-term crypto price targets. High-yielding sovereign cash and short-term debt instruments win by offering risk-free yields above 4.5%, while zero-yield assets like Bitcoin and gold lose their speculative luster as holding costs climb. The unwinding of global currency carry trades removes the cheap leveraged margin that sustained the previous year's digital asset rally.",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFBWYVpOUnI0d0phX0hkSXgwWlgwdGxjVV9VNmxmSnZZelpWNVBQTERLa2JENkI3X1ozNlhGN3c0dTVDVW9XS2FSYmRKUEdBcThGRDhuMU9pNUZtLW16UGFiT0V1V0luT2l1VDExY0pvVzVjc1FlUTkzV19RSVI5eno5X2NPcXpqS2J2RXpQVGhSTWk4TEpJN0hzWklmRGtqRFN0TWoxQ2MzUm9qcjFrNVg3WnZ5QldWQkpnbmxFS3lWOElZUnNMU2dfVUkzRHZTR3ZF?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Satoshi-Era Miner Shifts Nine Hundred Million Dollars in Bitcoin",
+      "summary": "A dormant crypto wallet untouched since Bitcoin was created in 2009 suddenly moved $900 million worth of tokens to fresh addresses. None of the digital coins were deposited onto public trading exchanges, pointing to private custody management or private sales.",
+      "view": "The transfer of $900 million in Bitcoin from a 2009 Satoshi-era wallet creates an immediate structural supply overhang that will weigh on derivatives order books. Specialized OTC desks and institutional prime brokers win by brokering private block transactions at a discount, while spot retail traders face downside volatility caused by market fears of liquidation. The decision to route these funds through private addresses points to an estate settlement or an institutional custodian migration rather than an outright market dump.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUEyUkxTUHBQZ1RSY1JMMzM5QVZrTEoxUHY4aGN0U3QxV1dYTnNfUy1td1laa21KbGhuS1NzVlN3ZlQyR3JqUVhjLXJxWHg3OThkWnZwVER0ZEhBdHZmWDduOGpwMV9Ic2xzV1NxRWlyYkVNTUFMR2l2cjBmMXgxZHdqeUF1UGx5czFMR3VtRGUtSHpDNGtPdTRhUV8zVjdDUGpUOHBFbGlRVWY3ekFEWG5mWWJoSkM0d1c4?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Quantum-Safe Bitcoin Payment Costs Fall Dramatically",
+      "summary": "Developers succeeded in lowering the fee for quantum-resistant Bitcoin transactions from roughly $200 down to around $1. The cost reduction makes future-proof cryptographic protection commercially viable for everyday blockchain transactions.",
+      "view": "Compressing quantum-resistant Bitcoin transaction fees from $200 down to $1 solves the fundamental economic challenge of hardening the network against future quantum computing attacks. Everyday crypto users and Layer-2 payment operators win by securing long-term cryptographic immutability without sacrificing transaction viability, while critics lose their primary technical argument predicting Bitcoin's inevitable obsolescence. This algorithmic breakthrough removes the financial penalty of adopting post-quantum signature schemes.",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUxGSzBYS2VURGY4TGdWZkZ0emtFcVE4N25ZdUFhb0pPMW1WOHpTbnRzcXJ2aDNES3I1YnhPTFlFbWpzTlFDa3lIbkVGb1picV9QdW1zREs3UUJmenZfZlBQZzNXWFpacE1vb3NqcFNtd2sxU0ZDVUhscVh5Rzl6OEwtcnBiYXRNQ3UtU1ZIN280cEREVVJmYVh4elcyYmhsMUhENS1PUlhoWVY0S3lyTFI1UFVKMEpxZUE?oc=5"
+    },
+    {
+      "section": "crypto_fx",
+      "headline": "Kraken Flash Crash Hands Massive Bargains to Lucky Buyers",
+      "summary": "A sudden liquidity failure on crypto exchange Kraken caused Bitcoin and XRP prices to plummet over 70% in seconds before snapping back. The platform honored all filled orders, allowing bargain-hunting traders to walk away with huge discounts.",
+      "view": "Kraken's flash crash highlights severe order-book thinning and the complete failure of automated market-maker liquidity buffers during momentary sell imbalances. Savvy algorithmic arbitrageurs who placed deep limit bids win outsized windfalls, while overleveraged retail accounts suffer permanent balance-sheet damage from cascading stop-loss triggers. Kraken's decision to honor fills preserves its institutional standing but forces market-making partners to absorb deep trading deficits, which will widen bid-ask spreads in the near term.",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFlvOWxMWFAzZVZJVGNYazEyUlVWdzJ3V21hd1lpdnkxSXB5YkN1NXViSlJSNWwyM1BhWUg2bjc0WGRPUHhJWUw2dHh0XzJER1U4amtTS0RyVGNkdmJ6am5NWlp0QlRWdldtSGUzdWVVVDIxMDRXdnlTSmZlaTd1VW9wOFBVaFRCVXNqa0hOSXd0S2pyVUlaZGtUR3FjQ2xRd094VFF1QjlCRjE1NDhwVllydGpUd0FtWmg3ZEpLcFdpNHNj?oc=5"
+    }
+  ]
+}
